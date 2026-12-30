@@ -1,95 +1,91 @@
 # Adjacent roles, GTM, and economics
 
-Snapshot, 30 December 2026. This file extends [01-origins-and-definition.md](01-origins-and-definition.md) and [05-critiques-ethics-and-failure-modes.md](05-critiques-ethics-and-failure-modes.md). Titles vary by company. The matrix is a center of gravity, not a universal org chart.
+## Two meanings
 
-## Why the comparison matters
+FDE is both a job and a go-to-market strategy. Palantir’s 2019 post defines the job. Sankar’s 2026 interview defines the strategy: solve the hardest customer, then generalize. Confusing the two produces cargo-cult hiring.
 
-FDE is both a job and a go-to-market strategy. Those two meanings are easy to confuse. Palantir’s 2019 post remains the cleanest internal definition: Devs build “one capability, many customers”; Deltas deploy platforms for “one customer, many capabilities.” Palantir rejects the consultant analogy: consultants typically produce a one-time analysis; Deltas build a long-term system the customer can keep improving. Sources: [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87), [FDSE day in the life](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1).
+## Comparison
 
-The 2022 strategist post says Echos are theoretically more product-manager and Deltas more technical, but in practice both mix product, engineering, and strategy. [Deployment Strategist day in the life](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-deployment-strategist-951cb59a5a96). Many AI startups have no Echo equivalent, so their FDEs do both jobs. [FDE Council](https://www.fdecouncil.com/insights/deployment-strategist-vs-forward-deployed-engineer/).
+| Role | Typical stage | Writes customer production code? | Difference from FDE |
+| --- | --- | --- | --- |
+| FDE | Mostly post-sale, sometimes full lifecycle | Yes | Baseline |
+| Solutions / sales engineer | Pre-sale | Rarely | Stops at technical yes |
+| Solutions architect | Pre-sale and early design | Sometimes prototypes | Designs; FDE ships and owns the running system |
+| Field application engineer | Hardware lifecycle | Sometimes SDK ports | Helps the customer succeed with an existing part |
+| Customer success engineer | Post-launch | Light to moderate | Enables use of the existing product |
+| Implementation / PS / SI | Post-sale | Light scripts | Configures what exists, often against a playbook |
+| Consultant | Engagement-scoped | Rarely | Advice or billed project |
+| Applied AI engineer | Product or portfolio | Yes, often in vendor systems | May advise many accounts; FDE goes deep on one outcome |
+| Palantir Echo | Embedded engagement | Sometimes | Owns why/what; Delta owns how |
+| Internal FDE | Buyer-side | Yes | Absorbs vendor work and keeps the system alive after exit |
 
-Shyam Sankar told Stratechery in October 2026 that “forward-deployed engineering” is “a product strategy, not a role,” and that many imitators are “jamming a sparkling form of sales engineering.” [Stratechery](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/). Barry McCardel uses the same phrase: without full commitment to the costs, imitators are “just sparkling Sales Engineering.” [FDE culture](https://www.barry.ooo/posts/fde-culture).
-
-## Comparison matrix
-
-| Role | Typical stage | Primary output | Writes customer production code? | How it differs from FDE |
-| --- | --- | --- | --- | --- |
-| Forward deployed engineer | Mostly post-sale | Working system in the customer environment; reusable patterns | Yes | Baseline |
-| Solutions / sales engineer | Pre-sale | Demos, POCs, technical win | Rarely | Stops at technical yes. [Howdy](https://www.howdy.com/blog/forward-deployed-engineer-vs-solutions-sales-customer-success-engineer) |
-| Solutions architect | Pre-sale and early design | Architecture, reference designs | Sometimes prototypes | Designs the plan; FDE ships and owns the running system. [FullStack](https://www.fullstack.com/blog/forward-deployed-engineer-vs-solutions-architect-who-designs-who-ships) |
-| Field application engineer | Hardware lifecycle | Design-in, board bring-up, enablement | Sometimes SDK ports | Helps the customer succeed with an existing part. [The Field Engineer](https://thefieldengineer.com/blog/industry-sector/semiconductor/what-makes-a-great-field-applications-engineer/) |
-| Customer success engineer | Post-launch | Onboarding, troubleshooting, adoption | Light to moderate | Enables use of the existing product |
-| Technical account manager | Ongoing account life | Escalations, reviews, renewal risk | No | Advises and orchestrates. [Farasat](https://www.farasat.me/blog/technical-account-manager) |
-| Implementation / PS / SI | Post-sale | Configured go-live against a playbook or SOW | Light scripts | Configures what exists. [Scaler](https://www.scaler.com/topics/forward-deployed-engineer-vs-implementation-engineer/), [Plank vs PS](https://joinplank.com/forward-deployed-engineer/vs/professional-services) |
-| Management / technology consultant | Engagement-scoped | Recommendation, sometimes implementation | Rarely | Advice or billed project. [Plank vs consultant](https://joinplank.com/forward-deployed-engineer/vs/consultant) |
-| Applied scientist | Research / model | Better model, evals, methods | Research/production ML, not customer embed | Improves the model. [Christian & Timbers](https://www.christianandtimbers.com/insights/fde-vs-research-engineer-vs-applied-ai-engineer) |
-| Applied AI engineer | Product | Reusable AI feature or workflow | Yes, in the vendor product | Builds for many users |
-| Developer advocate | One-to-many | Content, talks, docs, community | Sample apps | Broad developer adoption. [FDE Pulse](https://fdepulse.com/insights/forward-deployed-engineer-vs-developer-advocate/) |
-| Product engineer | Product cycle | One capability for many customers | Yes, in the vendor product | Palantir Dev analogue. [product.engineer](https://www.product.engineer/blog/product-engineer-vs-forward-deployed-engineer) |
-| Founding engineer | 0→1 | First product, stack, hiring | Yes | Stage title; founder is often the first FDE. [CRV](https://www.crv.com/content/forward-deployed-engineer) |
-| SRE | Ongoing operations | Reliability of vendor services | Infra/automation | Owns vendor production; FDE owns customer deployment until handoff. [InterviewBit](https://www.interviewbit.com/varsity/blog/forward-deployed-engineer-vs-sre/) |
-| Support engineer | After a system exists | Ticket resolution | Fixes inside product boundary | Reactive and ticket-scoped |
-| Palantir Echo | Embedded engagement | Problem framing, stakeholders, adoption | Sometimes | Owns why/what; Delta owns how |
-
-CRV’s hiring guide: “The non-negotiable characteristic that separates FDEs from solutions architects, sales engineers and customer success engineers is production-code ownership.” First Round’s Tiffany Siu: if a founder wants the FDE to close deals or run demos, they probably want someone closer to sales. [First Round](https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/).
-
-Baseten’s Matthew Blau: if the real pain is periodic technical guidance, a TAM may be the better hire than an FDE team. Baseten kept FDE in engineering and set a north star that 70% of FDE-built work should integrate into the product. [Baseten](https://www.baseten.co/blog/forward-deployed-engineering/).
+CRV’s hiring guide: production-code ownership separates FDEs from solutions architects, sales engineers, and customer success. First Round: if the founder wants the FDE to close deals or run demos, they probably want someone closer to sales. [First Round](https://review.firstround.com/so-you-want-to-hire-a-forward-deployed-engineer/)
 
 ## Historical ancestors
 
-Embedded vendor engineering is older than Palantir.
+IBM systems engineering, created 5 December 1960, is the strongest documented software ancestor. Field-originated products included CICS and JES2. Customer engineers maintained hardware on site. After 23 June 1969, IBM systems-engineering services were offered on a charge basis. [IBM Systems Journal, 1985](https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/243/ibmsj2403a4C.pdf), [IBM 1969 letter](https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf)
 
-- IBM created systems engineers in 1960 to work with marketing representatives and customer engineers. Early work was installation assistance; later it shifted to application programming and account coverage. Field-originated software such as CICS later became IBM products. [IBM Systems Journal, 1985](http://bitsavers.informatik.uni-stuttgart.de/pdf/ibm/IBM_Systems_Journal/243/ibmsj2403a4C.pdf). IEEE Annals documents IBM customer-engineering maintenance manuals from the 1930s to the 1980s. [IEEE](https://dlnext.acm.org/doi/10.1109/MAHC.2023.3345654).
-- SAP MaxAttention, launched in 2003, embeds Technical Quality Managers and Engineering Architects on-site with top customers. [SAP Community](https://community.sap.com/t5/technology-blog-posts-by-sap/recap-sap-maxattention-summit-2023/ba-p/13565606).
-- Oracle Advanced Customer Support provided on-site health checks, migrations, and mission-critical support. [E-3 Magazine](https://e3mag.com/en/oracle-20-tb-in-one-weekend/).
+| Ancestor | Customer-site presence | Product-company vendor | Productization loop |
+| --- | --- | --- | --- |
+| IBM customer engineer | Yes; hardware | Yes | Weak; field patches, not software product discovery |
+| IBM systems engineer | Yes; programming and installation | Yes | Sometimes strong: CICS, HASP/JES2. Informal, often resisted by product divisions |
+| Semiconductor / EDA FAE | Yes; design-in and debug | Yes | Medium; customer ideas can shape next parts. Success metric is a design win |
+| NVIDIA DevTech | Yes; partner engineering teams | Yes | Medium-strong; job posts require feeding architecture and driver teams. Huang’s 2026 claim |
+| SAP MaxAttention / Oracle ACS | Yes or sometimes | Yes | Best-practice or support loop around a mature estate |
+| ThoughtWorks-style consulting | Yes | No; services firm | Methods and reputation, not a licensed platform |
+| Japanese 客先常駐 / Indian onsite | Yes | Often no | Weak; customer or services firm usually owns the system |
+| 1990s–2000s resident engineer | Yes | Yes | Usually support; occasional liaison to development |
 
-These programs share the “vendor engineer in the customer’s building” surface. They differ from Palantir-style FDE in product ambition: MaxAttention and ACS are premium support around a mature estate; Palantir’s Deltas were used to discover what the product should become.
+SAP MaxAttention and Oracle ACS embed specialists around a mature estate. They share presence. They do not share Palantir’s claim that field work discovers the product. Microsoft’s 1997 on-site Enterprise Program Management and Premier Support offerings are the same class of embed. [Microsoft, 18 February 1997](https://news.microsoft.com/source/1997/02/18/microsoft-enhances-enterprise-services-with-expanded-on-site-offerings-and-support-by-service-partners/)
 
-Taiwanese coverage has also compared software FDE to MediaTek-style FAE culture. [BusinessNext](https://www.bnext.com.tw/article/91823/forward-deployed-engineer-fae).
+AMD’s 2009 oral history is the cleanest FAE primary source found here: six FAEs, quarterly retraining, and customers who gave ideas for new products. [AMD 2900](https://archive.computerhistory.org/resources/text/Oral_History/AMD_2900/102658341.05.01.pdf) NVIDIA DevTech is the closest current product-company analogue Huang named in 2026. DevTech integrates NVIDIA libraries into game engines and developer stacks. Palantir FDEs typically build operational workflows on customer data. [Morgan Stanley transcript](https://stockanalysis.com/stocks/nvda/transcripts/577830-morgan-stanley-technology-media-telecom-conference-2026/)
 
-## GTM and org placement
+ThoughtWorks is a services firm. Its 2021 prospectus describes deeply embedded client relationships. Field lessons become methods and books. They do not automatically become a vendor product the next customer licenses. [Thoughtworks 424B4](https://www.sec.gov/Archives/edgar/data/1866550/000119312521274753/d215427d424b4.htm) Thoughtworks now posts Principal Forward-Deployed Engineer roles. That is 2020s title adoption.
 
-ICONIQ’s 2026 report says 37% of surveyed AI builders already employ FDEs, 22% are hiring them, and 50% plan to make the role a permanent part of GTM. Pricing is fragmented: 30% bundle FDEs into the subscription, 29% charge a separate professional-services fee, and 25% run a hybrid. [ICONIQ](https://www.iconiq.com/growth/reports/the-fde-advantage-turning-deployment-into-compounding-value).
+The CICS first-customer record is disputed. IBM Redbook SG24-7952 names Virginia Light and Power. Grad’s oral history names Commonwealth Edison. Wikipedia cites Michigan Bell. Teach the disagreement. Full origin notes are in [01-origins-and-definition.md](01-origins-and-definition.md).
 
-Org placement is unsettled. Ramp houses FDEs in engineering because the work feeds the roadmap. Anthropic places the function in GTM. OpenAI says FDEs complement GTM where the path to production is uncertain. First Round’s James Honsa: FDE is “definitionally an upmarket motion” and should not be used if the end state is PLG freemium.
+## Org placement
 
-Bloomberg’s 2011 Palantir profile already described FDEs as a substitute for traditional salespeople. [Bloomberg archive](https://web.archive.org/web/20200922010507/https:/www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon). Bloomberg’s 2024 boot-camp story shows Palantir later adding a high-touch commercial motion. [Bloomberg, 2024](https://www.bloomberg.com/news/articles/2024-04-23/inside-palantir-s-ai-sales-secret-weapon-software-boot-camp).
+ICONIQ: people making actual code changes tend to sit in R&D; scoping, configuration, and change management often live in GTM. Ramp houses FDEs in engineering because the work feeds the roadmap. Anthropic places the function in GTM. Sankar says Palantir FDEs belong in product, not GTM. [ICONIQ](https://www.iconiq.com/growth/reports/the-fde-advantage-turning-deployment-into-compounding-value)
 
-Sankar’s Stratechery argument: if customer problems sit on a Gaussian distribution, average the signal and build one product. If they sit on a power law, solve the hardest customer first and generalize from specific to general. He says FDEs belong in the product organization, not GTM.
+ElevenLabs, per ICONIQ, grew FDE from 12 to 60+ people in under a year and split forward deployed software engineers, deployment strategists, and solution engineers. It also pulls FDEs back once a problem class can be solved out of the box.
 
-## Economics
+## Pricing
 
-Two poles dominate the 2025–2026 debate.
+ICONIQ’s survey: 30% bundle FDEs into the subscription, 29% charge a separate professional-services fee, 25% run a hybrid. 65% of FDEs receive variable pay, average 73/27 base-to-variable, often tied to retention or renewal.
 
-One pole: trade early gross margin for a moat. Joe Schmidt cites ServiceNow’s 63.2% and Workday’s 54.1% gross margins at IPO, later rising toward software norms. [a16z](https://a16z.com/services-led-growth/). Sequoia’s “Services: The New Software” argues the next giant company may sell the work rather than the tool. [Sequoia](https://sequoiacap.com/article/services-the-new-software).
+Operator anecdotes, not market rates:
 
-The other pole: if field work does not compound, the company is a consultancy with a software multiple. Marc Andrusko: Palantir is a category of one; most copycats risk becoming “Accenture for X” with a nicer front-end. [a16z Palantirization](https://a16z.com/the-palantirization-of-everything/). Rocio Wu, F-Prime: “If every deal requires bespoke engineering, you don’t have a product; you have a consultancy with a logo.” She also writes that if more than 30–40% of deployments need heavy FDE effort, the problem is product design. [F-Prime](https://www.fprimecapital.com/blog/the-uncomfortable-truth-about-fdes/).
+- An early-stage AI company: $40–45K annual contract with one week of FDE support bundled.
+- A legacy public enterprise AI company: $500K for a six-month land pilot, pursuing only use cases that can show 10× financial impact.
+- A public infrastructure company: hourly FDE billing, up to $10K per day.
 
-Palantir’s 2020 S-1 describes software engineers rotating between field and development, and uses contribution margin because deployment and expansion costs sit in both cost of revenue and sales and marketing. [S-1](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm). Qureshi wrote that by 2024 Palantir had completed a rare services-to-product pivot, with about 80% gross margins versus Accenture’s 32%. ObjectStack’s FY2025 comparison — Palantir about $1.01 million revenue per employee and ~82% gross margin versus Accenture about $89,000 and 31.9% — argues the gap is the substrate the FDE writes into. [ObjectStack](https://www.objectos.ai/en/blog/forward-deployed-engineer-trap/). RecaTools, reading Palantir’s Q1 2026 filing, computed 86.8% GAAP gross margin and warned that this does not mean FDEs run at 87% margin. [RecaTools](https://recatools.com/guides/fde-provider-view-2026/).
+ICONIQ’s diagnosis: without attribution, companies price access, time, or capacity rather than outcomes.
 
-Forrester’s Ashutosh Sharma counted roughly $9 billion committed between 4 May and 15 July 2026 by Anthropic, OpenAI, AWS, and Microsoft. Tomasz Tunguz totaled about $9.75–10 billion across five companies. Sources: [Forrester](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/), [Tunguz](https://tomtunguz.com/fde-arms-race/).
+## Margin
 
-## Additional critiques from this pass
+a16z’s services-led growth argument: trade near-term margin for a moat. Sequoia’s “Services: The New Software” argues the next giant company may sell the work rather than the tool. [Sequoia](https://sequoiacap.com/article/services-the-new-software)
 
-- Fast Company, Enrique Dans: “If intelligence were a true utility, you wouldn’t need to send people to every customer to make the faucet work.” [Fast Company](https://www.fastcompany.com/91544792/why-big-ai-companies-embedding-engineers-customers-what-does-that-mean).
-- Forrester: FDEs are “training wheels” that work only if someone eventually takes them off; the long-run answer is internal FDE capability. Forrester’s June 2026 report says provider-embedded FDEs can accelerate outcomes and, used poorly, create bespoke one-offs, unclear ownership, and lock-in. [Forrester report](https://www.forrester.com/report/forward-deployed-engineers-use-provider-embedded-builders-to-improve-outcomes/RES197133).
-- Insight Partners: the fastest way to lose an FDE is to make them “the permanent glue between the customer and the product.” [Insight Partners](https://www.insightpartners.com/ideas/scaling-fde-bench/).
-- CRV names three failure modes: services drift, burnout, and field learning that never reaches product.
-- Sequoia’s Edra memo: getting a general-purpose model up to speed on tribal knowledge via FDEs, documentation, or consultants is “slow, expensive and has to be redone every time a process changes.” [Sequoia Edra](https://sequoiacap.com/article/partnering-with-edra-context-for-agents-at-scale).
+The opposite risk: custom effort per customer does not decline. Then the company is a consultancy with a software multiple. F-Prime’s Rocio Wu: if every deal needs bespoke engineering, the company has a consultancy with a logo. Her 30–40% rule is a heuristic: if that share of deployments needs significant FDE effort, the problem is product design. [F-Prime](https://www.fprimecapital.com/blog/the-uncomfortable-truth-about-fdes/). Marc Andrusko: copycats that keep only the embedded-engineer part become “Accenture for X with a nicer front-end.” [a16z](https://a16z.com/the-palantirization-of-everything/)
 
-## Academic work
+Palantir’s 2020 prospectus is the filing evidence that the bet can work and is expensive while it works. 2019 contribution margin 21%; Q2 2020 contribution margin 55%. In 2019, Acquire-phase customers produced $0.6 million of revenue and a $65.4 million contribution loss; Expand-phase customers ran at (43)%; Scale-phase customers ran at 55%. Palantir said it may keep allocating FDEs to an account even if those allocations reduce contribution margin in the short term. Contribution margin, not gross margin, is the right lens for FDE economics because deployment and sales costs sit in both cost of revenue and sales and marketing. [424B4](https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm)
 
-- Kim & Hwang, SSRN, March 2026: taxonomy of product ownership, bidirectional knowledge flow, and productization loop. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6374660).
-- Siddiqui, SSRN, September 2026: six-dimension taxonomy separating FDE from SWE, ML research, SA, and sales/systems engineer. [SSRN](https://doi.org/10.2139/ssrn.7472198).
-- IEEE RE 2026: FDE as a requirements boundary role; missing durable requirements layer as a scaling bottleneck. [IEEE](https://doi.org/10.1109/re68928.2026.00035).
-- arXiv, November 2026: whether LLM agents can act as FDEs for enterprise text-to-SQL requirement discovery. [arXiv](https://arxiv.org/html/2611.03551).
+Later company margins: FY2025 gross margin 82% and contribution margin 66%; Q1 2026 GAAP gross margin 87% and contribution margin 73%; Q2 2026 adjusted gross margin 86%. No filing breaks out FDE-unit margin. Do not teach 86–87% as an FDE margin. [FY2025 10-K](https://investors.palantir.com/files/2025+FY+PLTR+10-K.pdf), [Q1 2026 10-Q](https://investors.palantir.com/files/2026%20Q1%20PLTR%2010-Q.pdf), [Q2 2026 transcript](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/)
 
-## Additional demand figures
+Qureshi’s later 80% gross-margin comparison with Accenture is directionally consistent with a services-to-product pivot. Use filings for any number that will be taught as fact.
 
-- Lightcast, September 2026: U.S. FDE postings rose from about 200 in 2024 to about 1,200 in 2025, with more than 5,200 in the first seven months of 2026. [Lightcast](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job).
-- First Round and a16z both cite roughly 800% growth in FDE listings from January to September 2025.
-- TechCrunch, reporting Christian & Timbers: hiring intent jumped from 5–10% of surveyed companies at the start of 2026 to 70% by the end of Q2.
+## Capital committed in 2026
 
-## Curriculum implication
+Public announcements, not audited spend:
 
-Teach students to classify a posting by stage, output, code ownership, and product-feedback loop. Teach founders and buyers the same test: if custom effort per customer is not declining, the model is masking a product problem. Time-box embedding, retain IP, and measure whether the next deployment needs fewer engineer-months than the last.
+- OpenAI Deployment Company: >$4 billion initial investment
+- Microsoft Frontier Company: $2.5 billion
+- AWS FDE: $1 billion
+- Anthropic Frontier Academy: $100 million training commitment
+- Ode: TechCrunch reported a $1.5 billion implementation company
+
+Forrester and Tunguz produced overlapping “arms race” totals around $9–10 billion. Treat those as journalist/analyst aggregations of announced commitments.
+
+## Reading rule
+
+If custom effort per customer is not declining, the model is masking a product problem. Time-box embedding, retain IP, and measure whether the next deployment needs fewer engineer-months than the last.

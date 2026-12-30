@@ -1,150 +1,108 @@
 # Skills, practice, and interviews
 
-## What the work actually is
+This file describes the work. Named weeks, burnout accounts, and interview reconstructions are in [16-practitioner-skills-interviews-and-pay.md](16-practitioner-skills-interviews-and-pay.md).
 
-Across Palantir, OpenAI, Anthropic, Ramp, Snowflake, and Databricks, a week of FDE work usually mixes:
+## The actual sequence
 
-1. Discovery with operators and executives
-2. Data access and integration
-3. Prototyping on real or carefully governed data
-4. Production hardening: auth, evals, monitoring, cost, latency
-5. Adoption: training, workflow change, executive readout
-6. Internal feedback: field notes, reusable patterns, product requests
+Across Palantir, OpenAI, Ramp, and named practitioner essays, the work is a sequence:
 
-PostHog’s February 2026 explainer lists a Palantir-like day: meet customers, design and write software, configure existing products, and send feedback home. Travel of 20–50% is common. Source: [WTF is a forward deployed engineer?](https://posthog.com/blog/forward-deployed-engineer)
+1. **Discover the real problem.** The sponsor’s request and the operator’s workflow often differ. McGrew warned that the easier failure is building what a CIO asked for rather than what operators need.
+2. **Negotiate access.** Constantin: data is often paper, scanned PDF, or trapped in a machine; access is political and security-constrained. Qureshi: some 8–12 week pilots were consumed by access fights.
+3. **Integrate and clean.** This is still the unglamorous core. Lightcast’s 2026 skill comparison found FDE posts emphasizing AI, workflow management, and Python more than typical software-engineer posts. [Lightcast](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job)
+4. **Ship a production slice.** Auth, evals, monitoring, cost, latency, human review.
+5. **Drive adoption.** Training, workflow change, executive readout.
+6. **Decide what to generalize.** Ramp: always be scoping, then generalize. OpenAI: raise the floor so the next customer needs less custom work. Som Nath: if Friday’s fold-back into the platform does not happen, the week was consulting.
+7. **Hand over.** Runbooks, trained internal owners, exit.
 
-OpenAI’s 2025 process, as described by Colin Jarvis to Gergely Orosz, had three phases:
+OpenAI’s earlier process, as Jarvis described it to Orosz: scoping, validation against evals, then the smallest end-to-end production slice. His October 2026 essay adds the productization step: after semiconductor workflows reached production, Codex-centered harnesses removed about 90% of custom code, and a second team could be onboarded in a day after a two-month first deployment. [OpenAI](https://openai.com/index/forward-deployed-engineering-means/)
 
-- **Scoping**: a few days onsite, map processes, prototype with synthetic data
-- **Validation**: build evals with users, hill-climb, report against objectives
-- **Delivery**: smallest end-to-end slice, then production
+## Technical clusters
 
-Jarvis later described semiconductor, life-sciences, John Deere, tax, and telecom voice deployments in the October 2026 OpenAI essay.
+**Software craft.** Production Python and usually TypeScript; sometimes Java, Go, C++, Rust. The scarce skill is debugging systems the engineer did not write. Palantir’s hiring pages test working inside existing systems. [Getting hired](https://www.palantir.com/careers/getting-hired/)
 
-Ramp’s Leo Mehr describes full-lifecycle ownership from prospect to long-tail support, and a pod model so FDEs can specialize in product areas.
+**Data and integration.** Access, formats, pipelines, permissions, audit. Snowflake and Databricks add SQL, Spark, and lakehouse work. Google Data Cloud FDE posts add de-identification of PCI and PHI. Defense posts add airgap, offline patching, and no admin rights.
 
-## Technical skill clusters from job posts
+**Applied AI.** LLM APIs, RAG, agents, tool calling, MCP, evals, tracing, guardrails, cost and latency. NVIDIA posts add post-training and inference optimization. Hamel Husain and Shreya Shankar remain the practical sources for error analysis and product-specific evals. [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/index.html)
 
-### Software engineering
+On 7 December 2026 Husain wrote that the most important *technical* skill for FDEs is evals, and that crafting good evals also requires product taste and domain expertise. When asked about pre-engagement scoping, he replied that the post was about technical skill. The original X post was not retrieved in this pass; the wording is reproduced on dated mirrors. [Mirror](https://teapawt.net/HamelHusain/status/2130010111536185541)
 
-Almost every serious posting asks for production coding. Common languages: Python, TypeScript/JavaScript, Java, Go, C++. Palantir still lists Python, Java, C++, TypeScript. Stripe FDE posts emphasize full-stack TypeScript/React. Anduril software FDE posts mention Go, Rust, and Python.
+His longer evals writing is not FDE-specific. It still maps onto what 2026 FDE posts now require: start with error analysis on 20–50 outputs; prefer binary pass/fail over 1–5 scales; write evaluators for failures you actually find; feed production traces back into CI evals. [Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)
 
-Students need to debug systems they did not write. Palantir’s interview guides explicitly test working inside existing systems.
+**Cloud, identity, and production.** AWS, Azure, or GCP; containers; CI/CD; secrets; audit logs; on-call. Regulated deployments add GRC and launch criteria.
 
-### Data and integration
+Revelio’s December 2026 comparison: FDE posts mention customer-facing solution design and partner management about 10 percentage points more often than similar engineering posts. Deploying models, technical strategy, and delivering software appear in more than a third of FDE posts, and also in adjacent engineering posts. The distinguishing requirement is customer embedding. [Revelio](https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary)
 
-Palantir FDEs spend much of their time on data integration. Sarah Constantin’s [The Great Data Integration Schlep](https://sarahconstantin.substack.com/p/the-great-data-integration-schlep) is required reading: much industrial data is paper, scanned PDF, or trapped in a machine; access is a political problem; cleaning is manual.
+## What live 2026 posts actually ask
 
-Snowflake and Databricks posts add SQL, Spark, lakehouse architecture, and migration. Google Data Cloud FDE posts add de-identification of PCI and PHI.
+Re-opened 30 December 2026. These are employer requirements, not a ranking.
 
-### Applied AI
+| Employer | Production bar | Distinctive 2026 requirement | Experience / travel on the live post |
+| --- | --- | --- | --- |
+| Palantir FDSE new grad | Python, Java, C++, TypeScript/JavaScript; custom apps; LLM workflows | Day-1 ownership; stakeholder work from operators to executives | Graduating Dec 2026 / Spring 2027 or “2027 or before”; 25–50% travel. One live post lists $135,000–$145,000. |
+| OpenAI FDE NYC | Production frontend and backend in Python, JavaScript, or comparable stacks | Success measured by production adoption, workflow impact, and eval-driven feedback | 5+ years; travel up to 50%; hybrid 3 days in office |
+| Anthropic FDE US | Python required; TypeScript, Java preferred | MCP servers, sub-agents, agent skills; evaluation frameworks | 4+ years; ~25% travel |
+| Google Cloud FDE III GenAI | Python; production AI from conception to launch | Innovator-builder, not advisory; RAG and vector pipelines; multi-agent frameworks preferred | 5 years Python; in-person interviews in most instances |
+| Google Cloud FDE III Data Cloud | Python and SQL; PySpark, BigQuery, Spanner, AlloyDB | De-identify PCI/PHI; lakehouse foundations for agents; train, evaluate, deploy | 5 years |
+| AWS FDE | Production software; eval frameworks, RAG, agent tooling | Pods inside the customer; reusable architectures for the FDE practice | 3+ years non-internship SDE; 30–50% travel |
+| Databricks AI FDE | Production GenAI; evaluation and optimizations | Billable professional services; not for new grads or entry-level | Travel once every 4–8 weeks |
+| Snowflake Frontier FDE | Python and SQL; Snowpark, Cortex, agents | Minimum qualification: define quality metrics and run evals. Preferred tools: Braintrust, LangSmith, Arize, Weave, Promptfoo | 3+ years; at least 25% onsite |
+| Ramp AI Solutions FDE | Python, TypeScript/JavaScript, Java, Go | Strategist owns business discovery and ROI; engineer owns technical discovery, evals, and production | Travel up to ~50% |
+| Anduril | Imaging: Python and C++; Production Technology: Python, TypeScript, REST | Not one job. Imaging keeps fielded systems alive; Air Defense is field operations | Imaging ~15% travel; Air Defense up to 80% of the year |
 
-2026 AI FDE posts repeatedly require:
+Palantir’s live FDSE posts reviewed here do **not** list evals as a named skill. Lab and data-cloud posts do. Sources: [Palantir new grad](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40), [OpenAI NYC](https://openai.com/careers/forward-deployed-engineer-(fde)-nyc-new-york-city/), [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5302966008), [Google GenAI](https://www.google.com/about/careers/applications/jobs/results/127965694384841414-forward-deployed-engineer-iii-generative-ai-google-cloud), [Google Data Cloud](https://www.google.com/about/careers/applications/jobs/results/140180561342669510-forward-deployed-engineer-iii-data-cloud-google-cloud), [AWS](https://www.amazon.jobs/en/jobs/10618370/forward-deployed-engineer-aws-forward-deployed-engineering), [Databricks AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002), [Snowflake Frontier](https://careers.snowflake.com/us/en/job/SNCOUSB9B411187DE248CE92CCD15F7CC20546EXTERNALENUSA276EB40644B43849D9ABAE1C263BAA6/Forward-Deployed-Engineer-Frontier-Engineering), [Ramp AI Solutions](https://jobs.ashbyhq.com/Ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27).
 
-- LLM APIs and model behavior
-- RAG, embeddings, vector search
-- Agents, tool calling, orchestration
-- MCP servers, skills, and plugins (Anthropic, OpenAI, SpaceXSI)
-- Evaluation frameworks, golden sets, regression gates
-- Tracing, observability, guardrails, human review
-- Cost, latency, and model selection
-- Sometimes post-training: NVIDIA FDE posts require LoRA/PEFT, SFT, and RL familiarity
+Among the nine employers checked, Palantir is the only one with a clearly live new-grad FDE track. OpenAI, Anthropic, Google Cloud US, AWS, Databricks, Snowflake, Ramp, and Anduril posts reviewed here ask for years of prior engineering or customer-facing work.
 
-Aaron Levie’s May 2026 syllabus, quoted by The New Stack: CS foundations, systems thinking, business acumen, and fluency in coding agents, MCP, CLIs, and Skills. Source: [The New Stack, 16 May 2026](https://thenewstack.io/forward-deployed-engineer-fde-openai-google/).
+## Judgment skills employers actually test
 
-Hamel Husain and Shreya Shankar’s evals writing is the practical curriculum for the measurement half of the job: error analysis, failure taxonomies, and product-specific evals rather than generic benchmarks. Sources: [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/index.html), [Evals FAQ](https://hamelhusain.substack.com/p/evals-faq).
+Palantir’s 2019 Delta interviews: technical decomposition, autonomy, judgment about patching the platform versus a custom fast path, user empathy, business curiosity. [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87)
 
-### Cloud, security, and production
+Ramp: drive as the best predictor; engineering fundamentals as a bar; customer empathy, including saying no; communication clear enough to lead a customer meeting. Seven of 16 FDEs were former founders. [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering)
 
-Posts ask for AWS, Azure, or GCP; containers; CI/CD; identity and access; secrets; audit logs; and on-call readiness. Regulated deployments add GRC, explainability, and launch criteria. OpenAI’s financial-services FDE post is a good specimen.
+Qureshi: social and political skill, reading status, learning the customer’s vocabulary. He credits *Impro* and *Interviewing Users*.
 
-Defense roles add clearance, airgap, and sometimes hardware.
+Vinoo Ganesh: collect the customer’s nouns and verbs — the objects the business treats as real, and how those objects move. His Phoenix story is the specimen: a store that behaved as specified until it ran against a bank’s production data. A blank timestamp fell through to epoch and the process died. “What we had never done was stand inside the building while the system ran against their production data.” [Latent Space](https://latent.space/p/forward-deployed-engineer-best-practices/)
 
-## Non-technical skills that employers actually test
+Caylent CEO Val Henderson, quoted by CNBC: “The hardest thing to teach is the customer EQ.” And: “There is no compression algorithm for experience.” [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)
 
-From Palantir Delta interviews in the 2019 post:
+## Discovery methods
 
-- Technical decomposition of a high-level business problem
-- Autonomy and technical intuition
-- Judgment about whether to patch the platform or build a custom fast path
-- User empathy, business-strategy curiosity, independence
-
-From Ramp:
-
-- Drive and work ethic as the best predictor
-- Engineering fundamentals as a bar, not a perfection contest
-- Customer empathy, including saying no
-- Communication clear enough to lead a customer meeting
-- Signals: teaching, service orientation, founder or early-startup background
-
-From OpenAI and Anthropic posts:
-
-- Ambiguity, calm under stakes, low ego
-- Discovery with diverse stakeholders
-- High agency and cooperation
-
-From Lenny’s December 2026 conversation with Jack Gaul of Serval: communication, engineering, and product sense. Gaul said product sense is the hardest to hire. Source: [Inside tech’s fastest-growing role](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role).
-
-Nabeel Qureshi adds social and political skill: reading status, gaining trust, learning the customer’s vocabulary quickly. He credits *Impro* and *Interviewing Users* for part of that training.
-
-Vinoo Ganesh’s practical heuristic: collect the customer’s **nouns and verbs** — the objects the business treats as real, and the ways those objects move — because almost none of that operating model is written down.
-
-## Discovery methods worth teaching
-
-- [The Mom Test](https://www.momtestbook.com/) — ask about past behavior, not compliments
-- [Interviewing Users](https://rosenfeldmedia.com/books/interviewing-users/) — Palantir new-hire list, per Qureshi
-- UK GDS [using in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews) — free public method
-- Shadow-the-user sprints, as described by Foundation Capital
+- [The Mom Test](https://www.momtestbook.com/) — past behavior, not compliments
+- [Interviewing Users](https://rosenfeldmedia.com/books/interviewing-users/)
+- UK GDS [in-depth interviews](https://www.gov.uk/service-manual/user-research/using-in-depth-interviews)
+- Shadowing operators, not only sponsors
 - Evidence ledgers: observation vs assumption vs claim
-- Always be scoping: question the request before building it
+- Always be scoping
 
-## Delivery artifacts students should learn to produce
+## Artifacts the work produces
 
-- Workflow map and stakeholder map
+- Workflow and stakeholder maps
 - One-page brief: problem, user, baseline, slice, non-goals, data access, success test, owner
 - Decision record: manual vs deterministic automation vs AI
 - Eval set and acceptance criteria
 - Architecture with identity, data flow, and failure modes
 - Runbook and handover pack
-- Field note that proposes a reusable pattern
+- Field note proposing a reusable pattern
 - Executive readout tied to a business metric
 
-AWS’s FDE description is explicit about leaving systems, knowledge graphs, runbooks, documentation, and trained internal champions. Gartner’s three-phase model — before signing, during delivery, exit and independence — is a buyer-side checklist students should know even if they work for a vendor.
+AWS’s public FDE description is explicit about leaving systems, knowledge graphs, runbooks, documentation, and trained internal champions.
 
-## Interview loops
+## Interviews
 
-### Palantir
+Palantir’s live getting-hired hub lists six competencies: the phone interview, writing good code, analyzing efficiency, navigating open-ended questions, solving technical problems, and working inside existing systems. There is **no official page titled “decomposition” or “decomp.”** The closest official pages are Solving Technical Problems and Navigating Open-Ended Questions. Official open-ended advice: articulate alternatives and trade-offs, then “Deliver a functioning idea first, then expand it afterwards.” Official process: one or two phone interviews, then onsite, in person or virtual. Candidate reports use “decomposition” / “decomp” and “learning” as round names; those names are not on the official hub. [Getting hired](https://www.palantir.com/careers/getting-hired/), [Open-ended questions](https://www.palantir.com/careers/getting-hired/navigating-open-ended-questions/)
 
-Palantir does not publish a single FDSE loop. Its [Getting Hired](https://www.palantir.com/careers/getting-hired/) page says everyone starts with one or two phone interviews, then an onsite. Engineering competencies include writing good code, analyzing efficiency, navigating open-ended questions, solving technical problems, and working inside existing systems.
+OpenAI’s official interview guide is company-wide, not FDE-specific: résumé review, recruiter or hiring-manager intro, skills assessment, then finals typically 4–6 hours with 4–6 people. AI-tool rules vary by interview. [OpenAI interview guide](https://openai.com/interview-guide/) Anthropic, Google, AWS, Databricks, Snowflake, Ramp, and Anduril likewise publish company or engineering loops, not a numbered FDE round list. Google US FDE posts say that in most instances the position requires in-person interviews.
 
-Candidate reports and prep sites describe a 3–4 week process: recruiter screen, technical screen, onsite rounds that may include decomposition, learning an unfamiliar codebase, re-engineering/debugging, coding, and system design, then a hiring-manager round. Behavioral questions are embedded in technical rounds. Sources: [Aced Palantir FDE guide](https://www.aced.io/guides/palantir-forward-deployed-engineer-interview), [Palantir FDSE process thread](https://www.reddit.com/r/cscareerquestions/comments/1gtsbuj/palantir_fdse_process/). Treat third-party interview reconstructions as unofficial.
+Candidate reports on Blind, Reddit, Glassdoor, and Taro describe take-homes, customer role-plays, dataset analysis, and architecture rounds. Those reports conflict, especially for OpenAI, Anthropic, Databricks, and Snowflake. Treat them as single unofficial accounts. Round-level detail belongs in [16-practitioner-skills-interviews-and-pay.md](16-practitioner-skills-interviews-and-pay.md).
 
-### Other employers
+A serious assessment still needs four exercises: decompose a messy operational problem, debug a foreign repo, run a discovery role-play, and design an eval.
 
-- Anthropic: recruiter, technical use-case, coding, hiring manager, solution design, values. Secondary summaries; confirm with recruiters.
-- Stripe FDE: secondary handbook describes web fundamentals, debugging, API-to-UI, scoping, AI-assisted coding, and a customer simulation.
-- Google FDE interviews, per secondary comparison pages, emphasize coding, agentic system design, and production AI, while Customer Engineer interviews emphasize presentation and the technical win.
-- Business Insider’s March 2026 first-person piece says FDE interviews combine coding with consulting-style case questions.
+## Career paths and risks
 
-A curriculum should include mock loops: decomposition of a messy operational problem, debugging a foreign repo, a customer discovery role-play, and an eval design exercise.
+Reported paths: product engineering, deployment leadership, founding, solutions or customer leadership, internal enterprise FDE. Risks: thin ladders on tiny teams; glue-code atrophy; travel and utilization burnout; hiring managers later reading the resume as a customer-facing track. Orosz warned about the last of these.
 
-## Career paths
+ICONIQ found career pathing is the unsolved part of the model. Ramp puts FDEs on the engineering ladder. Some firms treat the role as a tour of duty. [ICONIQ](https://www.iconiq.com/growth/reports/the-fde-advantage-turning-deployment-into-compounding-value)
 
-Reported paths:
+## Tools
 
-- FDE to product engineering (common at Palantir; many Devs started as Deltas)
-- FDE to product or deployment leadership
-- FDE to founder (Qureshi and Orosz both emphasize this; YC batches have been described as unusually rich in ex-Palantir founders)
-- FDE to solutions, sales, or customer leadership
-- Senior/Staff FDE as hybrid PM-engineer
-- Internal enterprise FDE or AI CoE lead
-
-Risks: thin career ladders at companies with tiny FDE teams; skill atrophy if the work stays glue-code; burnout from travel and utilization.
-
-## Tools mentioned in 2026 sources
-
-Not a required stack, but frequently named: Python, TypeScript, SQL, Spark, cloud IAM, Docker, GitHub, Cursor, Claude Code, Codex, MCP, LangChain, LlamaIndex, vector databases, Braintrust, LangSmith, Arize, Weave, Promptfoo, Snowflake Cortex, Databricks, Palantir Foundry/AIP, OpenAI Agents SDK.
-
-Teach principles and a few representative tools. Do not freeze a 2026 tool list into a multi-year syllabus without a refresh cycle.
-
-Practitioner weeks, Palantir decomposition/learning rounds, Bloomberry skill frequencies, burnout accounts, and conflicting pay snapshots are in [16-practitioner-skills-interviews-and-pay.md](16-practitioner-skills-interviews-and-pay.md).
+Frequently named in 2026: Python, TypeScript, SQL, Spark, cloud IAM, Docker, Cursor, Claude Code, Codex, MCP, vector databases, eval and tracing tools, Foundry/AIP, Snowflake, Databricks. Teach principles and a few representative tools. Do not freeze a 2026 tool list.

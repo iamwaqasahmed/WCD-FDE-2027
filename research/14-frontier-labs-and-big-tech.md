@@ -1,6 +1,8 @@
 # Frontier labs and big tech
 
-Careers-page and reporting snapshot, 30 December 2026. This file extends [02-employer-landscape.md](02-employer-landscape.md) with role splits, travel, pay, and companies that do **not** currently hire FDEs.
+Careers-page and reporting snapshot, 30 December 2026. This file extends [02-employer-landscape.md](02-employer-landscape.md) with role splits, travel, pay, and companies that do **not** currently hire FDEs. Operating-model analysis lives in file 02. Outcome claims live in [18-case-studies-and-outcome-evidence.md](18-case-studies-and-outcome-evidence.md).
+
+Second-pass note: OpenAI’s public FDE page now states that FDEs do not provide professional services, that an FDE is typically unnecessary if existing capabilities already solve the problem, and that DeployCo adds deployment capacity while internal FDE stays connected to Product and Research. Re-open live posts before teaching a pay band.
 
 ## Role split at the labs
 
@@ -15,7 +17,9 @@ Careers-page and reporting snapshot, 30 December 2026. This file extends [02-emp
 
 Anthropic’s FDE posting says the engineer “embeds directly with our most strategic customers,” works with Post-Sales, and travels about 25%. The Applied AI Enterprise posting says the engineer is “a trusted technical advisor” and travels “occasionally.” Pay can overlap: Anthropic Applied AI Commercial is posted at the same $280,000–$320,000 as the FDE seat. [Applied AI Commercial](https://job-boards.greenhouse.io/anthropic/jobs/5483945008).
 
-OpenAI’s FDE FAQ is unusually blunt: “Do FDEs provide professional services? No. FDEs are customer-facing engineers who work alongside professional service partners to solve problems at the frontier of AI.” And: “If it can already be done with existing AI capabilities, an FDE typically isn’t needed.” [OpenAI FDE business page](https://openai.com/business/forward-deployed-engineering/).
+OpenAI’s FDE FAQ is unusually blunt: “Do FDEs provide professional services? No. FDEs are customer-facing engineers who work alongside professional service partners to solve problems at the frontier of AI.” And: “If it can already be done with existing AI capabilities, an FDE typically isn’t needed.” The same page: OpenAI FDE connects engagements to Product and Research; DeployCo adds engineering and deployment capacity. [OpenAI FDE business page](https://openai.com/business/forward-deployed-engineering/).
+
+Live DeployCo FDE US post, 30 December 2026: 4+ years; up to 50% travel; hybrid three days in office; $170,000–$400,000 plus equity. That bar is one year below internal OpenAI FDE. [DeployCo FDE US](https://deploy.co/careers/forward-deployed-engineer-us-new-york).
 
 Bloomberry’s analysis of 1,000 FDE postings warned that companies use “FDE” for three jobs: a builder FDE (about 60%), a rebranded sales engineer (about 30%), and an internal-tools builder (about 10%). [Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/).
 
@@ -38,6 +42,8 @@ Levels.fyi showed a U.S. OpenAI FDE median total compensation of $785,000 on 30 
 U.S. FDE: NYC, SF, Seattle; $280,000–$320,000; 4+ years; MCP servers, sub-agents, agent skills; about 25% travel. London FDE: £225,000–£255,000; 25–50% travel. Staff FDE sits under GTM and owns account-level architecture. Sources: [U.S. FDE](https://job-boards.greenhouse.io/anthropic/jobs/5302966008), [London FDE](https://job-boards.greenhouse.io/anthropic/jobs/5423029008), [Staff FDE](https://job-boards.greenhouse.io/anthropic/jobs/5449229008).
 
 Job posts still say Forward Deployed Engineer. Claude Frontier Academy uses “Frontier Deployed Engineer.” [Business Insider](https://www.businessinsider.com/anthropic-invests-100-m-train-deployed-ai-engineers-fde-2026-10).
+
+Ode with Anthropic hires Member of Technical Staff rather than FDE. Live SF post: 8+ years; 2–5 engineers plus a PM; roughly 75% in code and 25% with clients; 4 days in office; $275,000–$400,000. [Ode MTS](https://jobs.ashbyhq.com/odewithanthropic/0d49754d-051e-4fb4-8bd3-0152ded416b8).
 
 ## Google Cloud and DeepMind
 
@@ -82,7 +88,11 @@ No current FDE postings were found for Inflection, Adept, or Character.AI after 
 | Employer | Experience | Travel where stated |
 | --- | --- | --- |
 | OpenAI FDE | 5+ years | Up to 50% |
+| OpenAI DeployCo FDE | 4+ years | Up to 50% |
 | Anthropic FDE | 4+ years | ~25% U.S.; 25–50% London |
+| Ode Member of Technical Staff | 8+ years | Office 4 days; customer travel % not stated |
+| Scale Frontier Agents Engineer | 4+ years | Not stated |
+| SpaceXSI FDE | 5+ years | Office onsite; customer travel % not stated |
 | Google Cloud FDE III / IV | 5 / 8 years | Not stated on posts reviewed |
 | Meta Senior FDE | 6+ years | Not stated |
 | AWS FDE | 3+ years | 30–50% |

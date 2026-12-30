@@ -1,6 +1,6 @@
 # Education, training, and curricula
 
-Snapshot, 30 December 2026. Formal FDE degrees remain rare. Most 2025–2026 offerings are short certificates, bootcamps, residencies, and employer training. This file extends [07-curriculum-implications.md](07-curriculum-implications.md) with the education market as it actually exists.
+Snapshot, 30 December 2026. Formal FDE degrees remain rare. Most 2025–2026 offerings are short certificates, bootcamps, residencies, and employer training. This file inventories the education market. It does not design a curriculum. Research implications for later design are in [07-curriculum-implications.md](07-curriculum-implications.md).
 
 ## The documented gap
 
@@ -54,7 +54,7 @@ Fellowships and residencies are usually employer- or investor-tied:
 - Palantir American Tech Fellowship and ShipOS ATF train builders and shipbuilding organizations on Foundry/AIP. [ATF veterans](https://www.firstbreakfast.com/p/the-american-tech-fellowship-for), [ShipOS ATF](https://www.palantir.com/shipos-atf/)
 - a16z FDE Fellowship: eight-week community of practicing FDEs, not a beginner bootcamp. Cohort 2 applications closed 31 December 2026. [a16z FDE Fellowship](https://build.a16z.com/fellowships/fde)
 - OpenAI Residency is a six-month research-and-engineering on-ramp, not an FDE residency. [OpenAI Residency](https://openai.com/index/openai-residency/)
-- Anthropic Claude Frontier Academy: $100 million; target 10,000 Frontier Deployed Engineers by end of 2027; nomination-only; simulated enterprise deployment then 12 weeks at the engineer’s own organization. [Anthropic](https://www.anthropic.com/news/claude-frontier-academy), [program page](https://claude.com/programs/frontier-academy), [CNBC](https://www.cnbc.com/2026/10/02/anthropic-to-invest-100-million-to-train-ai-engineer-talent.html)
+- Anthropic Claude Frontier Academy: $100 million; target 10,000 Frontier Deployed Engineers by end of 2027; nomination-only; simulated enterprise deployment then 12 weeks at the engineer’s own organization. Anthropic’s official training title is Frontier Deployed Engineer. Credly shows a “Claude Frontier Deployed Resident” badge issued 7 December 2026; first full Frontier Deployed Engineer badges were still expected in early 2027. [Anthropic](https://www.anthropic.com/news/claude-frontier-academy), [program page](https://claude.com/programs/frontier-academy), [Credly](https://www.credly.com/badges/4fc23637-cac7-41b4-93fe-5eb31266c0be/public_url), [CNBC](https://www.cnbc.com/2026/10/02/anthropic-to-invest-100-million-to-train-ai-engineer-talent.html)
 - DXC / Anthropic alliance plans Claude-certified FDEs. Later reporting cited a smaller certified headcount than the announced ambition. [Anthropic DXC](https://www.anthropic.com/news/dxc-anthropic-alliance), [DXC](https://dxc.com/newsroom/06112026-dxc-and-anthropic-announce-multi-year-global-alliance-to-bring-ai-into-mission-critical-enterprise-systems)
 
 ## Internal onboarding that is publicly described
@@ -103,13 +103,13 @@ The pedagogical literature that best matches FDE is older than the title.
 
 ## What new grads lack
 
-OpenAI asks for 5+ years including customer-facing work. Anthropic asks for 4+ years. Palantir still hires new grads and interns as FDSEs. Naman Pandey cites analysis that most FDE postings asking for experience want 3–5 years, and only about 12% are entry level.
+OpenAI asks for 5+ years including customer-facing work. Anthropic asks for 4+ years. Palantir still hires new grads and interns as FDSEs. Among Palantir, OpenAI, Anthropic, Google Cloud, AWS, Databricks, Snowflake, Ramp, and Anduril posts checked on 30 December 2026, Palantir was the only employer with a clearly live new-grad FDE track. Bloomberry’s January 2026 census of 1,000 postings found that, among jobs specifying experience, 12% asked for 0–2 years and 60% asked for 3–5 years. Naman Pandey cites analysis that most FDE postings asking for experience want 3–5 years, and only about 12% are entry level.
 
 Broader graduate-readiness evidence: BairesDev Q2 2026 found 38% of senior developers saying university training does not match real-world work. [BairesDev PDF](https://www.bairesdev.com/files/Exec_Summary_Dev_Barometer_Q2_2026.pdf). A CityU/COMPSAC 2026 study found graduates rating themselves 4.45/5 while senior engineers rated them 3.14. [CityU](https://asi.cs.cityu.edu.hk/news/expectations-diverge.html). A 2026 William & Mary study found GenAI raising demand for output evaluation, while architecture, debugging, and critical thinking remained central. [arXiv](https://arxiv.org/html/2604.06342v1). Resume.org, reported by HR Dive, found more than half of hiring managers saying recent grads were unprepared. [HR Dive](https://www.hrdive.com/news/recent-grads-unprepared-for-workforce/747746/).
 
 ## International training
 
-A directory lists 69 India FDE programs, of which 38 claim a certificate; the directory itself says it does not verify provider claims. [fdecourseindia.com](https://fdecourseindia.com/directory/). UK examples include [Makers](https://makers.tech/bootcamp-courses), [AIU CFDE](https://aiu.ac/training/cfde/), and [School of Core AI](https://schoolofcoreai.com/forward-deployed-engineer-course-in-london). Germany’s [TavaLab](https://www.tavalab.de/weiterbildungen/future-skills-vibe-coding) offers an eight-week Bildungsgutschein-eligible AI FDE course. Singapore’s CognitioLabs is noted above.
+A directory lists 69 India FDE programs, of which 38 claim a certificate; the directory itself says it does not verify provider claims. [fdecourseindia.com](https://fdecourseindia.com/directory/). UK examples include [Makers](https://makers.tech/bootcamp-courses), [AIU CFDE](https://aiu.ac/training/cfde/), and [School of Core AI](https://schoolofcoreai.com/forward-deployed-engineer-course-in-london). Germany’s [TavaLab](https://www.tavalab.de/weiterbildungen/future-skills-vibe-coding) offers an eight-week Bildungsgutschein-eligible AI FDE course. Singapore’s CognitioLabs is noted above. Saudi Digital Academy announced a six-week FDE program starting 10 January 2027 for employed Saudi tech professionals. [SPA](https://spa.gov.sa/en/N2766104) Tuwaiq Academy ran a Saudi-only FDE bootcamp from 20 December 2026. [Tuwaiq](https://tuwaiq.edu.sa/bootcamp/wEWRebgL/view) In the Philippines, Amihan announced an FDE Academy aimed mainly at the U.S. market. [GMA](https://www.gmanetwork.com/news/money/companies/1008415/tech-firm-amihan-investing-1m-build-pool-of-ai-engineers-for-ph/story/) In China, 封面新闻 reported a Lenovo + 电子标准院 FDE training certificate; Tencent Cloud published an ADP FDE certification; 财联社 reported a Tencent plan to train 10,000 FDE practitioners in a year. Those are company or press claims, not a national qualification. [Cover News](https://www.thecover.cn/news/itZEIUyzy/KH90qSdq8Jkw==), [Tencent Cloud ADP](https://adp.tencent.com/zh/blog/tencent-cloud-adp-fde-methodology-kpmg-partnership), [财联社](https://news.qq.com/rain/a/20261206A0D6MS00) Andela said the first 80 AI Academy participants completed FDE training. [Andela](https://www.prnewswire.com/news-releases/andela-scales-ai-academy-to-support-enterprise-upskilling-and-ai-fluent-talent-pipelines-302683367.html) Japan FDE Association is designing a private 5-to-1 grade FDE exam. The association’s own certification page says the exam is not a national qualification, and the exam format was still being designed. [Japan FDE Association](https://japan-fde.org/certification)
 
 ## Skill clusters synthesized from this education pass
 
@@ -127,6 +127,10 @@ A directory lists 69 India FDE programs, of which 38 claim a certificate; the di
 ## Unverified or failed fetches
 
 McKinsey’s featured-insights Technical Academy article returned 403; the careers learning page was used instead. Texas Instruments FAST, a 2025 Google Cloud CE apprenticeship posting, and Mistral’s Head of FDE Learning Programs posting could not be re-fetched and are omitted as primary citations. Johns Hopkins Imagine listed a Ganesh FDE class in search, but the fetched URL resolved to a generic career hub. ForwardEngineer.net returned HTTP 500. O’Reilly book pages returned 403.
+
+## Books in the 2026 market
+
+Trade books multiplied faster than university programs. Treat them as practitioner or market texts, not as scholarship. Several marketing pages repeat the MIT 95% claim. Inventory and grading notes are in [10-media-books-talks-and-academic.md](10-media-books-talks-and-academic.md).
 
 ## Curriculum implication
 

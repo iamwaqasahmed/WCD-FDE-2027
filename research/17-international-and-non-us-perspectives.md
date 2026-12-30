@@ -1,76 +1,187 @@
 # International and non-U.S. perspectives
 
-Snapshot, 30 December 2026. This file extends the short international notes in [02-employer-landscape.md](02-employer-landscape.md) and [04-labor-market-and-compensation.md](04-labor-market-and-compensation.md). Posting growth is not an employment census. No ILO, OECD, Eurostat, ONS, Statistics Canada, ABS, or Singapore MOM employment-stock series for FDE was found.
+Posting growth is not an employment census. No ILO, OECD, Eurostat, ONS, Statistics Canada, ABS, Singapore MOM, Japan MHLW, India MoSPI, China NBS, or Brazil IBGE employment-stock series for FDE was found. Snapshot: 30 December 2026.
+
+A search of ONS SOC 2020, Statistics Canada NOC 2021, and ILO ISCO-08 files found no “forward deployed engineer” title. Japan’s FDE Jobs site states that Japanese official statistics have no FDE occupation category. Singapore is the exception: from 1 January 2027, MOM lists Forward Deployed Engineer on the Shortage Occupation List. That listing is an immigration signal, not a census.
+
+Coverage is uneven. China, Taiwan, Brazil, and Saudi Arabia have the strongest local hiring, journalism, and policy signals in the later regional pass. Nigeria, Kenya, Vietnam, and the Philippines remain thinner: a few job posts, partner programs, or export-oriented talent schemes, with little independent local reporting.
+
+Dedicated Wikipedia articles exist in English, Swedish, Korean, Hebrew, Urdu, and Karakalpak. French, German, Japanese, Chinese, Portuguese, Spanish, and Dutch Wikipedia pages for the title returned 404 in this pass. Wikidata item [Q139672314](https://www.wikidata.org/wiki/Q139672314) lists those six Wikipedia sitelinks.
 
 ## Local names
 
-The English title is widely used. Local languages and adjacent titles still matter.
-
 | Market | Local or adjacent names | Source |
 | --- | --- | --- |
-| France | *ingénieurs déployés sur le terrain*, *ingénieur déployé chez le client*, *ingénieur embarqué*; H Company uses *ingénieurs intégrés* | [OpenAI FR](https://openai.com/fr-FR/business/forward-deployed-engineering/), [Shakers](https://blog.shakersworks.com/fr/quest-ce-quun-forward-deployed-engineer), [H Company Wikipedia](https://fr.wikipedia.org/wiki/H_Company) |
-| India | Infosys “frontier engineers”; Cognizant “Frontier Certified Engineers” | [Moneycontrol](https://www.moneycontrol.com/news/business/information-technology/infosys-to-hire-6-000-forward-deployed-engineers-over-the-next-few-years-ceo-parekh-13982062.html), [AIM](https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder) |
-| Japan | フォワードデプロイドエンジニア; Japan FDE Association contrasts FDE with SIer/SE, SaaS CS, and consulting | [Japan FDE Association](https://japan-fde.org/what-is-fde), [e-Words](https://e-words.jp/w/FDE.html) |
-| Israel | Hebrew Wikipedia: *הנדסה בפריסה קדמית*; Calcalist: *מהנדס בהצבה קדמית* | [Hebrew Wikipedia](https://he.wikipedia.org/wiki/%D7%94%D7%A0%D7%93%D7%A1%D7%94_%D7%91%D7%A4%D7%A8%D7%99%D7%A1%D7%94_%D7%A7%D7%93%D7%9E%D7%99%D7%AA_(FDE)), [Calcalist](https://www.calcalist.co.il/calcalistech/article/hy004gllwql) |
-| Korea | Korean Wikipedia article exists; conglomerates training in-house FDEs for AX | [Korean Wikipedia](https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%9B%8C%EB%93%9C_%EB%94%94%ED%94%8C%EB%A1%9C%EC%9D%B4%EB%93%9C_%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4), [Seoul Economic Daily](https://en.sedaily.com/business/2026/12/30/engineers-who-find-and-fix-corporate-ai-problems-are-in) |
-| Sweden | Swedish Wikipedia; Computer Sweden coverage | [Swedish Wikipedia](https://sv.wikipedia.org/wiki/Forward_Deployed_Engineer), [Computer Sweden](https://computersweden.se/article/4083503/heta-nya-ai-jobbet-forward-deployed-engineer.html) |
-| Germany | No dedicated German Wikipedia article; nearest analogue *Verbindungsingenieur*; ads still use the English title | [Verbindungsingenieur](https://de.wikipedia.org/wiki/Verbindungsingenieur), [HSO](https://www.hso.com/de/karriere/stellenangebote/forward-deployed-engineer-mwd-bundesweit/) |
-| Canada | Employers sometimes tweak the title because “engineer” is a protected provincial title | [The Logic](https://thelogic.co/news/forward-deployed-engineer-consulting/), [Engineers Canada](https://engineerscanada.ca/become-an-engineer/use-of-professional-title-and-designations) |
+| France | *ingénieurs déployés sur le terrain*; Le Parisien: *ingénieur commando* | [OpenAI FR](https://openai.com/fr-FR/business/forward-deployed-engineering/), [Le Parisien](https://www.leparisien.fr/economie/entreprise/emploi-forward-deployed-engineer-le-nouvel-ingenieur-commando-en-mode-ia-tres-demande-08-10-2026-6YHYSQPWRJCK7DUM6HFSDHPP3I.php) |
+| Germany | No German Wikipedia FDE article. Older analogue: *Verbindungsingenieur* | [Verbindungsingenieur](https://de.wikipedia.org/wiki/Verbindungsingenieur) |
+| China | 前线部署工程师, 前沿部署工程师, 前置部署工程师, 现场部署工程师, FDE. Older titles: 驻场工程师, 交付工程师, 实施顾问 | Employer posts; MIIT notices |
+| Taiwan | 前線部署工程師, 前進部署工程師, 前端部署工程師, 前線佈署工程師. 104 searches work better with `FDE` | [遠見](https://www.gvm.com.tw/article/131491) |
+| Japan | フォワードデプロイドエンジニア. Japanese Wikipedia デプロイエンジニア is a different DevOps role | [Japan FDE Association](https://japan-fde.org/what-is-fde) |
+| Korea | 전방 배치 엔지니어; Korean Wikipedia article exists | Korean Wikipedia; Seoul Economic Daily |
+| India | Infosys “frontier engineers”; TCS “rapid build engineers”; Cognizant “Frontier Certified Engineers” | Company materials |
+| Israel | *הנדסה בפריסה קדמית*; press also uses *מהנדס חזית* and *מהנדס בהצבה קדמית* | Hebrew Wikipedia; Kore Tech |
+| Singapore | Zaobao: 前线部署工程师 | [Zaobao, 14 Dec 2026](https://www.zaobao.com.sg/news/singapore/story20261214-10101659) |
+| Brazil | English title; Valor: *engenheiro de implantação avançada*. Boards also use *engenheiro de implantação* | [Valor](https://valor.globo.com/inovacao/coluna/forward-deployed-engineer-uma-nova-carreira-para-impulsionar-a-inovacao.ghtml) |
+| Spanish-speaking LATAM | Press often keeps the English title; Chilean coverage also uses *ingenieros de despliegue en terreno* | Local press |
+| Gulf | Arabic boards: مهندس نشر أمامي, مهندس نشر ميداني, مهندس ميداني, مهندس الخط الأمامي | Job ads |
+| Vietnam | *kỹ sư triển khai trực tiếp* and the English title | Local ads and reporting |
+| Indonesia | Coverage mostly keeps Forward-Deployed Engineer | Local press |
+| Canada | Title sometimes tweaked because “engineer” is protected | [Engineers Canada](https://engineerscanada.ca/become-an-engineer/use-of-professional-title-and-designations) |
 
-Dedicated Wikipedia articles exist in English, Swedish, Korean, and Hebrew. French, German, and Japanese Wikipedia had no dedicated FDE article in this pass. Wikidata has no occupation item for FDE.
+## China
 
-## Hiring outside the United States
+The first corpus treated China as a gap. By December 2026 the title was in active use.
 
-**London.** OpenAI London FDE: hybrid, relocation, up to 50% travel. Anthropic London FDE: 25–50% travel. Cognition London: five days on site plus travel. Hadean: internally Field Engineer, UK SC clearance, up to 50% travel. UK No10 Innovation Fellowship recruits FDEs into government, typically £85,000–£200,000, no visa sponsorship. Sources: [OpenAI London](https://openai.com/careers/forward-deployed-engineer-london-london-uk/), [Anthropic London](https://job-boards.greenhouse.io/anthropic/jobs/5423029008-28), [Hadean](https://hadean.teamtailor.com/jobs/8851742-forward-deployed-engineer), [No10 FDE](https://fellows.ai.gov.uk/apply/forward-engineers/).
+Chinese cloud and model companies posted FDE roles for customer-site AI delivery: ByteDance / Volcano Engine across multiple cities; Alibaba Cloud in Hangzhou, Beijing, and Shanghai; Tencent Cloud titles mixing FDE with consultant, architect, and delivery language; MiniMax describing industry penetration and data回流 to model iteration; Baidu, Ant, Meituan, Xiaohongshu, and NetEase also appearing on Chinese boards. Siemens China posted XAgent FDE roles in Beijing and Shenzhen. The Shenzhen post, dated 16 October 2026, sits in Sales, asks 3+ years, and includes feeding project patterns back to the XAgent platform. [Siemens Beijing](https://jobs.siemens.com/zh_CN/externaljobs/JobDetail/527014), [Siemens Shenzhen](https://jobs.siemens.com/zh_CN/externaljobs/JobDetail/526045), [MiniMax](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7641891406751287603/detail)
 
-**Paris and France.** OpenAI, Mistral, Microsoft. Shakers counted 194 France-located FDE ads in November 2026 from 107 employers, 140 in Paris; only 11 published pay, ranging €45,000–€170,000. Les Echos quoted a Paris FDE on industrial-zone hotels, early starts, and night coding. Sources: [OpenAI Paris](https://jobs.ashbyhq.com/OpenAI/9ddb1bd1-3ee0-4350-88f7-3710057b8c93), [Les Echos](https://www.lesechos.fr/tech-medias/intelligence-artificielle/ca-veut-dire-dormir-dans-des-hotels-de-zones-industrielles-etre-la-a-5-heures-du-matin-et-coder-en-plein-milieu-de-la-nuit-les-forward-deployed-engineers-la-nouvelle-lubie-des-start-up-dia-2243824), [Le Parisien](https://www.leparisien.fr/economie/entreprise/emploi-forward-deployed-engineer-le-nouvel-ingenieur-commando-en-mode-ia-tres-demande-08-10-2026-6YHYSQPWRJCK7DUM6HFSDHPP3I.php).
+Aggregator indexes listed on the order of 30 to 180 China-located FDE ads depending on title filter. FDE Times’ Chinese jobs page, updated 23 December 2026, listed 33 mainland listings. Those are indexes. Some Tencent and ByteDance titles use FDE for advertising, retail, or game-adjacent delivery. Read the duties.
 
-**Germany.** Beam AI Berlin; Cohere Europe covering London/Paris/Berlin; Anthropic Munich requiring German and English; OpenAI Munich; HSO nationwide. Sources: [Beam AI](https://apply.workable.com/joinbeam/j/EB42E81FB7), [Anthropic Munich](https://job-boards.greenhouse.io/anthropic/jobs/5391016008-109).
+China’s older onsite implementation culture (驻场, 交付) is the local ancestor. The 2026 FDE label sits on top of that culture. Whether field learning changes a platform is the same test used elsewhere.
 
-**Tel Aviv.** Wonderful, Octopus AI, Deloitte Israel, Salesforce Hebrew-speaking Senior FDE, Oligo Security with air-gapped travel. Hebrew Wikipedia notes Deloitte Israel intending to train about 150 FDEs by end-2026. Ness claimed company-wide FDE upskilling of 6,500 employees. Sources: [Salesforce Tel Aviv](https://www.salesforce.com/company/careers/jobs/JR350080/forward-deployed-engineer-hebrew-speaking/), [PC.co.il Ness](https://www.pc.co.il/news/%D7%91%D7%99%D7%A0%D7%94-%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA/459375/).
+Japan’s older onsite pattern is 客先常駐. Nikkei xTECH, 19 April 2024, describes engineers working in the customer’s building, often under SES contracts, sometimes returning to their own company once a month. The Japan FDE Association treats Palantir-style FDE as a different job from SIer/SE contract development. [Nikkei xTECH](https://xtech.nikkei.com/atcl/nxt/column/18/02812/041700002/), [Japan FDE Association](https://japan-fde.org/what-is-fde)
 
-**India.** Indeed India: FDE postings up nearly 19-fold / 1,807% year-on-year in June 2026; sample too small for a reliable median. TCS planned 1–1.5% of associates as FDEs, about 5,900–8,900 people, without saying hire vs retrain. Infosys: 6,000 frontier engineers. AIM also reported Cognizant 5,000 Frontier Certified Engineers, LTM 1,000 AI FDEs, Tech Mahindra FDE unit of more than 2,000. UnearthInsight estimated 75–80% of Indian jobs labelled FDE are really solutions or implementation roles. Han Digital estimated about 1,200 FDE-ready professionals in India. Those are third-party estimates. Sources: [People Matters](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770), [Business Standard / Reuters](https://www.business-standard.com/companies/news/tcs-plans-up-to-8-900-ai-deployment-engineers-seeks-ai-acquisitions-126071200332_1.html), [MIT Sloan India](https://mitsloanindia.com/article/indian-its-fde-bet-will-not-be-proven-by-headcount/).
+India’s software-export history is the other large onsite ancestor. Richard Heeks writes that exports began in 1974; in 1988, 65% of export contracts were carried out wholly at the client site; by 1997/98 more than half of software-services export earnings still came from onsite work. At most just under 5% of 1997/98 exports came from packages. That model exported programming labor. It did not usually own a product that field work was supposed to improve. [Heeks, 1998](https://hummedia.manchester.ac.uk/institutes/gdi/publications/workingpapers/di/di_wp03.pdf)
 
-**Singapore, Tokyo, Dubai.** OpenAI Singapore: hybrid, 50% travel. August Singapore: on-site law-firm work, SGD 42,000–60,000 plus equity, right to work required. OpenAI Tokyo: bilingual Japanese–English. SoftBank SB OAI Japan FDE: theoretical annual pay ¥8.12–20.35 million; posting uses positive-action hiring of women. FDE Jobs listed 382 Japan-based roles on 31 December 2026 and noted no official Japanese FDE occupation code. AWS Dubai Senior FDE: on-site, 30–50% travel. Salesforce Dubai includes Arabic-speaking variants. Sources: [OpenAI Tokyo](https://openai.com/careers/forward-deployed-engineer-tokyo-tokyo-japan/), [SoftBank](https://www.softbank.jp/recruit/career/positions/detail/004813/), [FDE Jobs Japan](https://www.fde-jobs.jp/?lang=ja), [AWS Dubai](https://www.amazon.jobs/en/jobs/10625239/senior-forward-deployed-engineer-aws-forward-deployed-engineering).
+Chinese industrial policy has started using the title. Shanghai’s 2026–2028 advanced-manufacturing plan calls for cultivating 前沿部署工程师（FDE） teams. MIIT notice 工信厅科函〔2026〕414号, dated 27 August 2026 and published 31 August, tells AI application service providers to build 前线部署工程师（FDE）团队 that stay on the customer site. A December 2026 MIIT notice continued the onsite-service theme. Those notices encourage teams and training. They do not create a national occupation, licence, or personal certificate. [Shanghai plan](https://www.shanghai.gov.cn/nw12344/20260109/3c4f820bca7b46cd878efcb121337bdd.html), [MIIT 414](https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_331b6f1d28ad410aa9df711acf42dbfe.html), [MIIT 414 mirror](https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_6fbc038bf15c445ab53b2a94a3f9d4e4.html), [MIIT 531](https://www.miit.gov.cn/jgsj/qyj/wjfb/art/2026/art_e0077ad6688145278b094975cb3097c0.html)
 
-**Toronto, Sydney, Nordics.** The Logic reported Canadian hiring by Google, Thomson Reuters, Cohere, Hopper, and others. Raydar Toronto: CAD $180,000–$260,000. Mixture of Experts describes itself as a Toronto forward-deployed AI engineering firm. AFR reported OpenAI and Anthropic’s first Australian hires likely to be FDEs. Lovable is hiring a Stockholm FDE lead; Databricks Sweden asks for customer travel every 4–8 weeks. Sources: [The Logic](https://thelogic.co/news/forward-deployed-engineer-consulting/), [AFR](https://www.afr.com/technology/speedboats-v-cargo-ships-ai-engineers-are-shaking-up-consulting-20260316-p5oay5), [Lovable](https://jobs.ashbyhq.com/lovable/f8590c0f-5374-4753-839b-e5c7315a71c2), [Databricks Sweden](https://www.databricks.com/company/careers/professional-services-operations/ai-forward-deployed-engineer---sweden-8930381002).
+Platform reports, all indexes:
 
-## Visa, title law, and labor constraints
+- Liepin, September 2025–August 2026: average annual pay ¥408,000, median ¥366,000; June postings +237.21% month-on-month; supply-demand ratio about 0.28; Shanghai 23.33%, Beijing 22.50%. Top skill keyword: 交付, then Agent, 解决方案, 驻场. [Southern Plus](https://static.nfnews.com/content/202609/20/c12837330.html)
+- Maimai, as cited by 数据猿 on 23 October 2026: H1 2026 FDE-related postings up 21×; 37.3% of posting firms were AI-native. Maimai’s 11 December 2026 annual report said FDE postings rose 209× year-on-year. Those two Maimai figures use different windows and should not be collapsed. [Tencent News / 数据猿](https://news.qq.com/rain/a/20261023A0EA0M00), [Maimai](https://maimai.cn/n/platform/homepage/insights/70)
 
-- **UK:** Skilled Worker visas require a licensed sponsor and pay of at least £41,700 or the occupation going rate. SponsorJobs counted 47 London FDE ads at 35 licensed sponsors on 29 December 2026. A sponsor licence does not mean every ad will sponsor. No10 fellowships do not sponsor visas. [GOV.UK](https://www.gov.uk/skilled-worker-visa/your-job), [SponsorJobs](https://sponsorjobs.co/visa-sponsorship-jobs/forward-deployed-engineer/london).
-- **Singapore:** MOM’s 2027 Shortage Occupation List, applying from 1 January 2027, lists Forward Deployed Engineer. Eligible EP applicants need at least three years’ FDE experience. [MOM SOL guide](https://www.mom.gov.sg/maintenance/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook-upcoming.pdf), [COMPASS C5](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol).
-- **India:** Oracle Hyderabad FDE ads state visa sponsorship is not available. [Oracle](https://careers.oracle.com/en/sites/jobsearch/job/355421).
-- **Canada:** titles containing “engineer” generally require a provincial licence. Alberta’s 2023 exemption covers “software engineer,” not “forward deployed engineer” as such. [Engineers Canada](https://engineerscanada.ca/become-an-engineer/use-of-professional-title-and-designations), [APEGA](https://www.apega.ca/news/2023/11/06/notification-of-changes-to-the-engineering-and-geoscience-professions-act-regarding-the-title-of-software-engineer).
-- **Language:** OpenAI Tokyo and SoftBank require Japanese. Some Gulf roles require Arabic. Salesforce Tel Aviv has Hebrew-speaking ads.
+China Telecom said it had trained more than 4,700 智惠工程师 and stationed them with 93 central SOEs. Science and Technology Daily mapped 智惠工程师 to FDE and described Echo / Delta / Foundry roles. Economic Reference used 智惠工程师 without saying all 4,700 are FDEs. Treat 4,700 as a company figure for onsite “smart engineers,” not an audited FDE census. [Economic Reference](http://jjckb.xinhuanet.com/20261209/cb9cfc1c38ef4733a89716f6064279ab/c.html), [Science and Technology Daily](https://www.stdaily.com/web/gdxw/2026-09/11/content_579510.html)
 
-Travel is a labor condition. OpenAI international ads commonly require up to 50% travel. Critiques note the burden falls harder on caregivers and on people whose visa status makes frequent border crossing complicated. [LeadDev](https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde), [LMVersity](https://lmversity.com/roles/forward-deployed-engineer/orientation/what-the-critics-get-right).
+数据猿’s 23 October 2026 critique is the clearest Chinese statement of the local test: same title, two realities. One is productized field engineering. The other is onsite delivery under a new name. Project-day billing pushes the role toward implementation or outsourcing. [Tencent News](https://news.qq.com/rain/a/20261023A0EA0M00)
 
-## Additional labor-market figures
+SCMP, 25 October 2026, reported Chinese tech giants offering packages approaching 1 million yuan. The live page was paywalled after the lede in this pass. Treat the figure as journalism, not a survey. [SCMP](https://www.scmp.com/tech/tech-trends/article/3371925/chinas-tech-giants-are-paying-1-million-yuan-new-kind-ai-engineer)
 
-Keep these separate from U.S. series.
+每日经济新闻, 29 September 2026, interviewed Alibaba Cloud VP 霍嘉. He said Alibaba Cloud does not treat FDE as a profit center, prefers outcome-based fees and long service contracts, and that FDE should act as a product accelerator. [NBD](https://www.nbd.com.cn/articles/2026-09-29/4595127.html)
 
-- Indeed India: nearly 19-fold / 1,807% in June 2026.
-- Revelio Labs, as cited by Seoul Economic Daily: worldwide new FDE postings rose more than 60-fold from early the previous year; average U.S. posted FDE pay $193,000.
-- CNBC, citing LinkedIn: median FDE pay $199,000; Gen Z a large share of FDE hires.
-- LinkedIn Economic Graph: Gen Z 68% of Forward Deployed hires; women 18%.
-- Calcalist cited Draup for about 2,800 UK FDE workers; not independently verified on a Draup primary page in this pass.
-- Business Insider later corrected that its Indeed 729% figure was an indexed value, not a raw post count.
+财联社, 6 December 2026, reported ByteDance, Alibaba, Tencent, and A-share software firms building FDE teams. It said Tencent planned to train 10,000 FDE practitioners in a year; 软通动力 had formed a DTS FDE customer-engineering center; and 神州数码 chairman 郭为 called for in-house FDE teams. The same piece noted that many domestic projects are still staffed by mixed product, R&D, and delivery teams, and that Tencent FDE posts often sit in product while ByteDance posts more often sit in R&D. Those are reported claims, not a census. [财联社](https://news.qq.com/rain/a/20261206A0D6MS00)
 
-No union was found that has organised specifically around FDEs.
+封面新闻, 6 November 2026, reported a Lenovo + 电子标准院 FDE training certificate and cited 猎聘 for a 0.28 supply-demand ratio. The 0.28 figure matches the Liepin index already cited above; it was not independently re-counted on a 猎聘 primary page. [Cover News](https://www.thecover.cn/news/itZEIUyzy/KH90qSdq8Jkw==)
+
+Tencent Cloud published an ADP FDE certification and 25 industry scenario packs, with KPMG China as a joint delivery partner. The method aims at 70% reuse and 30% customization. [Tencent Cloud ADP](https://adp.tencent.com/zh/blog/tencent-cloud-adp-fde-methodology-kpmg-partnership)
+
+OpenAI’s 30 December FDE board listed UAE, Singapore, Tokyo, Seoul, and Western cities, not mainland China. Anthropic’s FDE board listed U.S., Paris, Munich, London, and Tokyo seats. Google Cloud Greater China architect titles are adjacent, not identical to FDE.
+
+## India
+
+Indeed India: FDE postings nearly 19× / +1,807% year-on-year in June 2026; nearly 16× in July; over 6× in August. Indeed said its India FDE sample was too small for a reliable median. Glassdoor India’s ₹12 lakh average, n=28, is not an Indeed figure. [People Matters](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770), [Indian Express](https://indianexpress.com/article/education/india-1807-percent-surge-forward-deployed-engineer-jobs-salary-trends-manager-levels-courses-best-cities-indeed-survey-10919861/), [AIM, 29 Dec 2026](https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder)
+
+Company targets are announcements, not a count of people currently doing Palantir-style FDE work:
+
+| Firm | Public claim | Caveat |
+| --- | --- | --- |
+| TCS | 1–1.5% of associates as FDEs, about 5,900–8,900 | CEO did not say hire versus retrain |
+| Infosys | 6,000 “frontier engineers” over the next few years | Moneycontrol’s “hire 6,000 Forward Deployed Engineers” headline is stronger than Parekh’s “frontier engineers” wording |
+| Cognizant | Scale to 5,000 Frontier Certified Engineers and 10,000 Frontier Business Operators | First-party release does **not** use the FDE title, and says the roles are set apart from FDEs by permanence and industry domain depth. [Cognizant, 9 Jul 2026](https://news.cognizant.com/2026-07-09-Cognizant-to-scale-to-5,000-Frontier-Certified-Engineers-and-10,000-Frontier-Business-Operators) |
+| Wipro | AI-native unit with “over 2,000 engineers, including FDEs” | CEO did not say how many are FDEs. [Wipro transcript, 16 Oct 2026](https://www.wipro.com/content/dam/nexus/en/investor/corporate-governance/stock-exchange-filing/transcript-of-the-analyst-institutional-investor-meeting-16-oct-2026.pdf) |
+| HCLTech | Elite-cadre freshers to become FDEs over 2–3 years; enterprise FDE Academy | Training plan, not a current bench count |
+| LTM / Tech Mahindra | LTM targeting 1,000 AI FDEs; Tech Mahindra FDE unit of more than 2,000 | AIM reporting of company statements |
+
+Supply estimates disagree and should not be averaged. Han Digital’s Saravanan Balasundaram, via AIM: about 1,200 FDE-ready professionals. UnearthInsight, via Hindu BusinessLine on 18 September 2026: about 900 experienced FDEs in India against about 4,650 announced or implied roles by 2027. The same UnearthInsight estimate says 75–80% of Indian jobs labelled FDE are really solutions or implementation roles. [Hindu BusinessLine](https://www.thehindubusinessline.com/info-tech/india-emerges-as-key-fde-talent-hub-as-ai-deployment-demand-outpaces-supply/article71481186.ece)
+
+Indian IT CEOs have argued that labs entering services validates the market. Critics inside the industry say FDE is another value-added service on top of SAP, Oracle, and Workday work. Some India roles titled FDE are night-shift support for U.S. customers. Oracle Hyderabad FDE ads state visa sponsorship is not available. MIT Sloan India: headcount targets do not prove economics.
+
+## United Kingdom, France, Germany, Nordics
+
+**UK.** OpenAI London FDE ads: hybrid, relocation, up to 50% travel. No10 Innovation Fellowship recruits FDEs into government: typically £85,000–£200,000, 6–12 months, Security Check, and the legal right to work in the UK without employer sponsorship. [Fellowship FDE page](https://fellows.ai.gov.uk/apply/forward-engineers/) UK Skilled Worker rules still require a licensed sponsor and a going rate. FDE is not a named SOC title. A sponsor licence does not mean every ad will sponsor. Calcalist cited Draup for about 2,800 UK FDE workers; that figure was not independently verified on a Draup primary page.
+
+**France.** Les Echos, 23 July 2026, quoted a Paris FDE: industrial-zone hotels, 4–5 a.m. starts, night coding; “not hyper sexy.” The article is paywalled after the lede. [Les Echos](https://www.lesechos.fr/tech-medias/intelligence-artificielle/ca-veut-dire-dormir-dans-des-hotels-de-zones-industrielles-etre-la-a-5-heures-du-matin-et-coder-en-plein-milieu-de-la-nuit-les-forward-deployed-engineers-la-nouvelle-lubie-des-start-up-dia-2243824)
+
+Le Parisien, 8 October 2026, called the role an *ingénieur commando*. OpenAI Deployment Company CTO Arnaud Fournier said the firm had 350 FDEs and aimed for 500 in 12 months. Reej listed junior FDE pay at €36,000–€38,000. Sibyl’s Nicolas Daveau quoted European junior pay of €70,000–€80,000 and a wider €100,000–€300,000 band. Those are interviewee claims, not a survey. [Le Parisien](https://www.leparisien.fr/economie/entreprise/emploi-forward-deployed-engineer-le-nouvel-ingenieur-commando-en-mode-ia-tres-demande-08-10-2026-6YHYSQPWRJCK7DUM6HFSDHPP3I.php)
+
+Shakers counted 194 France-located ads titled Forward Deployed Engineer in November 2026, from 107 employers, 140 in Paris. Only 11 published pay, ranging €45,000–€170,000. This is a private job-index snapshot. [Shakers](https://blog.shakersworks.com/fr/quest-ce-quun-forward-deployed-engineer)
+
+Mistral Paris ads use both “Forward Deployed Engineer” and “Applied AI Engineer.” A Defense FDE ad requires French citizenship and clearability. [Mistral Defense](https://jobs.ashbyhq.com/Mistral.AI/8ba58450-68eb-4009-a34b-b9d402414f39)
+
+**Germany.** Anthropic Munich FDE requires fluent German and English. Computerwoche, 24 June 2026, translating Computerworld, warned of vendor lock-in and knowledge leaving with the FDE team. Gartner’s Nader Henein was quoted that FDE availability is especially hard outside the United States. [Computerwoche](https://www.computerwoche.de/article/4186061/forward-deployed-engineers-vom-ki-anbieter-lohnt-sich-das.html) German police Palantir deployments are a separate sovereignty debate.
+
+**Sweden.** Swedish Wikipedia cites Computer Sweden and Lovable. Computer Sweden reported an 800% rise in FDE ads from January to September 2025. Editor-in-chief Marcus Jerräng later called vendor FDEs modern time-and-motion men who need the keys to the firm, and asked who owns the knowledge they extract. [Computer Sweden](https://computersweden.se/article/4083503/heta-nya-ai-jobbet-forward-deployed-engineer.html), [Computer Sweden column](https://computersweden.se/article/4171658/de-nya-tidsstudiemannen-vill-ha-nycklarna-till-ditt-foretag.html)
+
+## Israel, Japan, Korea, Singapore, Australia, Canada
+
+**Israel.** Hebrew Wikipedia notes Deloitte Israel intending to train about 150 FDEs by end-2026. Kore Tech, 17 August 2026, said Deloitte Israel was finishing a cohort of about 20 and aiming for about 150. ICE, 24 November 2026, said about 100 had been trained and the firm still aimed for about 150. [Kore Tech](https://www.koretech.co.il/deloitte-israel-will-train-150-fde-engineers-by-end-2026/), [ICE](https://www.ice.co.il/digital-140/news/article/1138953) Ness CEO Shachar Efal said the company upskilled all 6,500 employees toward FDE capability. That is a company claim of training, not 6,500 people working as FDEs.
+
+**Japan.** Japan FDE Association (一般社団法人日本FDE協会) was founded May 2026 and registered 17 September 2026. Representative: 前川員範. It contrasts FDE with SIer/SE, SaaS CS, and consulting, and is designing a private 5-to-1 grade exam that is **not** a national qualification. Exam format was still “being designed” on the live certification page. [japan-fde.org](https://japan-fde.org/what-is-fde), [about](https://japan-fde.org/about), [certification](https://japan-fde.org/certification)
+
+FDE Jobs Japan, stamped 31 December 2026: 382 Japan-based FDE and related roles; 363 titled FDE; 181 companies hiring FDE-titled roles. It states there is no FDE category in Japanese official statistics. [fde-jobs.jp](https://www.fde-jobs.jp/?lang=ja)
+
+OpenAI Tokyo requires bilingual Japanese–English. SoftBank / SB OAI Japan FDE: theoretical annual pay ¥8,123,000–¥20,346,200; business Japanese required; 5+ years; eval-based feedback loops. [OpenAI Tokyo](https://openai.com/careers/forward-deployed-engineer-tokyo-tokyo-japan/), [SoftBank](https://www.softbank.jp/recruit/career/positions/detail/004813/)
+
+**Korea.** Seoul Economic Daily, 30 December 2026: conglomerates and startups expanding FDE ranks for AX; large firms already running in-house FDE training; a “star FDE” cannot fix organisational AX without worker participation. It cited Revelio Labs for worldwide new FDE postings up more than 60-fold and average U.S. posted pay of $193,000. The same article traces Palantir origin to 2005 CIA collaboration. That date conflicts with the origin record in [01-origins-and-definition.md](01-origins-and-definition.md). Teach the range, not the Korean article’s 2005 line. [Seoul Economic Daily, 30 Dec](https://en.sedaily.com/business/2026/12/30/engineers-who-find-and-fix-corporate-ai-problems-are-in)
+
+**Singapore.** MOM’s November 2026 SOL employer guide, applying from 1 January 2027, lists Forward Deployed Engineer as infocomm occupation 21. Eligible title: “Forward deployed engineer.” Additional requirement: at least three years as a Forward Deployed Engineer. Supporting agency: IMDA. Infocomm SOL roles can also qualify for a 5-year EP. As of 30 December 2026 the public SOL HTML page still showed the earlier list. [MOM SOL guide PDF](https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook-upcoming.pdf)
+
+**Australia.** “Forward deployed engineer” is not an ANZSCO title. Secondary migration sites map software-building FDE work to Software Engineer 261313. That mapping is an inference from duties, not an official FDE code. OpenAI Sydney FDE ads: hybrid, relocation, up to 50% travel.
+
+**Canada.** The Logic reported Google, Thomson Reuters, Cohere, Hopper, Accenture, PwC Canada, BCG and others hiring, and employers using “language tweaks” because Canada restricts the title engineer. Alberta’s 2023 exemption covers “software engineer,” not “forward deployed engineer” as such. NOC 21231 is on the Global Talent Stream Category B list. FDE is not named on that list. [The Logic](https://thelogic.co/news/forward-deployed-engineer-consulting/), [APEGA](https://www.apega.ca/news/2023/11/06/notification-of-changes-to-the-engineering-and-geoscience-professions-act-regarding-the-title-of-software-engineer)
+
+## Taiwan, Hong Kong, and Southeast Asia
+
+《遠見》, 13 July 2026, interviewed Dcard/GNTC, 杰倫智能, Google Cloud APAC, and others. It described FDE as on-site discovery, build, and scale, and noted hiring difficulty. [GVM](https://www.gvm.com.tw/article/131491)
+
+Taiwan uses several Chinese renderings; 104 searches work better with `FDE`. Live ads on 30 December included 十論科技 at NT$800,000–1,500,000. Google Cloud posted a Forward Deployed Engineering Manager, AI, in Taipei: 8 years of cloud or customer-facing technical work, 3 years managing an FDE or similar team, APAC cloud experience. BCG X posted Senior Forward Deployed AI Engineer seats for Taipei, Shanghai, Hong Kong, and Shenzhen, requiring English plus Mandarin or Cantonese and 60–70% travel. [104 / 十論](https://www.104.com.tw/job/92xbd), [Google Careers](https://www.google.com/about/careers/applications/jobs/results/138859545366536902-forward-deployed-engineering-manager-ai-google-cloud), [BCG X](https://careers.bcg.com/global/en/job/59684/-Senior-Forward-Deployed-AI-Engineer-Greater-China-BCG-X)
+
+Hong Kong coverage is thinner. BytePlus posted an FDE lead role. Alibaba Cloud used FDE language for Prudential’s AI Underwriter. HKU / FT Chinese said the title was still unfamiliar and that local demand would likely be service-type FDE for finance. HKU pay bands of about HK$18,000 to over HK$100,000 a month were not independently checked against live ads. [ByteDance](https://joinbytedance.com/search/7644114924105140533), [HKU](https://www.hkubs.hku.hk/sc/research/thought-leadership/ft-chinese-column/why-forward-deployed-engineers-are-in-high-demand-in-the-ai-era/)
+
+Indonesia: local press reported Google Cloud expanding FDE teams. Avanade posted an FDE Lead in Jakarta to scale a Microsoft-stack track from 20 engineers at launch to more than 100 practitioners, including re-skilling traditional delivery engineers. [Avanade](https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/forward-deployed-engineer-lead_r00353213)
+
+Vietnam journalism is thinner; much visible work is Japan-facing IT services, including FPT and Rikkeisoft. FPT Smart Cloud posted an FDE seat whose working location is Tokyo and whose Japanese N1 requirement is explicit. A Google Vietnamese-language FDE URL returned 404 on 30 December. Decree 393/2026/NĐ-CP, issued 20 October 2026 and effective 5 December 2026, replaced the prior foreign-worker permit decree. [FPT](https://fpt.com/en/news/fpt-and-naver-cloud-form-strategic-alliance-to-fuel-ai-innovation-across-asia-pacific-and-beyond), [Decree 393](https://vanban.chinhphu.vn/?docid=220059&pageid=27160)
+
+Philippines: Thinking Machines posted an FDE seat in Taguig: 5+ years, hybrid, on-site at NCR client locations as needed, platform-agnostic delivery. Amihan announced an FDE Academy aimed mainly at the U.S. market. Inquirer’s “P64 billion” conversion of Amihan’s $1 million figure is wrong. [Thinking Machines](https://apply.workable.com/j/B25AFA826E), [GMA](https://www.gmanetwork.com/news/money/companies/1008415/tech-firm-amihan-investing-1m-build-pool-of-ai-engineers-for-ph/story/)
+
+## LATAM, Africa, Gulf
+
+AWS’s official FDE country list includes Brazil, Mexico, and Saudi Arabia among 15 countries. Live AWS FDE jobs were confirmed in São Paulo and Dubai, not in Mexico City or Riyadh, on the 30 December check.
+
+Brazil is the strongest Latin American market in this pass. AWS, Google Cloud, Meta, Salesforce, and Databricks posted São Paulo or Brazil FDE seats. The live AWS São Paulo FDE II post asks 30–50% travel. TI Inside asked whether local “FDE” offers were bodyshop staffing under a new name. OpenAI’s 30 December board showed São Paulo Applied AI / partner roles, not an FDE title. [TI Inside, 16 Oct 2026](https://tiinside.com.br/16/10/2026/fde-no-brasil-inovacao-ou-bodyshop-com-novo-nome/), [AWS São Paulo](https://www.amazon.jobs/en/jobs/10578998/forward-deployed-engineer-aws-forward-deployed-engineering)
+
+Mexico: Google Cloud posted a Spanish/English GenAI FDE seat covering Mexico City, Santiago, Bogotá, Buenos Aires, and Lima. For Mexico applicants, only Mexican citizens would be evaluated, citing Article 7 of the Federal Labor Law. Cognition and Toku also posted Mexico FDE roles. AWS lists Mexico as an FDE customer country; no live AWS Mexico City FDE job was found. Chile: Diario Financiero profiled a Cognition FDE; La Tercera reported Wonderful’s Santiago team of FDEs and deployment strategists. [Google Spanish/English FDE](https://www.google.com/about/careers/applications/jobs/results/80148188538774214-forward-deployed-engineer-generative-ai-google-cloud-spanish-english), [La Tercera, 21 Dec 2026](https://www.latercera.com/pulso/noticia/los-planes-en-chile-de-wonderful-startup-ligada-al-uso-de-ia-en-las-empresas-y-valorada-en-us5000-millones/)
+
+Nigeria and Kenya remain thin. No OpenAI, Anthropic, AWS, or Google FDE seat was found in Lagos or Nairobi. Sand Technologies posted a permanently embedded FDE inside Nigeria’s Ministry of Health: on-site four days a week, 12–24+ months, 5+ years. Sand’s own posting also said it planned 80+ FDEs supporting Health Operating System expansion; that is a company figure. Andela said the first 80 AI Academy participants completed FDE training, including a named Nigerian graduate. That is a talent-export signal. Scrums.com posted Nairobi FDE roles that are location-based remote for UK/Europe/East Africa hours. [Sand Tech Nigeria](https://job-boards.eu.greenhouse.io/sandtechholdingslimited/jobs/4836497101), [Andela](https://www.prnewswire.com/news-releases/andela-scales-ai-academy-to-support-enterprise-upskilling-and-ai-fluent-talent-pipelines-302683367.html), [Scrums Nairobi](https://www.scrums.com/jobs/forward-deployed-engineer-nairobi-senior)
+
+South Africa: AWS told the Johannesburg summit that South Africa would get FDE teams, with no timeline. AWS’s official country list still omitted South Africa, Nigeria, and Kenya. Salesforce ran a Johannesburg partner FDE workshop in October 2026. [Hypertext](https://htxt.co.za/2026/08/aws-will-roll-out-its-forward-deployed-engineers-in-south-africa/)
+
+Gulf: OpenAI posted FDE UAE, Abu Dhabi: 5+ years, hybrid three days, relocation, up to 50% travel. AWS posted Senior FDE, Dubai, 30–50% travel. Salesforce posted Dubai Lead FDE requiring business Arabic and English. Cohere posted Middle East FDE roles covering Dubai and Riyadh. Foodics posted an on-site Riyadh FDE: embed with merchants, .NET/Kafka, 6+ years. Cognition posted FDE MENA, Riyadh, remote, 25–50% travel. Saudi Digital Academy launched what it called the Kingdom’s first FDE program, six weeks from 10 January 2027, for employed Saudi tech professionals. Tuwaiq Academy ran a Saudi-only FDE bootcamp starting 20 December 2026. AWS lists Saudi Arabia as an FDE customer country; no live AWS Riyadh FDE job was found. Microsoft Riyadh FDE aggregator claims were not confirmed on Microsoft careers. [OpenAI UAE](https://openai.com/careers/forward-deployed-engineer-uae-abu-dhabi-uae/), [AWS Dubai](https://www.amazon.jobs/en/jobs/10625239/senior-forward-deployed-engineer-aws-forward-deployed-engineering), [Foodics](https://apply.workable.com/j/A165F5C263), [Cognition MENA](https://jobs.ashbyhq.com/cognition/0ad5c578-71c4-47aa-b0b3-6c79a6343c96), [SPA, 27 Dec 2026](https://spa.gov.sa/en/N2766104)
+
+## Labor constraints
+
+- Canada: “engineer” titles generally require a provincial licence. Alberta’s software-engineer exemption does not automatically cover “forward deployed engineer.”
+- Singapore: SOL listing is an immigration signal, not a census. As of 30 December 2026 the public SOL HTML page still showed the earlier list; the 2027 list is in the upcoming employer guide.
+- UK: Skilled Worker needs a licensed sponsor. No10 does not sponsor. FDE is not a named SOC title.
+- France: Talent “salarié qualifié” card has a published gross minimum and degree or innovative-employer conditions. Re-open Service-Public before teaching the euro figure.
+- Japan: OpenAI Tokyo and SoftBank require business Japanese.
+- Germany: Anthropic Munich requires German and English. Mistral Defense FDE requires French citizenship.
+- Gulf: some Salesforce and other ads require Arabic.
+- India: Oracle Hyderabad ads say visa sponsorship is not available.
+- Mexico: Article 7 LFT requires at least 90% Mexican workers; Google’s Spanish/English FDE posting limited Mexico evaluation to Mexican citizens.
+- Saudi Arabia: Saudization / Nitaqat still governs visa issuance. The Tuwaiq FDE bootcamp was Saudi-only.
+- Kenya: Class D employment permits require a Kenyan understudy. Nigeria: expatriate quota plus CERPAC.
+- Taiwan: Employment Gold Card is an open work permit, resident visa, ARC, and re-entry permit, valid 1–3 years, with no job offer required.
+- Brazil: work visas are employer-initiated; VITEM V follows Ministry of Justice approval.
+- Vietnam: Decree 393/2026 governs foreign-worker permits from 5 December 2026.
+- Indonesia: foreign workers need a ratified RPTKA, then an E23 work stay.
+- Philippines: employers generally need a DOLE Alien Employment Permit, then a 9(g) visa.
+- UAE: mainland private-sector work is employer-sponsored through MOHRE.
+- Clearance and citizenship gate many defense roles in the U.S., UK, France, and allied markets.
+- Travel and visa status interact: frequent border crossing is harder for some workers. OpenAI international ads commonly require up to 50% travel.
+
+No union organised specifically around FDEs was found.
 
 ## Critiques from non-U.S. coverage
 
-- Les Echos: the job is “not hyper sexy,” with industrial-zone hotels and night coding.
-- Computer Sweden: FDEs as modern time-and-motion men who need the keys to the firm; who owns the knowledge they extract?
-- The Logic: a Toronto founder worried vendor FDEs blur consultant independence.
-- MIT Sloan India: Indian IT FDE headcount targets do not yet prove economic results.
-- Seoul Economic Daily: a “star FDE” cannot fix organisational AX without worker participation.
-- Geektime: Google Cloud VP Andy Gutmans exploring agents that could reduce the need for human FDEs.
+- France: Les Echos — unglamorous travel and night work. Le Parisien pay claims vary widely by employer.
+- Sweden: Computer Sweden — vendor FDEs need deep access; who owns extracted operational knowledge?
+- Germany: Computerwoche / Computerworld — lock-in, long-run cost, leftover dependence.
+- Canada: The Logic — consultant independence.
+- India: MIT Sloan India — headcount targets do not prove economics. UnearthInsight — most labelled Indian FDE jobs are implementation work.
+- Korea: Seoul Economic Daily — a star FDE cannot substitute for organisational change and worker participation.
+- China: 数据猿 — FDE in China is easily made into onsite drudgery; project-day billing pushes the role toward implementation or outsourcing.
+- Brazil: TI Inside — FDE as bodyshop with a new name.
+- Japan: FDE Jobs — no official occupation code; Japan FDE Association — the role exists without a shared name or evaluation standard.
 
-## FDE-heavy GTM outside the U.S. labs
+## Reading rule
 
-H Company in Paris rebuilt GTM around *ingénieurs déployés* after hiring Palantir alumni. Distyl AI, founded by Palantir alumni, embeds FDEs and lists London among locations. Tomoro became the founding acquisition for OpenAI Deployment Company. Mixture of Experts in Toronto sells forward-deployed AI engineering to PE portfolios. Wikidata describes Kodense in Bengaluru and Juma Labs in Sofia as forward-deployed engineering companies. Sources: [Maddyness](https://www.maddyness.com/2025/12/15/6-mois-apres-larrivee-de-lex-patron-de-palantir-france-h-veut-se-mettre-en-ordre-de-bataille-pour-devenir-un-geant-mondial-de-lia-b2b/), [Semafor](https://www.semafor.com/article/07/09/2025/after-founders-flee-hs-new-ceo-wants-to-steady-the-ship-and-scale-like-palantir), [Kodense](https://www.wikidata.org/wiki/Q142031831), [Juma Labs](https://www.wikidata.org/wiki/Q141597093).
-
-## Curriculum implication
-
-A curriculum aimed at a global market should teach local title law, visa and clearance constraints, language requirements, and the difference between India services-scale “frontier engineer” programs and Palantir-style product FDEs. Teach posting growth as a demand signal. Do not teach a global FDE headcount; the census does not exist.
+Teach local title law, visa and clearance constraints, language requirements, and the difference between services-scale “frontier engineer” programs and product FDE. Do not teach a global FDE headcount. Company targets (TCS 5,900–8,900; Infosys 6,000; Cognizant 5,000 + 10,000; Wipro “over 2,000 including FDEs”; Ness 6,500 trained; China Telecom ~4,700 智惠工程师) are announcements or training claims.

@@ -1,6 +1,6 @@
 # Enterprise software, data platforms, and vertical AI
 
-Careers-page and ATS snapshot, 30 December 2026. Job posts expire. Closed, 404, redirected, and aggregator-only links are flagged. This file extends [02-employer-landscape.md](02-employer-landscape.md) with company-level hiring detail.
+Careers-page and ATS snapshot, 30 December 2026. Job posts expire. Closed, 404, redirected, and aggregator-only links are flagged. This file extends [02-employer-landscape.md](02-employer-landscape.md) with company-level hiring detail. China-language FDE posts at ByteDance, Alibaba Cloud, Tencent, MiniMax, and Siemens China are treated in [17-international-and-non-us-perspectives.md](17-international-and-non-us-perspectives.md). Secondary tracker counts disagree; do not treat any one December 2026 job index as a census.
 
 ## What the survey shows
 
@@ -67,7 +67,19 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 
 **Hebbia** FDE: last-mile integrations and DMS connectors, NYC/SF onsite, $180,000–$300,000. The Ashby board URL returned 404; the a16z board was used. [Hebbia FDE](https://jobs.a16z.com/jobs/hebbia/b35852eb-97ac-491a-b375-91fd13d0b7b3--forward-deployed-engineer).
 
-**Harvey** founding FDE posting closed in February 2026. Live titles include Legal Engineer (JD required, $220,000–$320,000 OTE) and Forward Deployed Finance Engineer. [Harvey Legal Engineer](https://jobs.ashbyhq.com/harvey/4de85e3d-1810-4d93-b821-fcc442302e4f), [Harvey board](https://jobs.ashbyhq.com/harvey).
+**Harvey** founding FDE posting closed in February 2026. Live titles include Legal Engineer and Forward Deployed Finance Engineer, both on Sales / GTM. The Toronto Legal Engineer post requires a Canadian practicing certificate and 3+ years as a qualified lawyer; CAD $192,800–$289,200 OTE. The Real Estate Finance Engineer post requires 3+ years of principal-side deal work; Python/SQL is a plus, not a requirement; $254,600–$350,000 OTE. These are domain seats. [Harvey Legal Engineer, Toronto](https://jobs.ashbyhq.com/harvey/eab239f7-11b5-4033-aa51-001a5423e7e1), [Harvey Finance Engineer](https://jobs.ashbyhq.com/Harvey/576271e5-a578-40de-8706-b8d932b5788c), [Harvey board](https://jobs.ashbyhq.com/harvey).
+
+**Glean** Founding FDE: 0-to-1 product surfaces with C-suite customers; not configuration of an existing SKU; paired with a Forward Deployed PM; 4+ years; 25–50% travel; $160,000–$270,000. [Glean founding FDE](https://job-boards.greenhouse.io/gleanwork/jobs/4651990005).
+
+**Cognition** FDE sits in Customer Engineering. The U.S. post emphasizes demos, pilots, integrations, and Devin adoption, with 25–50% travel. The Federal post is more explicit about turning field patterns into core-engineering requirements. [Cognition FDE US](https://jobs.ashbyhq.com/cognition/d72d584c-bb11-4b6a-b043-d81425ea884a), [Cognition Federal FDE](https://jobs.ashbyhq.com/cognition/f1430967-f367-4afe-9107-e58da423633c).
+
+**Sierra** Software Engineer, Agent owns production agents and the Agent Development Life Cycle. Onsite at Sierra offices. $180,000–$390,000. Natalie Meurer: Sierra chose “agent engineer” because “forward deployed” had become too vague. [Sierra Agent Engineer](https://jobs.ashbyhq.com/Sierra/e9f5fdb6-91ee-4c55-9230-41ec8865650e/), [Latent Space](https://latent.space/p/forward-deployed-engineers-aiewf/).
+
+**Salesforce** Agentforce Orchestration FDE: Sales org; pod with a Deployment Strategist; 3+ years; 25–30% travel. [Salesforce FDE](https://www.salesforce.com/company/careers/jobs/JR357427/forward-deployed-engineer-fde-agentforce-orchestration/).
+
+**Scale AI** Frontier Agents Engineer (Forward Deployed Engineering): Engineering; 4+ years; evals, guardrails, reusable patterns. Public-sector FDSE is a separate clearance track. [Scale Frontier Agents](https://scale.com/careers/4694861005).
+
+**Databricks** live FDE post: “FDEs are billable”; 5+ years; about 20% travel; Zone pay $139,000–$208,000. [Databricks FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002).
 
 **Hippocratic AI** hires FDEs and an FDE residency for health-system deployments. [Hippocratic residency](https://jobs.ashbyhq.com/Hippocratic%20AI/af91b9bd-4452-42c0-93d5-e1943070618e/application).
 
@@ -152,7 +164,11 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 | Cursor | Earlier FDE listing | $235,000–$320,000 | Closed / 404 on 30 Dec 2026 |
 | Vercel | FDE | $137,000–$207,000 | Greenhouse |
 | C3.ai | Senior FDE | $152,000–$180,000 | C3.ai |
-| Harvey | Legal Engineer | $220,000–$320,000 OTE | Ashby; JD required |
+| Harvey | Legal Engineer, Toronto | CAD $192,800–$289,200 OTE | Ashby; practicing certificate required |
+| Harvey | Forward Deployed Finance Engineer, Real Estate | $254,600–$350,000 OTE | Ashby; principal-side deal work required |
+| Glean | Founding FDE | $160,000–$270,000 | Greenhouse |
+| Sierra | Software Engineer, Agent | $180,000–$390,000 | Ashby |
+| Databricks | FDE | $139,000–$208,000 | Databricks careers |
 | Datadog | Senior FDE | $154,000–$205,000 | Datadog careers |
 | Cloudflare | Principal FDE | $244,000–$290,000 Bay Area | Greenhouse |
 | Notion | FDE | $175,000–$240,000 OTE | Ashby |
@@ -170,7 +186,8 @@ These bands show that “FDE” is not one labor market. Industrial/platform FDE
 ## Curriculum implications
 
 - Teach students to read org placement: billable professional services, product engineering, GTM, or customer success.
-- Teach title variants so graduates do not miss Applied AI Engineer, Deployed Engineer, or Legal Engineer roles that do the same work.
+- Teach the four job types: builder, adoption, domain, and services. Harvey Legal Engineer is not a software FDE. Cognition’s U.S. post is closer to adoption than Palantir Delta work.
+- Teach title variants so graduates do not miss Applied AI Engineer, Deployed Engineer, Agent Engineer, or Legal Engineer roles that do related work.
 - Teach stack clusters: data-platform FDE, lab FDE, vertical healthcare/legal FDE, and incumbent SaaS FDE are related jobs with different tools.
 - Teach that some well-known AI companies currently do **not** hire under the FDE title.
 - Re-open live postings before teaching a salary, travel percentage, or “this company hires FDEs” claim.

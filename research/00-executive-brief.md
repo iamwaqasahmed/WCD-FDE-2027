@@ -1,57 +1,64 @@
-# Executive brief: forward deployed engineering as a curriculum subject
+# Executive brief
 
 Research date: 30 December 2026.
 
-## What the field is
+## The claim the evidence supports
 
-A **forward deployed engineer** is a software engineer who works inside a customer’s environment, on the customer’s data and workflows, and is accountable for a production outcome rather than for a demo, a recommendation, or a ticket queue. Wikipedia’s current definition is close to the industry consensus: a customer-facing software engineer who implements a vendor’s product inside a client company, often alongside the client’s employees for a defined period. The phrase “forward-deployed” is borrowed from U.S. military usage. See [Wikipedia: Forward deployed engineer](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer).
+A forward deployed engineer is a software engineer who works inside a customer’s environment, on the customer’s data and workflows, and is accountable for a production outcome. Wikipedia’s current definition matches the industry consensus: a customer-facing engineer who implements a vendor’s product inside a client company, often alongside the client’s employees. The phrase is borrowed from U.S. military usage. [Wikipedia](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)
 
-The role was popularized by Palantir. Palantir’s own 2019 engineering post is still the cleanest internal definition: product engineers (“Devs”) build “one capability, many customers”; forward deployed software engineers (“Deltas”) deliver “one customer, many capabilities.” Deltas sit in Business Development and measure success by impact on the customer’s goal. Source: [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87).
+The title is unstable. The same three letters now cover platform deployment, lab implementation, application integration, billable professional services, consulting, and some pre-sale technical work. Org placement changes the job: Palantir Deltas sit in Business Development; Databricks FDEs are billable professional services; Salesforce FDE posts sit in Sales; Harvey’s “Forward Deployed” finance seats are domain jobs, not software-engineering jobs. A useful test, drawn from Palantir, OpenAI, Ramp, and practitioner writing, has four parts:
 
-The genuine FDE model has a second half that many 2025–2026 imitators skip: field work is supposed to feed the product. Bob McGrew’s metaphor, repeated across practitioner writing, is that the FDE builds a **gravel road** for one customer and the product team paves it into a highway for the next customers. Source: [YC talk with Bob McGrew](https://www.youtube.com/watch?v=Zyw-YA0k3xo).
+1. The engineer writes or substantially owns production code.
+2. The work happens against the customer’s real systems and data.
+3. Success is a customer outcome and adoption.
+4. Repeated field patterns are supposed to become product, platform, or playbook.
 
-## Why the role exploded in 2025–2026
+If the fourth condition is missing, Palantir alumni and later critics argue the work is consulting or sales engineering under a newer name. Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde). Shyam Sankar, Stratechery, 29 October 2026: without a way to metabolize field pain into product, “you don’t have FDE — it’s just sparkling sales engineering.” [Transcript excerpt](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824)
 
-Enterprise AI created a deployment gap. Models can demo well and still fail inside messy data, undocumented workflows, identity systems, and regulated processes. OpenAI’s Colin Jarvis calls this “the deployment gap” and says the FDE team’s job is to make itself obsolete by raising the floor for the next customer. Source: [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/), 22 October 2026.
+Sankar’s more important claim is structural: “forward-deployed engineering” is “a product strategy, not a role.” The role sits downstream of a decision to solve the hardest customer first and generalize from specific to general. [Same interview](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824)
 
-Several independent labor-market signals point the same direction, even though the percentages differ because they measure different things:
+## Why demand rose
 
-- Indeed postings more than 10× in 2025 vs 2024, per the Wall Street Journal, 12 March 2026.
-- Indeed postings about 729% year over year by April 2026, per Business Insider, 16 May 2026.
-- Lightcast: “forward-deployed” postings up more than 1,000% January–August 2026 vs the same period in 2025, and more than 4,600% vs 2023, per Fortune, 3 September 2026.
-- Lenny Rachitsky / TrueUp: open FDE roles up 4.6× in a year to about 1,500 globally, while overall engineering openings grew 2.5%. He notes some of the jump is retitling of sales-engineer work.
-- LinkedIn, as reported by Reuters in February 2026: demand for FDE and similar roles grew 42-fold from 2023 to 2025, with only about 9,000 such roles created globally.
+Enterprise AI created a deployment gap. Models can demo well and still fail against messy data, undocumented workflows, identity systems, and regulated processes. Colin Jarvis, OpenAI, 22 October 2026: the team exists to close “the distance between what models appear capable of and what people can reliably use.” Success, he writes, is making the team obsolete for a class of problem. [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/)
 
-Capital followed the talent gap. In 2026:
+Labor-market series all point up. They measure different things:
 
-- OpenAI launched the OpenAI Deployment Company on 11 May 2026, with more than $4 billion of initial investment and an agreement to acquire Tomoro (~150 FDEs and deployment specialists). [OpenAI announcement](https://openai.com/index/openai-launches-the-deployment-company/)
-- Anthropic and investors launched **Ode with Anthropic**, an implementation firm built around Fractional AI. [TechCrunch, 15 July 2026](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/)
-- AWS committed $1 billion to an FDE organization on 30 June 2026. [AWS](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers)
-- Microsoft announced Microsoft Frontier Company on 2 July 2026: $2.5 billion and 6,000 industry and engineering experts, explicitly saying the effort “goes beyond” the FDE label. [Microsoft](https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/)
-- Google Cloud expanded FDE hiring in May 2026. [Channel Dive](https://www.channeldive.com/news/google-cloud-forward-deployed-engineering-jobs/820176/)
-- Anthropic launched Claude Frontier Academy on 2 October 2026, a $100 million program aiming to train 10,000 “Frontier Deployed Engineers” by the end of 2027. [Anthropic](https://www.anthropic.com/news/claude-frontier-academy)
+| Series | What it counted | Dated figure |
+| --- | --- | --- |
+| Lightcast, U.S. | FDE postings | ~200 in 2024; ~1,200 in 2025; >5,200 in Jan–Jul 2026. [Lightcast, 15 Sep 2026](https://lightcast.io/resources/blog/forward-deployed-engineer-ai-job) |
+| Lightcast via CNBC | U.S. FDE postings | >7,300 in Jan–Sep 2026; median advertised salary $195,456. Deloitte 872, Accenture 688, Google 499, KPMG 447. [CNBC, 15 Oct 2026](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html) |
+| Revelio Labs | New global FDE postings | >60-fold since January 2025; >7,500 new postings in October 2026; Deloitte >400 new postings per month in 2026. [Revelio, 22 Dec 2026](https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary) |
+| LinkedIn Economic Graph | Share of U.S. AI postings | Forward deployed was ~0% of AI posts in 2023 and 7.3% in 2026, third among AI occupations. [The AI Talent Divide, Aug 2026](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:81d35729-ba25-4ecd-9365-146d22005a2b/original/as/The_AI_Talent_Divide_2026.pdf) |
 
-## What a curriculum has to teach
+The surprise in the 2026 data is not that labs hired. It is that consulting firms became the largest individual advertisers. That fact changes the meaning of the boom: much of the titled demand is implementation capacity, not Palantir-style product discovery.
 
-Job posts and practitioner accounts converge on a hybrid skill stack. Technical depth is necessary and not sufficient.
+Capital followed. In 2026 OpenAI launched the Deployment Company with more than $4 billion and an agreement to acquire Tomoro; DeployCo later described Tomoro as a recent acquisition ([OpenAI, 11 May](https://openai.com/index/openai-launches-the-deployment-company/), [DeployCo, 8 July](https://deploy.co/news/the-openai-deployment-company-to-acquire-northslope)). Anthropic’s Ode brand launched 15 July, after a May joint-venture announcement and the Fractional AI acquisition ([Ode, 15 July](https://www.ode.com/press/anthropic-blackstone-and-hellman-friedman-introduce-ode-with-anthropic-an-enterprise-ai-services-firm)). AWS committed $1 billion ([AWS, 30 June](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers)). Microsoft announced Frontier Company: $2.5 billion and 6,000 experts, explicitly “beyond” the FDE label ([Microsoft, 2 July](https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/)). Anthropic later committed $100 million to train 10,000 Frontier Deployed Engineers by the end of 2027 ([Anthropic, 2 October](https://www.anthropic.com/news/claude-frontier-academy)).
 
-1. **Software engineering fundamentals.** Production Python and usually TypeScript; APIs; debugging unfamiliar systems; cloud, containers, identity.
-2. **Data integration.** Access negotiation, messy formats, pipelines, permissions, audit. This is the Palantir core, described by Nabeel Qureshi and Sarah Constantin.
-3. **Applied AI systems.** RAG, agents, tool use, MCP, evals, observability, cost and latency, human review. Snowflake, Anthropic, Cohere, Scale AI, and Google Cloud posts all require this.
-4. **Discovery and scoping.** Interviewing users, mapping workflows, separating observations from assumptions, saying no. Ramp’s mantra is “always be scoping.”
-5. **Delivery under ambiguity.** Decomposition, trade-offs, production rollout, handover, runbooks.
-6. **Communication and stakeholder work.** Writing, executive explanation, low ego, travel, and political navigation inside someone else’s organization.
-7. **Product judgment and generalization.** Deciding what to hack for one customer and what to turn into a reusable pattern.
-8. **Security, governance, and ethics.** Especially for defense, healthcare, finance, and government deployments.
-9. **Handover and customer self-sufficiency.** AWS and Gartner both treat exit and knowledge transfer as part of the job, not an afterthought.
+## What the work actually is
 
-## What the curriculum should not do
+Named practitioner accounts converge on a sequence that job ads often hide:
 
-- Treat every posting titled FDE as the same job. Vinoo Ganesh, Ted Mabrey, Gergely Orosz, and Hacker News commenters all document title drift: some “FDEs” are sales engineers, some are consultants, some are genuine embedded builders.
-- Teach Palantir’s model as the only legitimate form. Defense field engineering at Anduril, billable professional-services FDE at Databricks, and research-aligned FDE at OpenAI are different operating models.
-- Ignore the critiques. Gartner predicted on 29 September 2026 that 70% of enterprises will abandon vendor-built agentic AI delivered by FDE by 2028, and warned of “FDE washing.” Practitioners report travel, burnout, and prestige problems.
-- Rely on 2026 SEO course sites as primary sources. Several 12-week “FDE curricula” appeared in 2026. They are useful as market signals. Primary sources remain company writing, job posts, and practitioner accounts.
+1. Negotiate access. Sarah Constantin: it is often easier to make a multi-million-dollar sale than to get the data. [The Great Data Integration Schlep](https://sarahconstantin.substack.com/p/the-great-data-integration-schlep)
+2. Learn the undocumented workflow. Nabeel Qureshi: FDE work is capturing tacit process knowledge, then building against it. [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)
+3. Ship a production slice, then decide what to generalize. Ramp’s Leo Mehr: “always be scoping,” then generalize or accept an octopus of one-off tentacles. [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering)
+4. Leave the customer able to run the system. AWS writes this as observers, then co-builders, then autonomous operators. Gartner writes it as exit and independence. [AWS](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers), [Gartner, 29 Sep 2026](https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028)
 
-## Curriculum implication in one sentence
+Gergely Orosz’s November 2026 update is the necessary correction to the heroic version: at most companies, platform contribution “rarely happens,” and many 2026 roles look like an “AI-pilled solutions architect + product engineer combo.” [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)
 
-Train engineers who can enter an unfamiliar organization, find the real workflow, ship a production system on the customer’s stack, measure whether it works, leave the customer able to run it, and send the reusable lesson back to a product team.
+## What remains unproven
+
+Public case studies are mostly company-reported. CNBC’s October 2026 survey of deployments concluded that available evidence “falls short of confirmation”: some projects show productivity gains, not independently verified financial returns. [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)
+
+The rare independent test is the NHS Federated Data Platform. NHS England later said before/after benefit figures cannot support cause-and-effect conclusions. The Health Foundation’s OPTICA analysis did not find the delayed-discharge gains claimed in published case studies. Foxglove FOI work found that 13 of 41 theatre-tool trusts did fewer operations. By December 2026, NHS England’s uptake and benefits pages had been removed pending review. [OSR](https://osr.statisticsauthority.gov.uk/news/nhs-england-federated-data-platform-fdp-presentation-and-communication-of-information-and-performance-metrics/), [Health Foundation](https://www.health.org.uk/sites/default/files/2026-07/Results%20from%20a%20descriptive%20analysis%20of%20the%20relationship%20between%20adoption%20of%20OPTICA%20and%20delayed%20discharge%20from%20hospital.pdf), [Foxglove](https://www.foxglove.org.uk/2026/06/17/nhs-england-palantir-delivering-benefit-nhs/), [OSR, 1 Dec 2026](https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/12/Letter_Ed_Humpherson_to_Rob_Thompson_communicating_changes_FDP_figures.pdf)
+
+Gartner predicts that by 2028, 70% of enterprises will abandon agentic AI built by vendor FDE, and that through 2028 less than 20% of FDE engagements will turn recurring needs into core product. Those are forecasts, not measured outcomes. They are still the clearest buyer-side warning in the public record.
+
+Palantir’s later company margins — 82% gross in FY2025, 87% GAAP gross in Q1 2026 — show that the original model can reach software economics after a platform exists. They are not FDE-unit margins. Copying the field motion without a productization path copies the cost.
+
+No ILO, OECD, or national statistical office publishes an FDE employment stock. Posting growth is not a headcount. Singapore’s 2027 Shortage Occupation List names Forward Deployed Engineer for Employment Pass points. That listing is an immigration signal, not a census.
+
+## What later curriculum design must inherit from this research
+
+Teach the function, then the title. Teach data-access politics, production ownership, evaluation, handover, and the productization loop. Teach students to read a posting for code ownership, customer-site work, and whether field learning can reach the product. Teach the critiques: title inflation, dependency, travel, representation, and contested customers. Do not teach Palantir’s model as the only legitimate form, and do not treat 2026 course sites as primary sources.
+
+The research implication in one sentence: the scarce skill is entering an unfamiliar organization, finding the real workflow, shipping a system that holds up in production, leaving the customer able to run it, and sending the reusable lesson back to a product team.

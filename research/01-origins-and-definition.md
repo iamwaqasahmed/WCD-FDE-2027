@@ -2,45 +2,37 @@
 
 ## Working definition
 
-Wikipedia (retrieved 30 December 2026) defines a forward-deployed engineer as a customer-facing software engineer who works for a product company and helps implement that product inside a client company, often alongside the client’s employees for a defined period. Responsibilities overlap with solutions architects, sales engineers, customer engineers, professional services engineers, systems integrators, and IT consultants. Source: [en.wikipedia.org/wiki/Forward_Deployed_Engineer](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer).
+Wikipedia defines a forward-deployed engineer as a customer-facing software engineer who works for a product company and helps implement that product inside a client company, often alongside the client’s employees for a defined period. Responsibilities overlap with solutions architects, sales engineers, customer engineers, professional-services engineers, systems integrators, and IT consultants. [Wikipedia](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)
 
-That overlap is why the title is unstable. A curriculum should teach the **function**, then show how employers stretch the title.
+That overlap is why the title is unstable. Teach the function first.
 
-A useful functional test, drawn from Palantir, OpenAI, Anthropic, Ramp, and practitioner writing:
+A four-part functional test:
 
-1. The engineer writes or substantially owns production code.
-2. The work happens in or against the customer’s real systems and data.
-3. Success is a customer outcome and adoption, not a closed ticket or a won demo.
-4. Repeated field patterns are supposed to become product, platform, or playbook.
+1. Production code ownership.
+2. Work against the customer’s real systems and data.
+3. Success measured as customer outcome and adoption.
+4. A path from repeated field patterns into product, platform, or playbook.
 
-If (4) is missing, several Palantir alumni argue the work is consulting with a new name. See Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde), 20 September 2024, and Vinoo Ganesh in Latent Space, [The Rise of the Forward Deployed Engineer](https://latent.space/p/forward-deployed-engineer-best-practices/), 12 September 2026.
+OpenAI’s public FAQ adds a fifth, lab-specific condition: “If it can already be done with existing AI capabilities, an FDE typically isn’t needed.” OpenAI also says FDEs do not provide professional services; they work alongside professional-service partners on frontier problems. [OpenAI FDE](https://openai.com/business/forward-deployed-engineering/)
+
+Sankar’s October 2026 formulation is the cleanest strategic definition: FDE is a product strategy. If customer problems sit on a Gaussian distribution, average the signal and build one product. If they sit on a power law, solve the hardest customer first and generalize from specific to general. FDEs, in his account, belong in the product organization. [Stratechery excerpt](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824)
 
 ## Palantir’s internal model
 
-### Dev, Delta, Echo
+Palantir’s 8 April 2019 post remains the primary public source. [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87)
 
-Palantir’s 8 April 2019 post, written from interviews by hiring manager Bruno Pontes Soares Rocha, is the primary public source:
-
-- **Devs** (Software Engineers) build Foundry and Gotham. Focus: one capability, many customers.
-- **Deltas** (Forward Deployed Software Engineers) deploy those platforms to customers. They sit in Business Development. Focus: one customer, many capabilities. Success is impact on the customer’s goal, for example reducing defects on a manufacturing line.
+- **Devs** build Foundry and Gotham. Focus: one capability, many customers.
+- **Deltas** (Forward Deployed Software Engineers) deploy those platforms. In 2019 they sat in Business Development. Focus: one customer, many capabilities. Success is impact on the customer’s goal.
 - “Delta” comes from early Business Development teams named after NATO phonetic letters.
-- Deltas reject the consultant label because they deploy existing products, write production code, and stay with a long-term solution. Several say they contribute missing features back to the core platform, in coordination with product teams.
+- Deltas reject the consultant label because they deploy existing products, write production code, and stay with a long-term solution. Several describe contributing missing features back to the platform, in coordination with product teams.
 
-Source: [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87).
+The non-engineering counterpart is the **Deployment Strategist**, internally **Echo**. Echoes find the important problem, locate datasets, work with FDEs, train users, and present to executives. Many 2026 AI startups have no Echo equivalent, so their FDEs do both jobs.
 
-The non-engineering counterpart is the **Deployment Strategist**, internally **Echo**. Echoes go onsite, find the important problem, locate datasets, work with FDEs to integrate data, build workflows, train users, and present to executives. Travel on government Echo roles can be 25–75%. Source: [Palantir Deployment Strategist postings](https://jobs.lever.co/palantir?team=Echo).
+Palantir’s 2020 day-in-the-life post profiles an FDSE configuring Gotham for a U.S. Defense customer: pipelines, access controls, workflow design, incident response. Embedding does not always mean physical co-location. [Day in the life](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1)
 
-Vinoo Ganesh, who later led Palantir’s Project Frontline rotation, describes the same split: Product Development built the platform; Business Development contained FDEs and Embedded Analysts / Deployment Strategists. Field insight reached the platform through relationships, not a formal process, until rotations were created. Source: [Latent Space, 12 September 2026](https://latent.space/p/forward-deployed-engineer-best-practices/).
+The 2020 S-1 is the regulatory statement of the model: “Our forward deployed engineers (‘FDEs’) have travelled to bases in Afghanistan and factories in the industrial Midwest to deploy our platforms. Time in the field adds to the continuous improvement of our platforms.” It also says FDEs are “our first line in identifying research and development opportunities,” and that developers incorporate those observations into flexible platforms rather than bespoke applications. [S-1](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm)
 
-### Day-to-day
-
-Palantir’s 2 November 2020 post, [A Day in the Life of a Palantir Forward Deployed Software Engineer](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1), profiles an FDSE configuring Gotham for a U.S. Department of Defense customer. The work includes data pipelines, access controls, workflow design, production incident response, and coordinating product, deployment, and customer teams. Embedding does not always mean physical co-location; that interview was conducted during remote work.
-
-A 2021 recruiting post, [Who Wants to be a Delta?](https://blog.palantir.com/who-wants-to-be-a-delta-8d2ea948035), follows Chinemerem E. from fintech backend work into the Delta role.
-
-Current Palantir FDSE postings still describe the job as resembling a startup CTO: small teams, end-to-end ownership, data wrangling, custom applications, and stakeholder work from engineers to executives. A New York commercial posting lists 1+ years of experience, travel up to 25%, and base pay of $135,000–$200,000 plus RSUs. Source: [Palantir FDSE, New York](https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0).
-
-Palantir also uses “AI FDE” as a **product** name in Foundry documentation: an agent that operates Foundry through conversation. Curriculum materials should distinguish the person from the agent. This distinction is recorded in a primary-source memo: [Forward Deployed Engineer — Primary-Source Record](https://carllee1983.github.io/FDE/docs/research/forward-deployed-engineer-sources.md).
+Palantir also uses “AI FDE” as a **product** name in Foundry documentation: an agent that operates Foundry through conversation. Distinguish the person from the agent.
 
 ## Disputed origin dates
 
@@ -48,84 +40,102 @@ The public record does not support a single founding date.
 
 | Claim | Source | Status |
 | --- | --- | --- |
-| Shyam Sankar says he coined “forward deployed engineering” in 2007 after Alex Karp asked why French restaurants are good | Sankar, [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir), Pirate Wires, 8 April 2024; retold by [The Register, 3 October 2026](https://www.theregister.com/channel/2026/10/03/palantirs-fondness-for-french-food-cooked-up-techs-latest-fad-forward-deployed-engineers/5300360) | First-person account. Independent contemporary confirmation of the 2007 date was not found in this research pass. |
-| Science magazine calls Shyam Sankar and Asher Sinensky “forward-deployed engineers” at Palantir | John Bohannon, [Counterterrorism's New Tool: ‘Metanetwork’ Analysis](https://www.science.org/doi/10.1126/science.325_409), 24 July 2009 | Contemporary published use of the title. Wikipedia cites this as evidence Palantir used the title by 2009. |
-| a16z dates the title recast to 2011 | Tom Hollands, [Forward-deployed Job Titles](https://a16z.com/forward-deployed-job-titles/), 27 January 2026 | Secondary. Useful as a VC narrative about “title arbitrage,” not as a founding document. |
-| Fast Company also dates Palantir’s combined role to 2011 | [Fast Company, 13 May 2026](https://www.fastcompany.com/91541878/google-box-ceos-say-this-is-the-most-in-demand-job-in-tech) | Secondary. Conflicts with 2009–2010 public title use. |
-| IDSA says Palantir put forth the practice and term “way back in 2006” | [IDSA issue brief](https://idsa.in/publisher/issuebrief/forward-deployed-engineering-and-ai-in-defence-operations) | Secondary. Compatible with the 2006 Karp conversation, not independent proof of the 2007 naming. |
+| Sankar says Karp asked in 2006 why French restaurants are good; Sankar named the approach FDE in 2007 | [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir), 8 April 2024 | First-person. No contemporary 2007 document found. |
+| Sankar joined in 2006 as employee #13 and “envisaged” the FDE role | [Congressional biography, 16 Sep 2024](https://www.congress.gov/118/meeting/house/117651/witnesses/HHRG-118-AS00-Bio-SankarS-20240916.pdf), [shyamsankar.com](https://www.shyamsankar.com/about) | Official bio. Does not independently date the 2007 naming. |
+| Science calls Sankar and Asher Sinensky “forward-deployed engineers” | John Bohannon, [Science, 24 July 2009](https://www.science.org/doi/10.1126/science.325_409) | Earliest widely cited contemporary published use. |
+| HBGary email: Matthew Steckman signs “Forward Deployed Engineer” | [WikiLeaks, 21 Dec 2009](https://wikileaks.org/hbgary-emails/emailid/6946) | Contemporary primary signature. Direct page fetches have timed out; the signature was recovered from WikiLeaks indexed text. |
+| GovCon 5 program lists multiple Palantir Forward Deployed Engineers, including Trae Stephens | [WikiLeaks file](https://www.wikileaks.org/hbgary-emails/fileid/14176/5009), 7 April 2010 | Contemporary primary. Earlier than the June 2010 HuffPost piece. |
+| HuffPost, TechCrunch, and a WikiLeaks email use the title | [HuffPost, 10 June 2010](https://www.huffpost.com/entry/hot-party-cool-technologi_b_607043), [TechCrunch, 25 June 2010](https://techcrunch.com/2010/06/25/palantir-the-next-billion-dollar-company-raises-90-million/), [WikiLeaks HBGary](https://www.wikileaks.org/hbgary-emails/emailid/4175) | Title in ordinary use by mid-2010. HuffPost and TechCrunch still called Sankar VP or Director of Business Development. |
+| i2 complaint names Sankar “Director of Forward Deployed Engineering” and alleges Sinensky was an FDE since 2005 | [i2 complaint](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673/gov.uscourts.vaed.256673.1.0.pdf), 9 August 2010 | Adverse-party allegation. |
+| Palantir, Sankar, and Sinensky answers: Sinensky FDE since about mid-2007; Sankar currently Director of Forward Deployed Engineering; Sinensky was not an FDE in 2005 or 2006. Sankar joined in March 2006 as Director of Business Development | [Palantir answer](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673.72.0.pdf), [Sankar answer](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673/gov.uscourts.vaed.256673.73.0.pdf), [Sinensky answer](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673.74.0.pdf), 19 October 2010 | Strongest contemporary primary dating found. Does not prove a 2007 coinage. No contemporary document names a single first FDE. |
+| Scianna later says Sankar was Palantir’s first FDE in 2006 | [What’s In A Name](https://embracingemergence.beehiiv.com/p/what-s-in-a-name-forward-deployed), 28 October 2024 | Later recollection. Conflicts with Sankar’s 2007 naming date and with the 2010 court answers. |
+| Shafer later says the title and role started in late 2007 or early 2008 | [UATX talk](https://www.youtube.com/watch?v=fgaWlM2z8ng), 4 November 2025 | Later recollection. Closer to the court record than Scianna’s 2006 claim. |
+| a16z dates the title recast to 2011 | Tom Hollands, [Forward-deployed Job Titles](https://a16z.com/forward-deployed-job-titles/), 27 January 2026 | Secondary. Conflicts with 2009–2010 public use. Useful as a theory of title arbitrage. |
+| Kim and Hwang date Palantir FDE origin to 2006 | [SSRN 6374660](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6374660), 19 Mar 2026 | Preprint. Conflicts with the 2010 court answers that Sinensky was not an FDE in 2005 or 2006. |
+| Trae Stephens: “Titles were meaningless… I was called a forward deployed engineer, but my job function was to manage the sales pipeline.” | [Fortune, 2018](https://fortune.com/2018/06/06/trae-stephens-founders-fund/) | Complicates the “no salespeople” origin story. |
+| Orosz: FDSE/Delta dates to the early 2010s; until about 2016 Palantir had more FDEs than core engineers | [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) | Secondary synthesis. Not a filing. |
 
-Independent 2010 uses of the title, found in the Palantir origins pass:
+Teach the range. The French-restaurant story is now standard origin lore. Sankar’s 2024 essay is the dated first-person naming account. Karp retold a French-waiter version at AIPCon 11 on 10 September 2026 without the 2007 naming claim. [AIPCon 11 transcript](https://stockanalysis.com/stocks/pltr/transcripts/750256-aipcon-11/). Investors, Sankar writes, thought the services-like role would depress software margins. No 2006–2008 published use of the Palantir title was found. Absence is not proof the title did not exist internally.
 
-- HuffPost, 10 June 2010: Trae Stephens as “Forward Deployed Engineer” running intelligence and defense deployments; Palantir “employs no sales-people.” [HuffPost](https://www.huffpost.com/entry/hot-party-cool-technologi_b_607043)
-- TechCrunch, 25 June 2010: Shreyas Vijaykumar as Forward Deployed Engineer; Karp on having no sales team. [TechCrunch](https://techcrunch.com/2010/06/25/palantir-the-next-billion-dollar-company-raises-90-million/)
-- WikiLeaks HBGary archive, July 2010: Stephens email signed “Palantir Technologies | Forward Deployed Engineer.” [WikiLeaks](https://www.wikileaks.org/hbgary-emails/emailid/4175)
+The S-1 later disclosed that Palantir had begun hiring a direct sales force in late 2018, and that the sales force remained “about 3% of our total headcount.” The early “no sales team” claim and the later sales organization can both be true of different periods. [S-1](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406d424b4.htm)
 
-These records do not independently confirm Sankar’s 2007 naming date. They do show the title was ordinary Palantir usage by mid-2010. A later contradiction: Stephens told Fortune in 2018 that “Titles were meaningless at Palantir. I was called a forward deployed engineer, but my job function was to manage the sales pipeline.” [Fortune](https://fortune.com/2018/06/06/trae-stephens-founders-fund/)
-| Pragmatic Engineer dates the FDSE / Delta role to the early 2010s | Gergely Orosz, [What are Forward Deployed Engineers](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers), 12 August 2025 | Secondary synthesis. |
-| Until about 2016 Palantir had more FDEs than core software engineers | Orosz, citing the Foundry launch and later productization | Widely repeated. Treat as reported industry history, not a filing. |
+## Title evolution, 2008–2013
 
-The French-restaurant story is now standard origin lore: waitstaff are part of the kitchen, so delivery is part of the product. Sankar’s version: FDEs “embed alongside our customers and work to ensure our software solves their problem and not some proxy for their problem.” Investors, he writes, thought the services-like role would depress software margins.
+Public recruiting language lagged the field title.
+
+- 18 June 2008: a recruiting note described Palantir hiring “software engineers, business developers, and QA.” No FDE title. [chenjen.blogspot.com](http://chenjen.blogspot.com/2008/06/palantir-seeks-new-hires.html)
+- 7 April 2010: the GovCon 5 program lists multiple Forward Deployed Engineers, including Trae Stephens, Alex Fishman, and Geoffrey Stowe, and separately lists Bob McGrew as Director of Engineering. FDE was already distinct from core engineering. The same program still calls the product “Palantir Government 2.4.” [DocsLib copy](https://docslib.org/doc/4192552/govcon5-program-guide-pdf-665-13-kib-application-pdf)
+- 19 October 2010: Palantir’s i2 answer says Forward Deployed Engineers often need to run i2’s software, “which they have done in the field at the request of troops on the ground.” Contemporary description of field work. [Palantir answer](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673.72.0.pdf)
+- 27 June 2011: Dave Kellogg’s first sustained outsider critique: field staff look like pre-sales and consulting; calling them engineers may move cost from COGS to R&D. [Kellblog](https://www.kellblog.com/why-palantir-makes-my-head-hurt/)
+- 22 November 2011: Bloomberg: “Instead of traditional salespeople, Palantir has what it calls forward deployed engineers.” Sankar is director of those engineers. [Bloomberg archive](https://web.archive.org/web/20200922010507/https://www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon)
+- 23 September 2012: Palantir culture page profiles Melody, Trae, and Priya as Forward Deployed Engineers. Recruiter Amanda: “If you ask 10 different Forward Deployed Engineers what they do, you’ll get 10 different answers.” The same page: “We don’t build one-off solutions.” [Wayback](https://web.archive.org/web/20120923202936/www.palantir.com/engineering-culture)
+- 31 July 2012: WIRED describes Palantir “embedded analysts,” mostly former military and intelligence users. [WIRED](https://www.wired.com/story/joining-the-dots/)
+- August 2013: a preserved Deployment Strategist ad says those seats “work side by side with our Forward Deployed Engineers,” with 25–75% travel. Aggregator date; treat cautiously. [NAOMBAKAZI copy](http://naombakazi.blogspot.com/2013/08/deployment-strategist.html)
+- 7 June 2013: an HN snapshot of Palantir openings lists Embedded Analyst, Forward Deployed Engineer, and Forward Deployed Software Engineer at the same time. FDSE was not a clean 2011 rename of FDE. [HN](https://news.ycombinator.com/item?id=5839392)
+- 14 August 2013: Forbes: “forward-deployed engineers” crawl, tag, and integrate customer data. Forbes also dates JPMorgan’s start to 2010 via NYPD. Later journalism has given other JPMorgan dates and an unverified “as many as 120” FDE figure. [Forbes](https://www.forbes.com/sites/andygreenberg/2013/08/14/agent-of-intelligence-how-a-deviant-philosopher-built-palantir-a-cia-funded-data-mining-juggernaut/)
+
+The 2019 Dev versus Delta post is the earliest Palantir-authored public explanation of Delta found here. It does not date when NATO-letter teams began. This pass did not find a 2010–2013 Palantir page that says “Echo.” Treat Echo as later internal naming unless an earlier primary source turns up.
+
+## Gotham, Foundry, and later filings
+
+The 2020 prospectus says Palantir released Gotham in 2008 for intelligence customers, and Foundry in 2016. The same filing says Credit Suisse “began using Foundry in 2013.” Prefer the S-1 for Palantir’s own dating, and note that Foundry use and Foundry release are different events.
+
+FY2025 10-K language searched in this pass does not use “forward deployed” or FDE. It says Palantir will “embed with our users,” and that “software engineers working with existing customers often manage the deployment and operation of our platforms.” That is a disclosure shift. Palantir’s public careers pages still use Forward Deployed Software Engineer. [FY2025 10-K](https://investors.palantir.com/files/2025+FY+PLTR+10-K.pdf)
+
+The secondary claim that Palantir had more FDEs than product engineers until about 2016 was not found in S-1 or 10-K headcount tables in this pass.
 
 ## How Foundry emerged from field work
 
-Nabeel Qureshi, an FDE at Palantir from 2015 to 2023, describes the product loop in [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir), 15 October 2024:
+Nabeel Qureshi, FDE from 2015 to 2023, is the best long practitioner account. [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)
 
 - FDEs typically worked onsite 3–4 days a week.
 - They learned manufacturing, healthcare, intelligence, and aerospace processes, then built software against those processes.
 - Product engineers productized the cruft: Magritte for ingestion, Contour for visualization, Workshop for quick web apps.
-- Foundry, he writes, later drove more than half of company revenue. He cites 80% gross margins in 2023, versus Accenture at 32%, as evidence of a services-to-product pivot.
-- His first engagement was Airbus in Toulouse, living there for a year and working on the A350 line. He describes the software as “Asana, but for building planes,” and says it helped 4× the manufacturing pace. That outcome claim is his account, not an independent audit.
-- Data integration was the real work: access negotiation, cleaning, and security controls. Politics around data ownership could consume an entire 8–12 week pilot.
+- He cites Foundry later driving more than half of company revenue, and 80% gross margins in 2023 versus Accenture at 32%. Those margin figures are his account of a services-to-product pivot, not a substitute for the filings.
+- His first engagement was Airbus in Toulouse, living there for a year. He describes the software as “Asana, but for building planes,” and says it helped 4× the manufacturing pace. That outcome is his account.
+- Data integration was the real work. Politics around data ownership could consume an entire 8–12 week pilot.
 - New hires were sent *Impro*, *The Looming Tower*, *Interviewing Users*, *Getting Things Done*, and an early draft of *Principles*.
 
-Bob McGrew, former Palantir research lead and later OpenAI chief research officer, told Y Combinator that FDEs act as product discovery: they fill the gap between the product and the user, then the product team generalizes. He also says that if a company can scale a standard product to every customer, it should not adopt the FDE strategy. Source: [The FDE Playbook for AI Startups](https://www.youtube.com/watch?v=Zyw-YA0k3xo).
+Bob McGrew’s gravel-road metaphor is the same loop in startup language: the FDE builds a scrappy path for one customer; product engineering paves it for the next customers. He also says a company that can already scale a standard product should not adopt the FDE strategy. [YC](https://www.youtube.com/watch?v=Zyw-YA0k3xo)
 
-## Adjacent historical roles
+## Historical ancestors
 
-The work is older than the title.
+The work is older than the title. No pre-Palantir employer using the exact title “Forward Deployed Engineer” was found in this pass.
 
-- **Field application engineers** in semiconductors and EDA embedded with customers to integrate components and tools. A Pragmatic Engineer commenter made this comparison in August 2025.
-- **Implementation engineers, systems integrators, and professional-services engineers** at IBM, SAP, Oracle, Salesforce, and consulting firms did customer-site delivery for decades. The Register’s October 2026 piece quotes SI executives saying they “have been doing FDE for a long time.”
-- **ThoughtWorks-style consulting** is cited on Hacker News as similar embedded implementation work, with less product-feedback machinery.
-- **Solutions engineers and sales engineers** are usually pre-sale. FDEs are usually post-sale or full-lifecycle. Titles blur in practice.
-- **IBM systems engineers (from 1960), SAP MaxAttention, and Oracle Advanced Customer Support** are older “vendor engineer in the customer’s building” programs. They share the surface of FDE and differ in product-discovery ambition.
+IBM had two field roles that later writing often collapses. Customer engineers installed and repaired hardware on site. IBM’s current z/OS skills page still uses that name. IEEE Annals documents IBM customer-engineering maintenance manuals from the 1930s to the 1980s. [IBM z/OS Basic Skills](https://www.ibm.com/docs/en/zos-basic-skills?topic=world-what-roles-do-vendors-play), [IEEE](https://dlnext.acm.org/doi/10.1109/MAHC.2023.3345654) Systems engineering as a career was created on 5 December 1960. Early work was installation assistance, including wiring accounting-machine boards; later it became application programming, systems programming, and account coverage. By 1985 the force exceeded 20,000 worldwide. In 1969, systems-engineering services became a chargeable option. [IBM Systems Journal, 1985](https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/243/ibmsj2403a4C.pdf), [IBM customer letter, 23 June 1969](https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf)
 
-The full adjacent-role matrix, GTM placement, and economics debate is in [15-adjacent-roles-gtm-and-economics.md](15-adjacent-roles-gtm-and-economics.md).
-- Palantir’s AIP **bootcamps** are a later go-to-market form of the same idea: customers build a use case on their own data with Palantir engineers in one to five days. Source: [Palantir AIP Bootcamp](https://www.palantir.com/platforms/aip/bootcamp/).
+The strongest pre-Palantir productization cases are CICS and HASP/JES2. IBM’s 1985 history says both evolved from branch-office systems-engineering efforts. [Same 1985 paper](https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/243/ibmsj2403a4C.pdf) IBM Redbook SG24-7952 names Ben Riggins as assigned to Virginia Light and Power, dates Public Utility CICS to April 1968, and dates the CICS product release to 8 July 1969. [SG24-7952](https://www.redbooks.ibm.com/redbooks/pdfs/sg247952.pdf) Burt Grad’s 2007 oral history says CICS work was done with Commonwealth Edison in Chicago, and that Type III programs came from field systems engineers with no guarantee of support. [CHM oral history](http://archive.computerhistory.org/resources/text/Oral_History/Grad_Burt/102701925.05.01.acc.pdf) Wikipedia’s Michigan Bell account cites an IBM archives page that was not retrieved here. Teach the field origin. Do not teach a single first customer.
 
-## Title variants a curriculum should recognize
+RFC 468 says HASP was originally written by a local IBM group for NASA Houston. SHARE historian Jack Schudel writes that IBM SEs in Houston developed HASP and that it later became JES2. [RFC 468](https://rfcinfo.com/rfc-468/3-appendix-a-hasp-multileaving/), [SHARE](https://blog.share.org/Article/zossygirl-history-of-jes2)
 
-| Title | Typical meaning in 2026 sources |
+Semiconductor field application engineers are the hardware analogue most often cited in 2025–2026 FDE discussion. AMD’s 2009 oral history records a first FAE manager, a six-person start, and customers who “gave us ideas for new products.” [AMD 2900 oral history](https://archive.computerhistory.org/resources/text/Oral_History/AMD_2900/102658341.05.01.pdf) EE Times, 23 November 1999, records Intel requiring distributors to hire FAEs in the late 1970s. [EE Times](https://www.eetimes.com/the-inside-story-about-demand-creation-and-design-registration/) FAE success is usually a design win on an existing part. Palantir’s claimed loop is discovery of what an unfinished platform should become.
+
+NVIDIA’s Jensen Huang said on 4 March 2026: “Apparently there's this new idea called forward deployed engineers or something like that. NVIDIA's had DevTech engineers 33 years ago.” That is Huang’s recollection of a practice, not a 1993 job posting recovered here. [Morgan Stanley TMT transcript](https://stockanalysis.com/stocks/nvda/transcripts/577830-morgan-stanley-technology-media-telecom-conference-2026/)
+
+SAP MaxAttention, dated to 2003 by SAP Japan, and Oracle Advanced Customer Support embed specialists around a mature estate. Microsoft’s 18 February 1997 announcement expanded on-site Enterprise Program Management and Premier Support. [SAP Japan](https://news.sap.com/japan/2023/07/sap-maxattention-movie/), [Microsoft, 1997](https://news.microsoft.com/source/1997/02/18/microsoft-enhances-enterprise-services-with-expanded-on-site-offerings-and-support-by-service-partners/) Japanese 客先常駐 and Indian onsite “body shopping” share customer-site presence. They usually lack a vendor productization loop. Detail is in [15-adjacent-roles-gtm-and-economics.md](15-adjacent-roles-gtm-and-economics.md) and [17-international-and-non-us-perspectives.md](17-international-and-non-us-perspectives.md).
+
+The distinctive Palantir claim is not embedding. It is using embedding to discover what the product should become, then compounding that discovery into a platform.
+
+## Title variants
+
+| Title | Typical 2026 meaning |
 | --- | --- |
 | Forward Deployed Engineer (FDE) | Industry shorthand |
-| Forward Deployed Software Engineer (FDSE) | Palantir’s formal engineering title |
-| Delta | Palantir internal name for FDSE |
-| Echo / Deployment Strategist | Palantir customer-problem and adoption role |
-| Forward Deployed AI Engineer | Palantir and others; LLM workflow deployment |
-| Applied AI Engineer | Often overlapping; Anthropic places FDEs on Applied AI |
-| Agent Engineer | Sierra’s name for customer-facing agent builders |
-| AI Outcome Customer Engineer | Google Cloud bridge between pre-sale and FDE delivery |
-| Forward Deployed Software Engineer vs FDE at OpenAI | Primary-source memo distinguishes ownership vs reusable platform work; verify live postings |
+| Forward Deployed Software Engineer (FDSE) | Palantir’s formal engineering title; also used by Scale and some OpenAI posts |
+| Delta / Echo | Palantir internal names |
+| Forward Deployed AI Engineer / AI FDE | LLM workflow deployment; also a Palantir product name |
+| Applied AI Engineer | Often overlapping; Anthropic places FDEs near Applied AI |
+| Agent Engineer | Sierra’s customer-facing agent title |
 | Frontier Deployed Engineer | Anthropic Academy’s training title |
-| Internal FDE | Enterprise employees doing the same embedding inside their own company |
+| 前线部署工程师 / 前沿部署工程师 | Chinese-language titles used by ByteDance, Alibaba Cloud, Tencent, MiniMax, Siemens China |
+| Internal FDE | Enterprise employees doing embedding inside their own company |
+| Frontier engineer | Infosys’s name for its planned FDE bench |
 
 ## What “forward deployed” does not automatically mean
 
-- Physical presence is common, not universal. PostHog describes a remote, async FDE experiment. Many posts say 20–50% travel.
-- The engineer is not necessarily quota-carrying. a16z’s Joe Schmidt advises against putting implementation leads on quota.
-- The role is not automatically more prestigious than product engineering. WSJ reporting in March 2026 found many engineers still see it as less glamorous.
-- Palantir’s 2020 S-1 and 2020 10-K do use “forward deployed engineers (‘FDEs’)” and describe travel to Afghanistan and the industrial Midwest. The FY2025 10-K still describes embedding with users, but a text search of the extracted filing did not find the FDE acronym. That is a disclosure shift, not proof the role disappeared. Sources: [S-1](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm), [2020 10-K](https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm), [FY2025 10-K](https://investors.palantir.com/files/2025+FY+PLTR+10-K.pdf).
+- Physical presence is common, not universal. Many posts say 20–50% travel. Defense field roles can reach 75–80%.
+- The engineer is not necessarily quota-carrying.
+- The role is not automatically more prestigious than product engineering. WSJ’s March 2026 piece is titled “The Hottest Job in Tech Isn’t Very Glamorous.”
+- A Chinese or Indian posting titled FDE may be onsite delivery, night-shift support, or genuine product embedding. Read the duties.
 
-## Additional origin evidence from the Palantir pass
-
-Bloomberg’s 2011 profile already treated FDEs as Palantir’s substitute for traditional salespeople and identified Sankar as director of those engineers. [Bloomberg archive](https://web.archive.org/web/20200922010507/https://www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon). Forbes in 2013 described forward-deployed engineers crawling, tagging, and integrating customer data. [Forbes](https://www.forbes.com/sites/andygreenberg/2013/08/14/agent-of-intelligence-how-a-deviant-philosopher-built-palantir-a-cia-funded-data-mining-juggernaut/). *New York* magazine in 2020 quoted Maj. Gen. John Toolan on Palantir engineers in Afghanistan and described FDEs as a mobile sales force. [New York](https://nymag.com/intelligencer/2020/09/inside-palantir-technologies-peter-thiel-alex-karp.html).
-
-Thiel’s *Zero to One* says Palantir “doesn’t employ anyone separately tasked with selling its product.” In 2015 he said Palantir’s challenge was “how to effectively integrate the product side with the consulting side.” Sources: [Zero to One PDF](https://ia800702.us.archive.org/0/items/zero-to-one-peter-thiel-and-blake-masters/Zero%20to%20One%20-%20Peter%20Thiel%20and%20Blake%20Masters.pdf), [QDaily](https://www.qdaily.org/en/articles/10317/). The 2020 S-1 later disclosed an account-based sales force of about 3% of headcount.
-
-Sankar’s *Mobilize* publisher bio says he created Palantir’s FDE model. The foreword excerpt says the approach “was initially reviled by investors but has now been adopted by many technology companies.” [Mobilize](https://www.simonandschuster.com/books/Mobilize/Shyam-Sankar/9798895655160), [Everand excerpt](https://www.everand.com/book/1000054160/Mobilize-How-to-Reboot-the-American-Industrial-Base-and-Stop-World-War-III).
-
-Secondary summaries claim *The Technological Republic* explains FDE, Delta, and Echo. The official Penguin sample and a third-party PDF grepped in this pass did not surface those terms. Treat book-specific FDE claims as unverified unless a fuller authorized text is checked. [Penguin sample](https://cdn.penguin.co.uk/dam-assets/books/9781847928528/9781847928528-sample.pdf).
-
-Hacker News already treated the title as branding in 2014 and 2016. [HN 2014](https://news.ycombinator.com/item?id=8332583), [HN 2016](https://news.ycombinator.com/item?id=11647671).
-
-Unverified or weakly sourced claims from this pass: Sankar as employee #13; Mark Scianna’s Kandahar anecdote; “more FDEs than product engineers until 2016” as a filing-backed fact; Fast Company’s claim that FDEs made up about half of Palantir’s workforce.
+Adjacent-role economics are in [15-adjacent-roles-gtm-and-economics.md](15-adjacent-roles-gtm-and-economics.md). Defense etymology and contractor status are in [11-defense-government-and-dual-use.md](11-defense-government-and-dual-use.md).

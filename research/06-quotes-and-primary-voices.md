@@ -1,82 +1,103 @@
 # Quotes and primary voices
 
-Quotes are copied from the cited pages. If a quote appears only in a secondary retelling, it is labeled.
+Quotes below were checked against the cited page in this pass unless labeled otherwise.
 
 ## Palantir and alumni
 
-> “In 2006, Alex Karp asked me if I knew why French restaurants were so good. I had no idea. He told me that at a French restaurant, the wait staff is actually part of the kitchen staff. … He wanted me to build that, but for engineering. I did just that, and in 2007, I gave it the name ‘forward deployed engineering’ (FDE) in homage to our customers.”
+> “In 2006, Alex Karp asked me if I knew why French restaurants were so good. … I did just that, and in 2007, I gave it the name ‘forward deployed engineering’ (FDE) in homage to our customers.”
 > — Shyam Sankar, [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir)
 
 > “Sankar, 27, and Sinensky, 29, are ‘forward-deployed engineers’ here at Palantir Technologies.”
 > — John Bohannon, [Science, 24 July 2009](https://www.science.org/doi/10.1126/science.325_409)
 
 > “Instead of traditional salespeople, Palantir has what it calls forward deployed engineers.”
-> — Ashlee Vance and Brad Stone, [Bloomberg, 2011](https://web.archive.org/web/20200922010507/https://www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon)
+> — Bloomberg, [22 November 2011 archive](https://web.archive.org/web/20200922010507/https://www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon)
 
-> “Titles were meaningless at Palantir. I was called a forward deployed engineer, but my job function was to manage the sales pipeline.”
-> — Trae Stephens, [Fortune, 2018](https://fortune.com/2018/06/06/trae-stephens-founders-fund/)
+> “Whether you want to call it services or forward-deployed engineering, you are sending smart people with engineering and computer science degrees to customers' sites and helping them solve problems using your software.”
+> — Dave Kellogg, [27 June 2011](https://www.kellblog.com/why-palantir-makes-my-head-hurt/)
+
+> “If you ask 10 different Forward Deployed Engineers what they do, you’ll get 10 different answers.”
+> — Amanda, Palantir recruiter, [culture page archive, 23 September 2012](https://web.archive.org/web/20120923202936/www.palantir.com/engineering-culture)
+
+> “Palantir’s Forward Deployed Engineers often need to run i2’s software, which they have done in the field at the request of troops on the ground.”
+> — Palantir answer, i2 case, [19 October 2010](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673.72.0.pdf)
+
+> “Our forward deployed engineers (‘FDEs’) have travelled to bases in Afghanistan and factories in the industrial Midwest to deploy our platforms. Time in the field adds to the continuous improvement of our platforms.”
+> — Palantir, [Form S-1, 25 August 2020](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm)
 
 > “Our FDEs are our first line in identifying research and development opportunities for our platforms.”
-> — Palantir, [Form S-1, 2020](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406ds1.htm)
+> — same S-1
 
 > “You can think of a Dev’s focus as ‘one capability, many customers,’ while a Delta’s focus is ‘one customer, many capabilities.’”
-> — Palantir, [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87), 8 April 2019
+> — Palantir, [Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87)
 
 > “Consultants generally create a one-time analysis, recommendation, or solution to a specific problem, while at Palantir we work together with our customers to build a long-term solution that allows the customer to continuously improve themselves.”
-> — Elisa, Delta, same Palantir post
-
-> “A few come to mind: ‘Technical decomp.’ Our job is to take a high-level problem, ‘decompose’ or break it down, and design a solution.”
-> — Elisa, same post
+> — Elisa, Delta, same post
 
 > “FDEs were typically expected to ‘go onsite’ to the customer’s offices and work from there 3-4 days per week, which meant a ton of travel.”
-> — Nabeel Qureshi, [Reflections on Palantir](https://nabeelqu.substack.com/p/reflections-on-palantir)
+> — Nabeel Qureshi, [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)
 
-> “it’s not at all unusual for it to be easier to make a multi-million dollar sale than to get the data access necessary to actually deliver the finished software tool.”
+> “The PD engineers then ‘productize’ what the FDEs build, and – more generally – build software that provides leverage for the FDEs to do their work better and faster.”
+> — Qureshi, same essay
+
+> “Your job was to solve the problem, and not worry about overfitting; PD’s job was to take whatever you’d built and generalize it.”
+> — Qureshi, on the Airbus A350 work
+
+> “When you’re a software vendor to a large company, it’s not at all unusual for it to be easier to make a multi-million dollar sale than to get the data access necessary to actually deliver the finished software tool.”
 > — Sarah Constantin, [The Great Data Integration Schlep](https://sarahconstantin.substack.com/p/the-great-data-integration-schlep)
 
 > “You must hold yourself accountable to the end results of the customers business and try to act as if you are the CEO, but with zero authority.”
 > — Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde)
 
-> “FDEs embed alongside our customers and work to ensure our software solves their problem and not some proxy for their problem. They’re crazy enough to get on a last-minute plane to Iraq, they’re smart enough to ship quality, same-day code, and their EQ is still high enough to talk to users (and maybe even enjoy it).”
-> — Shyam Sankar, as quoted by [The Register](https://www.theregister.com/channel/2026/10/03/palantirs-fondness-for-french-food-cooked-up-techs-latest-fad-forward-deployed-engineers/5300360) from Sankar’s writing. The French-restaurant origin story is in Sankar, [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir).
-
-> “The PD engineers then ‘productize’ what the FDEs build, and – more generally – build software that provides leverage for the FDEs to do their work better and faster.”
-> — Nabeel Qureshi, [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)
-
-> “Your job was to solve the problem, and not worry about overfitting; PD’s job was to take whatever you’d built and generalize it.”
-> — Nabeel Qureshi, same essay, on the Airbus A350 work
-
-> “The FDE goes and builds like a gravel road to where the product needs to go. And then the role of my team of the product and engineering team was to look at that and basically figure out how that should generalize to the next five customers or the next 10 customers and then turn that gravel road into like a paved superhighway.”
-> — Bob McGrew, [YC interview](https://www.youtube.com/watch?v=Zyw-YA0k3xo)
-
 > “Every replicant I’ve encountered is a half measure. They are redrawing boundaries around roles and responsibilities, internalizing costs previously outsourced to SI’s, or capturing product feedback in a different way. They are not committing to aligning their interests with their customers.”
-> — Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde)
+> — Mabrey, same essay
 
-> “Remember, only Palantir has FDEs. Everyone else has sparkling sales engineers.”
-> — Palantir Q2 2026 prepared remarks, [earnings transcript](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/). Company rhetoric; treat as a claim to test.
-
-> “would we have ever conceived of [forward] deployed engineering if we didn't feel some sort of moral weight that our software has to fucking work?”
-> — Shyam Sankar, [WIRED, 20 March 2026](https://www.wired.com/story/palantir-developer-conference-ai-war-alex-karp/)
+> “Titles were meaningless at Palantir. I was called a forward deployed engineer, but my job function was to manage the sales pipeline.”
+> — Trae Stephens, [Fortune, 2018](https://fortune.com/2018/06/06/trae-stephens-founders-fund/)
 
 > “before you say, ‘What is a forward-deployed engineer?’, you have to say, ‘What is forward-deployed engineering?’ — and that actually it’s a product strategy, not a role.”
-> — Shyam Sankar, [Stratechery, 29 October 2026](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)
+> — Shyam Sankar, Stratechery, 29 October 2026, as reproduced in [Machine Brief transcript excerpt](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824). The Stratechery original is paywalled.
 
 > “I think a lot of folks are jamming a sparkling form of sales engineering … if you don’t have that, you don’t have FDE — it’s just sparkling sales engineering.”
-> — Shyam Sankar, same interview
+> — Sankar, same interview excerpt
 
-> “unless you’re willing to accept all of them, you're engaging in thin imitation – just sparkling Sales Engineering”
-> — Barry McCardel, [FDE culture](https://www.barry.ooo/posts/fde-culture)
+> “forward-deployed engineers are not part of your go-to-market organization, they are part of your product organization.”
+> — Sankar, same interview excerpt
 
-> “An FDE function that solves last miles without ever sending that signal home is a services/consulting team with a better title.”
-> — Vinoo Ganesh, [Latent Space](https://latent.space/p/forward-deployed-engineer-best-practices/)
+> “FDEs embed alongside our customers and work to ensure our software solves their problem and not some proxy for their problem.”
+> — Sankar, [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir)
 
-> “We hired the best software engineers in the world, ejected them from the comfort of a Palo Alto office, and dropped them in remote locations to spend their days in the service of incredibly skilled but non-technical operators.”
-> — Meline von Brentano, Palantir, as quoted by [Fortune, 3 September 2026](https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/)
+> “the forward-deployed engineers was completely taken from noticing that in France, the food tasted better because essentially, the waiter was forward-deployed”
+> — Alex Karp, [AIPCon 11 transcript, 10 September 2026](https://stockanalysis.com/stocks/pltr/transcripts/750256-aipcon-11/). This retelling does not include Sankar’s 2007 naming claim.
+
+> “We had to work with NLP. So we had to develop forward deployed engineer model to extend the technology and deliver value.”
+> — Karp, Palantir Q2 2026 earnings call, [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/)
+
+> “It is this culture that gave rise to the Ontology, Forward Deployed Engineers, Foundry, and Maven Smart System… Terms and titles that we casually coined decades ago are now widespread.”
+> — Karp, [Q2 2025 letter](https://www.palantir.com/q2-2025-letter/en/)
+
+> “When I was there, everyone had the ‘forward deployed engineer’ title, more or less, and apart from that there were five or six Directors and the CEO.”
+> — Qureshi, [Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)
+
+> “Palantir… doesn’t employ anyone separately tasked with selling its product.”
+> — Peter Thiel with Blake Masters, *Zero to One*, 2014. The book does not use the FDE title. [Archive PDF](https://ia800702.us.archive.org/0/items/zero-to-one-peter-thiel-and-blake-masters/Zero%20to%20One%20-%20Peter%20Thiel%20and%20Blake%20Masters.pdf)
+
+> “how to effectively integrate the product side with the consulting side.”
+> — Thiel, [QDaily, 2 June 2015](https://www.qdaily.org/en/articles/10317/)
 
 ## OpenAI, Anthropic, and labs
 
 > “If we make ourselves obsolete every couple of months, our FDE team is doing its job.”
-> — Colin Jarvis, [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/)
+> — Colin Jarvis, [What FDE means at OpenAI](https://openai.com/index/forward-deployed-engineering-means/), 22 October 2026
+
+> “Start with the outcome, do what it takes to succeed, then follow with scale.”
+> — Jarvis, same essay
+
+> “From OpenAI’s side, we should always be temporary.”
+> — Jarvis, HumanX, as reported by [The Next Web, 23 September 2026](https://thenextweb.com/news/openai-colin-jarvis-enterprise-ai-deployment-fde-humanx)
+
+> “I founded the team in early 2025 to close what we call ‘the deployment gap’: the distance between what models appear capable of and what people can reliably use to do their work.”
+> — Jarvis, same essay
 
 > “Do FDEs provide professional services? No. FDEs are customer-facing engineers who work alongside professional service partners to solve problems at the frontier of AI.”
 > — [OpenAI FDE business page](https://openai.com/business/forward-deployed-engineering/)
@@ -84,35 +105,8 @@ Quotes are copied from the cited pages. If a quote appears only in a secondary r
 > “If it can already be done with existing AI capabilities, an FDE typically isn’t needed.”
 > — same OpenAI page
 
-> “From OpenAI’s side, we should always be temporary.”
-> — Colin Jarvis at HumanX, as reported by [The Next Web](https://thenextweb.com/news/openai-colin-jarvis-enterprise-ai-deployment-fde-humanx)
-
-> “Unlike traditional advisory roles, you will function as an innovator-builder, moving beyond high-level architecture to code, debug, and jointly ship bespoke agentic solutions directly within the customer’s environment.”
-> — [Google Cloud FDE III posting](https://www.google.com/about/careers/applications/jobs/results/127965694384841414-forward-deployed-engineer-iii-generative-ai-google-cloud)
-
-> “Unlike most forward deployed roles, our work runs primarily through NVIDIA's partner ecosystem.”
-> — [NVIDIA Senior FDE, Open Models](https://jobs.nvidia.com/careers/job/893398225799)
-
-> “Start with the outcome, do what it takes to succeed, then follow with scale.”
-> — Colin Jarvis, same essay
-
-> “Our FDEs don’t need to know the industry on day one but it is their responsibility to learn it.”
-> — Colin Jarvis, same essay
-
-> “A forward deployed engineer is focused on outcomes. Which means that their goal should be to work on problems where solving them has a much bigger impact than the work itself.”
-> — Colin Jarvis, as quoted in [Inside OpenAI’s Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer)
-
-> “You will measure success through production adoption, measurable workflow impact, and eval-driven feedback that changes product and model roadmaps.”
-> — OpenAI FDE job posting, San Francisco
-
-> “Deliver technical artifacts for customers like MCP servers, sub-agents, and agent skills that will be used in production workflows.”
-> — Anthropic FDE job posting
-
-> “The best models in the world don't put themselves to work.”
-> — Ode with Anthropic launch framing, [ode.com](https://www.ode.com/blog/announcing-ode-with-anthropic)
-
 > “I think model selection matters, but it’s not where the majority of calories are spent. It’s one ingredient in a system that has to be engineered.”
-> — Eddie Siegel, Ode, as quoted by [TechCrunch, 15 July 2026](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/)
+> — Eddie Siegel, Ode, [TechCrunch, 15 July 2026](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/)
 
 ## Hyperscalers and executives
 
@@ -122,82 +116,99 @@ Quotes are copied from the cited pages. If a quote appears only in a secondary r
 > “This goes beyond what has been labeled as Forward Deployed Engineering (FDE) and will be the largest, most capable, outcome-driven engineering organization in the industry.”
 > — Judson Althoff, [Microsoft](https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/)
 
-> “While having FDEs is not new for Google Cloud, the demand from customers and partners for Google enterprise AI products and Google engineers to help them embrace agent development is growing very rapidly.”
-> — Thomas Kurian, LinkedIn, 12 May 2026, as quoted by Channel Dive and Fast Company
+> “The era of the pilot is over. The era of the agent is here.”
+> — Thomas Kurian, [Google Cloud Next 2026 keynote](https://stockanalysis.com/stocks/googl/transcripts/652060-google-cloud-next-2026-developer-keynote/)
 
-> “Forward deployed engineers, or roles that do the equivalent motion, are about to become one of the most in-demand jobs in tech. And one of the most important functions for AI rollouts.”
-> — Aaron Levie, May 2026, as quoted by Fast Company, Business Insider, and The New Stack
+> “we’re building a broad and deep network of forward-deployed engineers, including Accenture, BCG, Deloitte, and McKinsey”
+> — Kurian, same keynote
 
-> “If I were a college career counselor or in career services, I’d quickly be figuring out how to get students to understand these forward deployed engineer jobs exist and how to get them.”
-> — Aaron Levie, follow-up post quoted in full by [The New Stack](https://thenewstack.io/forward-deployed-engineer-fde-openai-google/)
+> “The most important technical skill for FDEs are Evals. Crafting good evals also require product taste and domain expertise. As AI does more for you, your job increasingly becomes verification and maintaining awareness of what’s broken/good.”
+> — Hamel Husain, 7 December 2026. Original X post not retrieved in this pass; wording reproduced on dated mirrors. [Mirror](https://teapawt.net/HamelHusain/status/2130010111536185541). When asked about pre-engagement scoping, he replied: “The post says technical skill.”
 
-## Practitioners and operators
+> “The hardest thing to teach is the customer EQ, without question.”
+> — Val Henderson, Caylent, [CNBC, 15 October 2026](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)
 
-> “If I’m honest about time allocation, it’s roughly 50% meetings and 50% building.”
-> — Milos Mandic, [What FDEs actually do all week](https://newsletter.bigtechcareers.com/p/what-fdes-actually-do-all-week)
+> “There is no compression algorithm for experience.”
+> — Henderson, same article
 
-> “The technology matters, but knowing the business matters more than I initially expected.”
-> — Manas Verma, [LeadDev](https://leaddev.com/career-development/the-reality-of-being-a-forward-deployed-engineer-fde)
-
-> “The main thing FDE embeds in your brain, very deeply, is radical accountability.”
-> — Rahul Agarwal, [FDE Hub](https://www.fdehub.org/p/product-management-without-product)
+## Practitioners
 
 > “Just like sales' ‘always be closing’, the main FDE mantra is ‘always be scoping’.”
 > — Leo Mehr, [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering)
 
-> “The goal is building the right abstractions that help us repeatedly win, rather than create an ‘octopus’.”
-> — Leo Mehr, as quoted by Orosz from Ramp’s operating principles
+> “In practice, most FDEs do not seem to contribute back to platforms. … the reality of the role in 2026 and onwards is such work rarely happens by FDEs at most companies that hire them.”
+> — Gergely Orosz, November 2026 update, [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers)
 
-> “AI companies have a problem that the FDE is really well suited to solve. There is a gap between foundational model capabilities and the application of those in enterprise use cases where they can add value.”
-> — Anjor Kanekar, former Palantir FDE, as quoted by PostHog and Orosz
+> “If Friday doesn't happen, the week was consulting.”
+> — Som Nath, [What “forward deployed” actually means](https://som.fyi/blog/forward-deployed), 19 July 2026
 
-> “The model is usually the cleanest part. The hard part is finding the workflow nobody documented, the data source people actually trust, and the person who knows why the process works that way.”
-> — unnamed FDE, quoted by [The New Stack, 28 May 2026](https://thenewstack.io/forward-deployed-engineers-ai/)
+> “An FDE function that solves last miles without ever sending that signal home is a services/consulting team with a better title.”
+> — Vinoo Ganesh, [Latent Space, 12 September 2026](https://latent.space/p/forward-deployed-engineer-best-practices/)
 
-> “People don’t know what they want until they see something they don’t want.”
-> — Mark Coleman, NetBox Labs, as quoted by The New Stack
+> “customers don't pay for a demo. They pay for the distance between the demo and production.”
+> — Jove Zhong, [Cresta, 6 October 2026](https://cresta.com/blog/building-a-world-class-fde-team)
 
-> “It means spending a lot of time on planes, sleeping in three-star hotels, somewhere in middle America, and working out of a dimly lit windowless conference room where there’s not enough charging ports. It’s not glamorous.”
-> — Barry McCardel, as quoted in WSJ coverage, March 2026
+> “Individual deployments can have terrible margins, because it’s really R&D, not COGS.”
+> — Barry McCardel, [Understanding Forward Deployed Engineering](https://www.barry.ooo/posts/fde-culture)
 
-> “Everyone wants them and there’s only maybe 10% of the market that wants that role.”
-> — Patrick Kellenberger, Betts Recruiting, as quoted by WSJ
+> “unless you’re willing to accept all of them, you're engaging in thin imitation – just sparkling Sales Engineering.”
+> — McCardel, same essay
 
-## Analysts, VCs, and journalists
+> “Don't, don't do this at home. If you can avoid it, like, it's probably bad for you. You're probably going to end up doing services”
+> — Bob McGrew, [YC Library](https://www.ycombinator.com/library/Mt-the-fde-playbook-for-ai-startups-with-bob-mcgrew)
+
+> “they need to be rebels. Or Sham would probably call them heretics.”
+> — McGrew, same talk, about Echo hires. This is McGrew’s wording, not a verified Sankar sentence.
+
+> “it is more clearly defined by accountability to customers than by the shape of the role or the work you are doing.”
+> — Natalie Meurer, [Latent Space, 30 June 2026](https://latent.space/p/forward-deployed-engineers-aiewf/)
+
+> “If you are a product engineer, you should be talking to customers. If you are a forward deployed engineer, you should be building the product.”
+> — Meurer, same interview
+
+> “Forward-deployed engineers find the product. Product management decides what becomes it.”
+> — Vasu Avadhanula, [October 2026](https://vavadhanula.com/writing/forward-deployed-engineering-is-discovery-not-product)
+
+## Analysts and VCs
 
 > “In 2011, Palantir did something funny. They took their solutions engineers and integration engineers—typically among the lower-status roles in any engineering org—and gave them a new title: forward-deployed engineer.”
-> — Tom Hollands, [a16z](https://a16z.com/forward-deployed-job-titles/)
+> — Tom Hollands, [a16z](https://a16z.com/forward-deployed-job-titles/). The 2011 date conflicts with 2009–2010 public title use.
 
-> “Enterprises buying AI are like your grandma getting an iPhone: they want to use it, but they need you to set it up.”
-> — Joe Schmidt, [a16z](https://a16z.com/services-led-growth/)
+> “If you’re just renaming ‘marketing coordinator’ to ‘growth strategist,’ but keeping all the responsibilities the same, then you’re not doing title arbitrage: you’re doing title inflation.”
+> — Hollands, same essay
 
-> “How you integrate, embed, and operate becomes the moat.”
-> — Ashu Garg, [Foundation Capital](https://foundationcapital.com/ideas/the-4-6t-services-as-software-opportunity-lessons-from-the-first-year)
+> “If every deal requires bespoke engineering, you don’t have a product; you have a consultancy with a logo.”
+> — Rocio Wu, [F-Prime, 6 February 2026](https://www.fprimecapital.com/blog/the-uncomfortable-truth-about-fdes/)
 
-> “In enterprise AI, integration is not a post-sale activity. It is the product surface.”
-> — Ashu Garg, same essay
+> “Those FDEs really work for the vendor, not the client, and their objectives are not automatically aligned.”
+> — David Gallacher, [CMR, 14 September 2026](https://cmr.berkeley.edu/2026/09/ai-reinvention-series-build-buy-or-rent/)
 
 > “FDE success starts with getting the engagement structure right, from scope and incentives to governance, ownership, and exit.”
-> — Mukul Saha, Gartner, 29 September 2026
+> — Mukul Saha, [Gartner, 29 September 2026](https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028)
 
-> “Start-ups are using the military-derived term to glorify customer-facing work as clients seek people to help set up artificial intelligence tools.”
-> — Lora Kelley, New York Times deck, 30 August 2026
+> “Many providers now use ‘forward deployed’ as a label for implementation, professional services, solution engineering, or AI consulting.”
+> — Saha, same release
 
-> “Not 2,000 available. 2,000 total.”
-> — Christian & Timbers study, as quoted by [TechCrunch](https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/)
+> “Enterprises buying AI are like your grandma getting an iPhone: they want to use it, but they need you to set it up.”
+> — Joe Schmidt, [a16z, 4 June 2025](https://a16z.com/services-led-growth/)
 
-## Data integration
+> “How you integrate, embed, and operate becomes the moat.”
+> — Ashu Garg, [Foundation Capital, 3 July 2025](https://foundationcapital.com/ideas/the-4-6t-services-as-software-opportunity-lessons-from-the-first-year)
 
-> “When you’re a software vendor to a large company, it’s not at all unusual for it to be easier to make a multi-million dollar sale than to get the data access necessary to actually deliver the finished software tool.”
-> — Sarah Constantin, [The Great Data Integration Schlep](https://sarahconstantin.substack.com/p/the-great-data-integration-schlep)
+> “In enterprise AI, integration is not a post-sale activity. It is the product surface.”
+> — Garg, same essay
 
-## Curriculum voices
+## Attribution checks
 
-> “The thing that separates an AI engineer from a forward deployed engineer is customer context, and the only way to get customer context is to ship something to a customer — internal counts, too.”
-> — Matthew Burns, The New Stack, 16 May 2026
-
-> “Just knowing how to use the latest model or AI tool isn’t enough anymore. The bigger differentiator is being able to connect that technical knowledge to a business problem.”
-> — Paul Farnsworth, Dice, as quoted by Fortune, 3 September 2026
-
-> “What makes a strong forward deployed engineer is communication, great product sense, great engineer.”
-> — Jack Gaul, Serval, on Lenny’s Podcast, December 2026
+- Palantir Q2 2026: “Remember, only Palantir has FDEs. Everyone else has sparkling sales engineers.” Speaker is Shyam Sankar, not Karp. Verified on the [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/) and [StockAnalysis transcript](https://stockanalysis.com/stocks/pltr/transcripts/660319-q2-2026/). Company rhetoric, not a market census.
+- Karp, “The FD position is artistic and painful.” Verified in Palantir’s 15 September 2026 clip and LinkedIn’s transcript of that clip. [LinkedIn](https://www.linkedin.com/posts/palantir-technologies_at-aipcon-11-palantir-ceo-alex-karp-shares-activity-7505767426870054912-rQSZ) The sentence is absent from the AIPCon 11 opening-remarks transcripts checked.
+- Sankar, written: “At its best, the engineering organization metabolizes pain and excretes product.” [Pirate Wires, 8 April 2024](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir)
+- Sankar, spoken about FDEs: “I describe forward deployed engineers as people that … metabolize pain and excrete product.” [Joe Lonsdale clip, 27 May 2026](https://www.youtube.com/watch?v=VZGkSznAO_E) “Eat pain” and “absorb pain” are later paraphrases.
+- McGrew’s gravel-road wording is from the YC talk. [YC Library](https://www.ycombinator.com/library/Mt-the-fde-playbook-for-ai-startups-with-bob-mcgrew)
+- WSJ McCardel hotel quote remains paywalled after the lede; use as reported speech from the reporter’s recap, not as a fully retrieved article.
+- Sankar’s 2007 naming date is verified as his 2024 first-person account. No 2007 document naming the practice was found. Science 2009 remains the earliest contemporary public use checked here.
+- Karp’s AIPCon 11 opening remarks contain the French-waiter origin story. They do not contain “artistic and painful.”
+- PostHog’s claim that Sankar said “heretics” or “rebels” make perfect FDEs was not verified on a primary Sankar page. McGrew used those words for Echo hires and attributed “heretics” to Sankar.
+- Anjor Kanekar has first-party essays, including [FDE is not a role](https://anjor.xyz/writing/2026/11/18/fde-is-not-a-role/). Interview quotes attributed to him in Orosz and PostHog are secondary unless checked against those essays.
+- The Register’s 3 October 2026 retelling that an Iraq/EQ paragraph came from Sankar’s “personal Substack” is secondary. The paragraph is on Pirate Wires, 8 April 2024.
+- No verified Thiel sentence using “forward deployed engineer” was found. *Zero to One* and the 2015 QDaily interview discuss Palantir sales and consulting without that title.

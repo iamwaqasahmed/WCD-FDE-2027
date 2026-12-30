@@ -19,6 +19,7 @@ Federal and defense work adds a distinct cluster. C3 AI’s federal FDE posting 
 - Mayan Menahem: answering a customer’s question perfectly can still miss the useful move, which is to ask why they asked it. [From SWE to FDE](https://itsmayan.substack.com/p/from-swe-to-fde)
 - Constantin and Sanjay Saraf describe the same commercial sandwich: executive buy-in plus front-line rapport, used to get past middle-management and IT gatekeepers. [Saraf](https://writing.ssaraf.com/p/lessons-from-palantir-alums-about)
 - Ted Mabrey: “You must hold yourself accountable to the end results of the customers business and try to act as if you are the CEO, but with zero authority.” [Mabrey](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde)
+- Paden Gayle, Notion FDE, Business Insider, 21 November 2026: the job is a mix of software engineering and consulting; interviews often include a decomposition round or a three-to-four-hour take-home. First-person account. [Business Insider](https://www.businessinsider.com/ex-googler-forward-deployed-engineer-job-2026-11)
 - McGrew warned that the easier failure than becoming a consulting firm is building what the customer asks for rather than what is actually valuable, because the engineer often talks to a CIO or sponsor rather than the operator. [YC](https://www.youtube.com/watch?v=Zyw-YA0k3xo)
 
 ## Week-in-the-life accounts
@@ -37,6 +38,50 @@ Kanav Bhatnagar, Rippling senior FDE, told Business Insider on 22 March 2026 tha
 
 Named accounts disagree on shape. Palantir classic: deep embed, one customer, Echo+Delta pair. Ramp: lifecycle unblocking of largest customers. Lleverage: ten parallel clients, 50/50 meetings and building. Cresta: short trips, 2–4 projects, evals required. PostHog: remote/async, automation, knowledge compounding. Baseten: high engineering share because customers are ML engineers. Do not collapse these into one “typical FDE week.”
 
+## Additional 2026 practitioner accounts
+
+These pages were re-opened on 30 December 2026. Outcome numbers are author- or company-reported.
+
+**Lukas Marquardt**, 5 December 2026: sixteen months as a Palantir FDE in Abu Dhabi after a Munich offer moved. Three implementations, including air-gapped sites. He defines the job as owning the customer’s outcome by turning what operators actually do into production software inside the customer’s environment. He writes that there is very little hand-holding. A multimedia pipeline figure of about 50× realtime is his own. He said he would leave Palantir on 18 December 2026 for Ode with Anthropic in Dubai. [Marquardt](https://www.lukasmarquardt.com/writing/forward-deployed/)
+
+**Niles Lawrence**, 4 January 2026: five-plus years on FDE teams at Palantir and Sierra. “Professional services deliver scope. Forward deployed engineering teams operate as a high-leverage extension of the customer’s team to deliver outcomes.” Factory-floor discovery in Toledo; shadowing before requirements. A 50%+ excess-inventory reduction is his field example, not an audited case. He dates Palantir’s popularizing of the role to the early 2010s; that conflicts with the origin record. [Lawrence](https://nileslawrence.substack.com/p/building-the-delta-fde-is-not-professional)
+
+**Apoorv Agrawal**, with Cobi Blumenfeld-Gantz, 16 October 2024: Palantir FDE 2013–2017 on the commercial side. Physical-world constraints: ships rocking servers unplugged; weekly hard-drive inventories at a FOB. “If we hadn’t been physically present, we wouldn’t have known to solve these problems.” Culture essay more than a week-in-the-life. The $5 million median ACV line cites Meritech; it was not independently rechecked here. [Agrawal](https://tailwinds.substack.com/p/palantir-the-founder-foundry)
+
+**Amandeep Khurana**, Product School, 2 September 2026: Member of Technical Staff leading part of Anthropic FDE. He says Anthropic is not the pioneer and is adapting Palantir’s model. Professional services exchange time for money; FDE aligns on an outcome. Every engagement should produce product feedback and a blueprint or playbook. Intake filters: mission, first-of-a-kind, product signal. Commercials are not the only lens. He also said Microsoft did related field work decades ago. [Khurana](https://productschool.com/resources/product-podcast/amandeep-khurana-anthropic-building-and-selling)
+
+**Anthropic Notes from the Field.** Agent playbook, 7 December 2026: five phases and 13 steps from use-case intake to sustain; production shadow mode; most of the delay is the work around the agent. Infrastructure note, 14 December 2026: of 15 FDEs asked about recent deployments, 14 said the needed infrastructure was not in place when work began; data access took about five months on one project; production MCP servers took about two on another. Team-authored field notes. [Agent playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents), [Infrastructure](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build), [Code modernization](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects)
+
+**Eoin Boylan**, Towards AI, 30 October 2026: OpenAI Head of FDE for EMEA. Reported speech, not a first-person transcript. His team focuses on model intelligence gaps and missing product capabilities; DeployCo scales existing capabilities. The recap says the team now rarely fine-tunes for individual tasks because base models keep overtaking that work, and that some delivery teams shrank from six engineers plus a lead toward two engineers plus a lead. Towards AI also runs an FDE consultancy. [Towards AI](https://towardsai.com/p/machine-learning/tai-228-ai-roi-beyond-labs-revenue-our-interview-with-openais-eoin-boylan)
+
+**Issei Nakamura**, Google Cloud Japan, 23 December 2026: FDE sits in GTM as a software engineer. Unlike his prior Field Solutions Architect role, FDEs can submit code into ADK and Google Cloud products, including spreadsheet artifacts, pass@k evals, and MCPToolset. Work includes harness engineering, eval pipelines, LiteLLM gateway debugging, and handover. Japanese original. [Zenn](https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff)
+
+**Mohamed F. Ahmed**, July 2026 Field Notes: AWS-side practitioner reading of the FDE launch. “If it doesn’t leave the customer more capable than it found them, it isn’t FDE.” Short dispatches. Production-rate figures disagree across his own pages; treat as his claim. [Leave-behind](https://mohamedfahmed.com/field-notes/the-leave-behind-principle/)
+
+**Amaan Ul Haq Siddiqui**, 31 October 2026: infrastructure FDE work plus agents. “The honest surprise was how little of the work was the agent itself.” Discovery, security review, handover, least-privilege tool roles, evals. The page does not name a current FDE employer. Same author as the SSRN preprint already in this corpus. [Siddiqui](https://amaanx86.github.io/blog/forward-deployed-engineer-what-transfers/)
+
+**Kevin Shatzkamer**, Microsoft Frontier Company, 17 December 2026: “An agent built from the process as written automates a version of the work nobody performs.” “If the second use case costs as much as the first, you’ve built a project rather than a capability.” Operating-model essay. [Microsoft](https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production/)
+
+**Molly Nagamuthu**, Databricks Principal FDE, 19 November 2026: four patterns for placing agents beside deterministic controls in regulated industries. “The agent can investigate the control. It cannot become the control.” Architecture from the field. [Databricks](https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries)
+
+**Malik Ismail**, Glean, FDE Hub interview, 1 December 2026: FDE team of four deployed PMs and four deployed engineers, all ex-founders. SOWs define the problem and the success metrics, not the build. Intake includes a $50–100 million problem and new platform capability. “Our goal is not to build a thousand-person forward deployed company.” [FDE Hub](https://www.fdehub.org/p/define-the-problem-not-the-build)
+
+**Matthew Wong**, Tennr, 17 August 2026: a month into an account, feature requests had crossed thirty. Shipping every request did not converge. The useful questions were frequency, tradeoff, and who else the change touches. [Wong](https://mattwong8.substack.com/p/the-spine-and-the-sprawl)
+
+**Hou Chia**, 17 December 2026: first six months as an FDE automating healthcare back-office work. Employer not named. Operators grade the automation before it can write. Shadow mode against what people actually did. “If only you can run it, it isn’t done.” Names, numbers, and dates from the work are withheld. [Chia](https://prompt-deploy.beehiiv.com/p/7-lessons-from-my-first-six-months-as-an-fde)
+
+**Jiabin Lu**, 12 December 2026: moved from engineering management to FDE at a public SaaS company. Employer not named. Daily use of the customer’s own product. “Going over and never coming back is outsourcing.” Distinguishes model-lab FDE from productized-SaaS configure/deploy/customize work. Repeats Lenny’s 400% / 1,500 figures and tells readers to take them with a grain of salt. [Lu](https://jiabinlu.substack.com/p/the-engineers-next-job-ferryman)
+
+**Rahul Tayal**, 2 January 2026: temporary rotation from product engineering that became an FDE function. Weekly FDE syncs as the productization mechanism: when three or four FDEs independently built solutions that looked 90% similar, the product needed to evolve. Employer not named. [Tayal](https://rtayal.substack.com/p/the-accidental-forward-deployed-engineer)
+
+**Craig A. Stueber**, 9 September 2026: Lead FDE inside a large regulated healthcare organization. The page does not name the employer. The job is a sequence of settlements about where machine output stops and human judgment resumes. “The decision survives. The reasoning does not.” [Stueber](http://craigstueber.com/blog/the-decisions-nobody-writes-down)
+
+**Phil Spaans**, Freeday, 8 September 2026: junior FDE in the Netherlands. Time goes to configuring the product until it fits one organisation. The implementation lead owns the customer relationship. Closer to implementation than Palantir Delta work. Company blog. [Freeday](https://www.freeday.ai/blog-posts/forward-deployed-engineer)
+
+**Paden Gayle**, Notion founding FDE, handbook page: “The job is not writing software. The job is standing in the gap between software that works in a demo and a customer whose reality it was never built for.” “A deployment that depends on you is a deployment that failed.” His $216,000 median posted salary is from 109 listings on his own board, not a market census. [Gayle](https://padengayle.com/what-is-a-forward-deployed-engineer)
+
+**Harvey Legal Engineers.** Imene Hamdi-Cherif, 24 November 2026: domain seat for former lawyers. Listening first; building agents with the customer. Not a software-engineering FDE. [Harvey](https://www.harvey.ai/blog/how-listening-steers-my-work-legal-engineering)
+
 Hour-by-hour “day in the life” pages on FDEInterviews, FDE Masters, mohitgoyal.in, Vibe Engines, and FDE Council are composites. mohitgoyal.in itself says the diary is built from job ads, not a practitioner log. Vibe Engines says its calendar is a composite with authored examples. Do not treat those pages as primary evidence.
 
 ## Interview loops
@@ -54,8 +99,10 @@ Other 2026 candidate reports, all unofficial and often single accounts:
 - Databricks FDE, October 2026: pairing screen, hiring manager, then a multi-round onsite including architecture, AI-allowed coding, ML system design, and customer behavioral. [Glassdoor](https://www.glassdoor.co.uk/Interview/Databricks-Forward-Deployed-Engineer-Interview-Questions-EI_IE954734.0,10_KO11,36.htm)
 - Snowflake FDE: take-home agent build or case covering RAG, LLM evaluation, and trade-offs. Reports conflict on round count. [Glassdoor](https://www.glassdoor.com.au/Interview/Snowflake-Forward-Deployed-Engineer-Interview-Questions-EI_IE928471.0,9_KO10,35.htm)
 - Ramp FDE: tech screens then onsite; situational questions about customer pain. [Taro](https://www.jointaro.com/interviews/companies/ramp/experiences/forward-deployed-engineer-united-states-november-12-2025-no-offer-positive-3c59378d/)
+- ClickHouse Japan Senior FDE, live 30 December 2026: recruiter call, hiring manager, 3–4 hour take-home, 90-minute live SQL session without AI tools, then solutions-architecture and VP of Support Services conversations. France sibling: 1.5 hour SQL take-home and a live SQL session without AI tools. [ClickHouse Japan](https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9), [ClickHouse France](https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85)
+- Provectus FDE, live 30 December 2026: recruiter interview, 30-minute technical-leader intro, 1.5-hour live building session that expects AI use, soft-skills interview, offer discussion. [Provectus FDE](https://jobs.lever.co/provectus/5c0f91d1-9a44-49db-a3a8-248bb0522074)
 
-No employer in this set publishes a complete FDE-specific round list except Palantir’s competency guides, which still omit “decomposition” as a named round.
+No employer in this set publishes a complete FDE-specific round list except Palantir’s competency guides, which still omit “decomposition” as a named round. ClickHouse and Provectus job posts do publish their own FDE hiring steps.
 
 Jack Gaul of Serval told Lenny he evaluates communication, product sense, and engineering, and that product sense is the hardest to judge. [Lenny](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role).
 
@@ -64,7 +111,7 @@ SEO interview sites largely restate this pattern. The primary signals are Palant
 ## Burnout and travel, from forums and practitioners
 
 - Qureshi: FDEs were typically expected to work from the customer’s offices 3–4 days a week; cultural bias was “get on a plane first, ask questions later.”
-- McCardel, as quoted in WSJ coverage: planes, three-star hotels, windowless conference rooms; customers often do not use what was built.
+- McCardel, as quoted in the live WSJ article of 12 March 2026: planes, three-star hotels, windowless conference rooms; “It’s not glamorous”; customers often do not use what was built. [WSJ](https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e)
 - Saraf: loved Palantir, but after about four years he did not date much, had no hobbies, and did not stay in one country long enough to make friends.
 - 2016 Reddit throwaway: months of 80-hour weeks and all-nighters. [Reddit](https://www.reddit.com/r/cscareerquestions/comments/4o7hyi/working_at_palantir/)
 - 2018 London throwaway: told on Wednesday to fly to the US on Friday, then extended three more weeks. [Reddit](https://www.reddit.com/r/cscareerquestionsEU/comments/85l0mm/palantir_london_fdse_bait_and_switch/)
@@ -74,6 +121,9 @@ SEO interview sites largely restate this pattern. The primary signals are Palant
 - Kanekar: he burnt out managing a large team. “With two more [deployments] on top, I'd have had too much in my head.” [FDE is not a role](https://anjor.xyz/writing/2026/11/18/fde-is-not-a-role/)
 - Nath: context switching, absorbing frustration, scarce deep work, fuzzy career path.
 - HN 2017: one anonymous FDE claimed a ~50-hour average over two years; others described sweatshop hours. Hours are team-dependent.
+- LeadDev, 23 July 2026: Piotr Kraus said constant travel makes FDE work susceptible to burnout earlier than other roles. Opinion, not a measured rate. [LeadDev](https://leaddev.com/career-development/the-rise-of-the-forward-deployed-engineer-fde)
+- Colin Jarvis, reported 15 August 2026: OpenAI FDEs are generally told to expect about 50% of time on site; some UAE and Japan seats around 80%. Employer-reported practice. [Engineering Leadership](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer)
+- No published FDE burnout, attrition, or tenure rate was found.
 
 On-call is unevenly documented. C3 AI’s federal posting is essentially an on-site SRE job for a disconnected platform.
 
@@ -93,7 +143,7 @@ Practical split: juniors execute scoped work and escalate. Seniors own a deploym
 
 ## Compensation snapshots, 30 December 2026
 
-The authoritative pay discussion, including Lightcast, Revelio, LinkedIn, and Levels.fyi’s 30 December headline of $230,000, is in [04-labor-market-and-compensation.md](04-labor-market-and-compensation.md). The table below is retained as a dated practitioner snapshot. Public numbers disagree because they measure different things. Levels.fyi’s same-day FAQ also mentioned $320,000; prefer the $230,000 headline and treat the page as self-reported.
+The authoritative pay discussion, including Lightcast, Revelio, LinkedIn, and Levels.fyi’s 30 December headline of $230,000, is in [04-labor-market-and-compensation.md](04-labor-market-and-compensation.md). H-1B LCA extracts, official occupational wages, and international aggregator snapshots are in [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md). The table below is retained as a dated practitioner snapshot. Public numbers disagree because they measure different things. Levels.fyi’s same-day FAQ also mentioned $320,000; prefer the $230,000 headline and treat the page as self-reported.
 
 | Source | Figure | Notes |
 | --- | --- | --- |

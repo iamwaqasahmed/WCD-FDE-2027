@@ -4,7 +4,7 @@ Research date: 30 December 2026.
 
 ## The claim the evidence supports
 
-A forward deployed engineer is a software engineer who works inside a customer’s environment, on the customer’s data and workflows, and is accountable for a production outcome. Wikipedia’s current definition matches the industry consensus: a customer-facing engineer who implements a vendor’s product inside a client company, often alongside the client’s employees. The phrase is borrowed from U.S. military usage. [Wikipedia](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)
+A forward deployed engineer is a software engineer who works inside a customer’s environment, on the customer’s data and workflows, and is accountable for a production outcome. Wikipedia’s current definition matches one common industry formulation: a customer-facing engineer who implements a vendor’s product inside a client company, often alongside the client’s employees. The phrase is borrowed from U.S. military usage. IDC, Gartner, Forrester, OpenAI, Salesforce, and the 2026 preprints do not use one shared definition. Sources are collected in [21-definition-source-atlas.md](21-definition-source-atlas.md). [Wikipedia](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer), [IDC](https://www.idc.com/resource-center/definitions/what-is-forward-deployed-engineering/)
 
 The title is unstable. The same three letters now cover platform deployment, lab implementation, application integration, billable professional services, consulting, and some pre-sale technical work. Org placement changes the job: Palantir Deltas sit in Business Development; Databricks FDEs are billable professional services; Salesforce FDE posts sit in Sales; Harvey’s “Forward Deployed” finance seats are domain jobs, not software-engineering jobs. A useful test, drawn from Palantir, OpenAI, Ramp, and practitioner writing, has four parts:
 
@@ -13,9 +13,9 @@ The title is unstable. The same three letters now cover platform deployment, lab
 3. Success is a customer outcome and adoption.
 4. Repeated field patterns are supposed to become product, platform, or playbook.
 
-If the fourth condition is missing, Palantir alumni and later critics argue the work is consulting or sales engineering under a newer name. Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde). Shyam Sankar, Stratechery, 29 October 2026: without a way to metabolize field pain into product, “you don’t have FDE — it’s just sparkling sales engineering.” [Transcript excerpt](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824)
+If the fourth condition is missing, Palantir alumni and later critics argue the work is consulting or sales engineering under a newer name. Ted Mabrey, [Sorry, that isn't an FDE](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde). Shyam Sankar, Stratechery, 29 October 2026: without a way to metabolize field pain into product, “you don’t have FDE — it’s just sparkling sales engineering.” [Stratechery](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)
 
-Sankar’s more important claim is structural: “forward-deployed engineering” is “a product strategy, not a role.” The role sits downstream of a decision to solve the hardest customer first and generalize from specific to general. [Same interview](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824)
+Sankar’s more important claim is structural: “forward-deployed engineering” is “a product strategy, not a role.” The role sits downstream of a decision to solve the hardest customer first and generalize from specific to general. He also said FDEs “are not part of your go-to-market organization, they are part of your product organization.” [Same interview](https://stratechery.com/2026/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-religious-war/)
 
 ## Why demand rose
 
@@ -47,7 +47,7 @@ Gergely Orosz’s November 2026 update is the necessary correction to the heroic
 
 ## What remains unproven
 
-Public case studies are mostly company-reported. CNBC’s October 2026 survey of deployments concluded that available evidence “falls short of confirmation”: some projects show productivity gains, not independently verified financial returns. [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)
+Public case studies are mostly company-reported. CNBC’s October 2026 survey of deployments concluded that available evidence “falls short of confirmation”: some projects show productivity gains, not independently verified financial returns. Later 2026 named cases still mostly publish time-to-production, usage, or identified savings. Centrus later said most of its ~$300 million Palantir savings were unrealized. USDA’s $4.4 billion five-day figure is program disbursement, not an audited Palantir effect. [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html), [18-case-studies-and-outcome-evidence.md](18-case-studies-and-outcome-evidence.md), [24-additional-deployment-cases.md](24-additional-deployment-cases.md)
 
 The rare independent test is the NHS Federated Data Platform. NHS England later said before/after benefit figures cannot support cause-and-effect conclusions. The Health Foundation’s OPTICA analysis did not find the delayed-discharge gains claimed in published case studies. Foxglove FOI work found that 13 of 41 theatre-tool trusts did fewer operations. By December 2026, NHS England’s uptake and benefits pages had been removed pending review. [OSR](https://osr.statisticsauthority.gov.uk/news/nhs-england-federated-data-platform-fdp-presentation-and-communication-of-information-and-performance-metrics/), [Health Foundation](https://www.health.org.uk/sites/default/files/2026-07/Results%20from%20a%20descriptive%20analysis%20of%20the%20relationship%20between%20adoption%20of%20OPTICA%20and%20delayed%20discharge%20from%20hospital.pdf), [Foxglove](https://www.foxglove.org.uk/2026/06/17/nhs-england-palantir-delivering-benefit-nhs/), [OSR, 1 Dec 2026](https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/12/Letter_Ed_Humpherson_to_Rob_Thompson_communicating_changes_FDP_figures.pdf)
 
@@ -55,7 +55,7 @@ Gartner predicts that by 2028, 70% of enterprises will abandon agentic AI built 
 
 Palantir’s later company margins — 82% gross in FY2025, 87% GAAP gross in Q1 2026 — show that the original model can reach software economics after a platform exists. They are not FDE-unit margins. Copying the field motion without a productization path copies the cost.
 
-No ILO, OECD, or national statistical office publishes an FDE employment stock. Posting growth is not a headcount. Singapore’s 2027 Shortage Occupation List names Forward Deployed Engineer for Employment Pass points. That listing is an immigration signal, not a census.
+No ILO, OECD, or national statistical office publishes an FDE employment stock. Posting growth is not a headcount. Singapore’s 2027 Shortage Occupation List names Forward Deployed Engineer for Employment Pass points. That listing is an immigration signal, not a census. Pay series also disagree: Levels.fyi U.S. median total compensation $230,000 on 30 December 2026 is not Glassdoor’s $141,000 modeled estimate, Indeed’s $177,405 advertised base, or H-1B LCA offered base near $155,000–$161,000. Do not average them. Detail: [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md).
 
 ## What later curriculum design must inherit from this research
 

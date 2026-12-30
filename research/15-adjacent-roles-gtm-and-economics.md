@@ -74,6 +74,8 @@ Later company margins: FY2025 gross margin 82% and contribution margin 66%; Q1 2
 
 Qureshi’s later 80% gross-margin comparison with Accenture is directionally consistent with a services-to-product pivot. Use filings for any number that will be taught as fact.
 
+WSJ, 13 October 2025, reported VC concern that “Adding embedded engineers on top causes margins to tighten quickly.” The live article still paywalls after the lede. Page JSON automated bullets say FDE use “can lower gross margins by about 10% for startups compared with those not using them.” That bullet is not a filing and not a measured market rate. [WSJ](https://www.wsj.com/articles/ai-startups-have-a-new-old-secret-weapon-forward-deployed-engineers-d18ee609)
+
 ## Capital committed in 2026
 
 Public announcements, not audited spend:

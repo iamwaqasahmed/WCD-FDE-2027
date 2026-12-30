@@ -12,9 +12,9 @@ All figures are dated. Do not teach a single FDE salary or a single growth rate.
 | Revelio Labs | New global FDE postings >60-fold since Jan 2025; <150 new openings in Jan 2025; >7,500 in Oct 2026 | [Revelio, 22 Dec 2026](https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary) | New postings per month, global. Deloitte >400 new postings/month in 2026 vs 8/month in 2025. |
 | LinkedIn Economic Graph | Forward deployed ~0% of U.S. AI posts in 2023; 7.3% in 2026; third most common AI occupation | [AI Talent Divide, Aug 2026](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:81d35729-ba25-4ecd-9365-146d22005a2b/original/as/The_AI_Talent_Divide_2026.pdf) | Share of AI postings, not a global headcount. |
 | LinkedIn Labor Market Report, January 2026 | “Forward-Deployed Engineer / PM” 9K; Forward-Deployed Engineer 42× growth | [LinkedIn PDF](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:915e9071-e290-4924-a49b-54debb6823e5/original/as/linkedIn-labor-market-report-building-a-future-of-work-that-works-jan-2026.pdf); [Reuters, 26 Feb 2026](https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/) | The 9K figure is jobs created for the combined FDE/PM bucket, not a census of people currently in FDE jobs. Reuters tightened the wording to “FDE roles.” |
-| Indeed via WSJ | Postings >10× in 2025 vs 2024 | [WSJ, 12 Mar 2026](https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e) | Paywalled; headline and reputable citations. |
+| Indeed via WSJ | Postings grew more than 10-fold in 2025 vs 2024; public-company transcripts mentioning the role rose to 50 from 8, AlphaSense | [WSJ, 12 Mar 2026](https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e) | Live article body opened in a browser on 30 Dec 2026. Automated fetch still returned only the lede. Journalism, not a primary Indeed dataset. |
 | Indeed via Business Insider | ~729% YoY by April 2026 | [Business Insider, 16 May 2026](https://www.businessinsider.com/forward-deployed-engineer-jobs-in-demand-2026-5) | Correction: the 543% and 5,230% figures are indexed values relative to January 2025, not raw post counts. Do not teach “Indeed FDE jobs went from 643 to 5,330.” |
-| NYT, 30 Aug 2026 | LinkedIn listings 12× in the past year; Indeed +730%; raw Indeed volume still in the thousands | [NYT](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html) | Live NYT page returned 403 to automated fetch. Recaps of the same article report those figures and Indeed Hiring Lab economist Sneha Puri’s small-base caveat. Title spread to PM/strategist/architect. |
+| NYT, 30 Aug 2026 | LinkedIn listings 12× in the past year; Indeed +730%; raw Indeed volume still in the thousands | [NYT](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html), [Seattle Times reprint, 9 Sep 2026](https://www.seattletimes.com/explore/careers/help-wanted-forward-deployed-humans-for-the-ai-era/) | Live NYT still paywalls. The Seattle Times reprint carries the later grafs, including Sneha Puri’s small-base caveat and Nick Bloom’s “it sounds cool” / “upselling through a title” lines. Title spread to PM/strategist/architect. |
 | FT via Fast Company | Monthly FDE listings +800% Jan–Sep 2025 | [Fast Company](https://www.fastcompany.com/91435680/postings-for-this-ai-job-are-up-800) | FT original was not retrieved. Teach as FT-reported, not as a primary dataset. |
 | Fortune / Lightcast keyword series | “Forward-deployed” postings +1,000% Jan–Aug 2026 vs 2025; +4,600% vs 2023 | [Fortune, 3 Sep 2026](https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/) | Fortune says the Lightcast figures were shared by Dice. Keyword includes non-engineer “forward-deployed” titles. Not identical to Lightcast’s own FDE series. |
 | Orosz | Listings ~4× in 12 months, as of the November 2026 free update | [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers) | Author’s observation. |
@@ -42,6 +42,8 @@ These are recruiter-study figures. Teach them as a scarcity narrative, then cont
 
 In India, Xpheno estimated a potential FDE talent pool of about 2,800 against industry plans in the tens of thousands. [AIM](https://analyticsindiamag.com/it-services/inside-indian-its-scramble-to-build-an-army-of-forward-deployed-engineers) Han Digital, via AIM on 29 December 2026, estimated about 1,200 FDE-ready professionals. UnearthInsight estimated about 900 experienced FDEs against about 4,650 announced roles by 2027, and said 75–80% of Indian jobs labelled FDE are really solutions or implementation roles. These estimates disagree and should not be averaged. TCS 5,900–8,900, Infosys 6,000 “frontier engineers,” Cognizant 5,000 Frontier Certified Engineers, and Cognizant’s later “more than 18,000 dedicated associates” in a Gemini Frontier Capability Group are pledges or group sizes, not current FDE headcount. Cognizant’s own July release said Frontier Certified Engineers are set apart from FDEs. [Cognizant, 19 Oct 2026](https://news.cognizant.com/2026-10-19-Cognizant-and-Google-Cloud-Expand-Alliance-to-Accelerate-Agentic-Enterprise-Transformation)
 
+Disclosed current SI benches are much smaller than announced targets. TCS Q2 FY27, 8 October 2026: 21 Forward-Deployment Engineers working directly with business on executions. DXC Q1 FY27, 30 July 2026: first 86 trained, against a “tens of thousands” plan; Q2 did not update the 86. NTT DATA Japan Data Enablement Suite: 15 FDEs at end-September 2026, target about 100. iSoftStone IR: 100+ FDE engineers. Accenture Investor Day figures of 1,000 Google-side FDEs and 700 OpenAI-side experts are company claims and should not be added into one total. EPAM’s 3,000+ OpenAI-certified FDEs is a certification count.
+
 ## Compensation: do not average unlike measures
 
 | Source | Figure | What it measures |
@@ -52,10 +54,12 @@ In India, Xpheno estimated a potential FDE talent pool of about 2,800 against in
 | LinkedIn Economic Graph, Aug 2026 | Forward deployed median listed pay **$199,000**; typical range about $150,000–$220,000 | U.S. posting/listed pay, not total compensation. [AI Talent Divide](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:81d35729-ba25-4ecd-9365-146d22005a2b/original/as/The_AI_Talent_Divide_2026.pdf) |
 | Lightcast via CNBC | Median advertised salary **$195,456** | Advertised salary. |
 | Revelio Labs | Average listed U.S. FDE salary **$193,000** since 2025, vs $173,000 for AI engineers and $150,000 for software engineers | Listed posting salary. OpenAI average listed U.S. FDE salary $266,000 in 2026 among top advertisers. |
-| Glassdoor | U.S. FDE median total pay **$141,000** (8 Oct 2026 snapshot) | Different model and sample. Do not average with Levels.fyi. |
+| Glassdoor | U.S. FDE median total pay **$141,000** (8 Oct 2026 snapshot); n=701 | Different model and sample. Live fetch blocked on 30 Dec 2026. Do not average with Levels.fyi. |
 | Indeed | U.S. FDE average base **$177,405** (21 Dec 2026 snapshot) | Posted/estimated base. |
 
 Levels.fyi’s FAQ on the same 30 December page also said FDEs are paid most in the United States at a median of $320,000. That sentence is internally inconsistent with the $230,000 headline. Prefer the dated headline and say the page is self-reported.
+
+H-1B LCA extracts, official occupational wages, Pave/Ravio differentials, and international aggregator snapshots are triangulated in [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md). LCA offered base clustered near **$155,000–$161,000** depending on the extract. No BLS, ONS, Statistics Canada, or Singapore MOM wage series names FDE. Adjacent software-occupation wages are not FDE wages.
 
 ### Posted base ranges, late-2026 snapshots
 
@@ -75,6 +79,11 @@ Re-open live posts before teaching a band. Closed or moved posts are common.
 | Snowflake Staff FDE, Frontier Engineering | $236,000–$339,250 | [Ashby](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7), live 30 Dec 2026. 10+ years. |
 | Ramp SWE, Forward Deployed, AI Solutions | $189,000–$330,000 + equity | [Ashby](https://jobs.ashbyhq.com/Ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27), live 30 Dec 2026 |
 | Anduril Air Defense FDE | $113,000–$155,000 | Greenhouse; hardware/field role |
+| Anduril Senior FDE, Production Technology, Raleigh | $130,000–$180,000 | [Greenhouse](https://job-boards.greenhouse.io/andurilindustries/jobs/5334800007), live 30 Dec 2026. Internal factory embed. |
+| Fin / Intercom Principal FDE, SF | $322,000–$357,800 base | [Greenhouse](https://job-boards.greenhouse.io/intercom/jobs/8518028), live 30 Dec 2026. Fin, now part of Salesforce. |
+| LiveKit FDE | $180,000–$320,000 + equity | [Ashby](https://jobs.ashbyhq.com/livekit/b889ef16-4d5d-4b71-b0a9-682026a0a1ee), live 30 Dec 2026. COGS. |
+| Provectus FDE | $180,000–$250,000 + bonus; OTE to $300,000 | [Lever](https://jobs.lever.co/provectus/5c0f91d1-9a44-49db-a3a8-248bb0522074), live 30 Dec 2026. SI seat; up to 50% customer-site time. |
+| Trade Desk Sr FDE | $124,900–$228,900 base | [Careers](https://careers.thetradedesk.com/jobs/5297279007/sr-forward-deployed-engineer), posted 29 Dec 2026. Internal AI enablement. |
 
 Lab FDE pay can exceed Palantir FDSE base because labs hire more senior people. Defense field roles can pay less and demand more travel and clearance. Consulting-firm FDE pay is often lower and more utilization-driven.
 
@@ -86,6 +95,8 @@ LinkedIn’s August 2026 Economic Graph tables: women were 18% of U.S. forward-d
 
 Travel, clearance, and onsite embedding are access constraints, not only lifestyle details.
 
+FDE Dispatch, 17 December 2026 snapshot: 481 of 504 FDE-family postings on Greenhouse, Lever, and Ashby (95.4%) stated no visa-sponsorship stance. 34 postings (6.7%) noted citizenship or export control. Silence is not a no. Secondary census. [FDE Dispatch](https://fdedispatch.com/forward-deployed-engineer-visa-sponsorship/) Hayat Amin’s 17 September 2026 posting read found travel ceilings from 10–20% to 70–90%, with 50 of 71 numbered ceilings stopping at 50%. Ceilings, not travel done. Vendor-interested author. [Hayat Amin](https://meethayat.com/blog/do-forward-deployed-engineers-travel-2026-09-17) No published FDE burnout or attrition rate was found.
+
 ## Geography
 
 Hiring is no longer U.S.-only. AWS claimed 15 countries by November 2026. Singapore added Forward Deployed Engineer to the Shortage Occupation List effective 1 January 2027; eligible EP applicants need at least three years’ FDE experience. [MOM SOL guide](https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook-upcoming.pdf)
@@ -94,12 +105,27 @@ China, India, LATAM, Africa, and the Gulf now post FDE or equivalent titles. Det
 
 No official national occupational census for FDE was found.
 
+Channel Dive, 5 October 2026, quoted Gartner Senior Director Analyst Mukul Saha: roughly 2,000 engineers currently fit the FDE job description, and the industry could absorb four times that many. That is an analyst estimate reported by trade press. It is not a census and should not be averaged with posting counts. [Channel Dive](https://www.channeldive.com/news/anthropic-aws-forward-deployed-engineer-certifications/832157/)
+
 ## Secondary trackers
 
-Open-role counts on joinplank.com, fde.me, fdenotes.com, fwdjobs.com, freshtalent.ai, kernavique.com, and TrueUp disagree because they use different title filters, geographies, and dates. None is a census. FreshTalent’s OpenAI FDE profile count is a scrape, not an official headcount. FDE Council’s 6 December 2026 Levels.fyi snapshot is stale versus the 30 December $230,000 / n=182 page. FDE Council’s 5 December 2026 in-house versus consultant posting sample (434 vendor/consultancy postings, 15 in-house) is a hiring snapshot. Do not read 434:15 as a market ratio; the authors say the in-house count is a floor. [FDE Council](https://www.fdecouncil.com/research/in-house-vs-consultant-fde/)
+Open-role counts on joinplank.com, fde.me, fdenotes.com, fwdjobs.com, freshtalent.ai, kernavique.com, TrueUp, thefdebook, theantijobboard, FourWeekMBA, newroles.ai, and FDE Times disagree because they use different title filters, geographies, and dates. None is a census.
+
+- thefdebook, 5 December 2026 snapshot published 7 December: 1,412 unique open forward-deployed roles at 528 companies on Greenhouse, Lever, and Ashby only. Median posted U.S. base about $200,000. Authors say Workday and custom career sites are missing. [thefdebook](https://thefdebook.com/blog/fde-job-market-december-2026.html)
+- The Anti Job Board, updated 30 December 2026: 1,183 live startup FDE roles at 629 companies; median advertised range $170,000–$226,000 across 483 roles with U.S. pay. Startup filter. [Anti Job Board](https://www.theantijobboard.com/startups/jobs/forward-deployed-engineer)
+- FourWeekMBA, 10 December 2026, counted 35,745 job ads with “forward deployed” in the title from January to November 2026, versus 5,833 in the same months of 2025. The same analysis counted 16,788 current title-holders. The 73% “started in 2026” figure comes from a 450-person sample, not the full 16,788. FourWeekMBA says it used licensed workforce and job-postings data pulled 9 December 2026 and does not name the vendor. Ads are not hires; a repeated ad counts twice. [FourWeekMBA postings](https://fourweekmba.com/ai-forward-deployed-engineer-job-postings-grew-6-1x-in-2026/), [FourWeekMBA title-holders](https://fourweekmba.com/ai-16788-people-are-forward-deployed-engineers-73-percent-started-in-2026/)
+- Gennaro Cuofano’s 13 December 2026 Business Engineer essay repeats those FourWeekMBA figures. The free portion of that essay does not name the dataset. [Business Engineer](https://businessengineer.ai/p/the-state-of-the-forward-deployed)
+- Lenny Rachitsky, 6 December 2026, said postings were up 400% and that about 1,500 roles were open globally. Episode claim, not a census. [Lenny](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role)
+- FourWeekMBA, as cited by NYC Data Science Academy: 358 open FDE roles at 52 AI-era companies on 8 December 2026. A later FourWeekMBA scan reported via fde.me counted 322 roles on 26 December. [NYC Data Science Academy](https://nycdatascience.com/learn/forward-deployed-engineer/)
+- FreshTalent, 21 December 2026: 401 open FDE engineering postings on 21 company boards. [FreshTalent](https://freshtalent.ai/talent/forward-deployed-engineer-jobs)
+- FDE Times, 23 December 2026: 916 open FDE roles at 205 companies. [FDE Times](https://fdetimes.net/en/fde-hiring/)
+- Kernavique, last December reading 29 December 2026: 269 open U.S. postings with “forward deployed” in the title at 63 employers, from 75 employer feeds. November was 298. Title-only and U.S.-only. [Kernavique December 2026](https://kernavique.com/forward-deployed-engineer-market-report/2026-12)
+- newroles.ai, as cited by NYC Data Science Academy: 760 open FDE postings at 274 companies on 16 December 2026.
+
+FreshTalent’s OpenAI FDE profile count is a scrape, not an official headcount. FDE Council’s 6 December 2026 Levels.fyi snapshot is stale versus the 30 December $230,000 / n=182 page. FDE Council’s 5 December 2026 in-house versus consultant posting sample (434 vendor/consultancy postings, 15 in-house) is a hiring snapshot. Do not read 434:15 as a market ratio; the authors say the in-house count is a floor. [FDE Council](https://www.fdecouncil.com/research/in-house-vs-consultant-fde/)
 
 ## How to use these numbers
 
 Demand is real. Title inflation is also real. The scarce combination is engineering plus customer judgment plus production delivery. Pay is high enough that employers will test for production judgment. Graduates need to read a posting for code ownership, customer-site work, and product feedback.
 
-Do not teach as facts: a single growth rate; LinkedIn 9K as a global FDE headcount; Christian & Timbers 2,000 / 17,000 / $1.45 million as labor-market facts; Levels.fyi $230,000 as “the FDE salary”; Levels.fyi FAQ $320,000; Levels.fyi OpenAI $785,000 or Google $404,030 as typical pay; India ₹12 lakh as an Indeed median; Indian IT pledges as current FDE headcount; secondary tracker counts as a census.
+Do not teach as facts: a single growth rate; LinkedIn 9K as a global FDE headcount; Christian & Timbers 2,000 / 17,000 / $1.45 million as labor-market facts; Levels.fyi $230,000 as “the FDE salary”; Levels.fyi FAQ $320,000; Levels.fyi OpenAI $785,000 or Google $404,030 as typical pay; India ₹12 lakh as an Indeed median; Indian IT pledges as current FDE headcount; secondary tracker counts as a census; H-1B LCA medians as hires or as total compensation; BLS $135,980, ASHE £59,863, Job Bank $57.69/hour, or MOM S$7,808/month as FDE pay.

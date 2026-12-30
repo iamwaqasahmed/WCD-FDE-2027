@@ -47,6 +47,12 @@ Public sources do not publish a standard FDE contract. The questions below are s
 
 Palantir’s 2020 prospectus is the vendor-side IP warning. Palantir sells platforms “on a productized basis.” It notes that many customers expect labor contracts in which custom software IP is often owned by the customer. A productized FDE vendor may retain field-built IP unless the contract says otherwise. [424B4](https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm)
 
+NHS England’s FDP contract explainer is a public buyer-side lock-in design: incremental terms, data export, NHS-owned IP in commissioned products including the Canonical Data Model, and Foundry IP remaining with Palantir. Palantir cannot commercialise NHS data or use it to train an AI model. Contractual claim. On 16 November 2026 the contract was extended to March 2029. The NAO later put expected five-year cost at £570 million against an original £163 million estimate. [NHS England](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/), [NAO](https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records-but-barriers-remain/)
+
+Computerworld, 11 June 2026, and The Register, 22 October 2026, collect buyer warnings on stickiness, process-knowledge leaving with the FDE team, and licensing blindness. Those are practitioner and analyst claims. No public audit of FDE-mediated IP leakage between commercial customers was found. [Computerworld](https://www.computerworld.com/article/4180088/ai-vendor-fdes-key-considerations-and-concerns.html), [The Register](https://www.theregister.com/ai-and-ml/2026/10/22/vendors-asking-forward-deployed-engineers-to-make-good-on-trillion-dollar-ai-bet/5304366)
+
+AWS FDE Terms are a rare public contract text. The customer owns Developed Content created specifically for that customer, including software and AI/ML assets. AWS keeps Background IP, including reusable Delivery Tools. Work may be in production, on-site, or remote. AWS describes the service as consultancy and professional services. Contract text. [AWS FDE Terms](https://aws.amazon.com/legal/fde_terms/)
+
 Public practitioner advice converges on the same clauses: name an internal owner before signing; put capability transfer in the SOW as its own deliverable with its own acceptance test; date the exit. Public vendor MSAs that implement those clauses were not found in this pass.
 
 ## Security and operational constraints
@@ -87,6 +93,35 @@ Named 2026 internal or buyer-side seats, from live or recently indexed posts. Jo
 NVIDIA and Palantir announced on 10 September 2026 that the Foundry/AIP stack was “first being deployed within NVIDIA’s supply chain,” retaining “control and ownership of proprietary data.” Buyer reading: NVIDIA used a vendor platform, then hired internal Foundry FDEs to own the operating system of the supply chain. NVIDIA also hires external Senior FDEs for open models; those are vendor-side roles. [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-and-palantir-bring-sovereign-intelligence-to-critical-supply-chains)
 
 JPMorgan Chase uses adjacent titles more than “FDE.” An Applied AI Deployment Strategist posting says the hire will embed with business teams and turn opportunities into production AI solutions, and prefers forward-deployed experience. Treat JPMorgan as mixed. [JPMC](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804087)
+
+Disney posted a Forward Deployed Engineer seat in Glendale on 10 December 2026. The work is internal enterprise AI applications with Disney stakeholders, office Monday–Thursday, hiring range $119,200–$159,800. Preferred qualifications include “Forward-deployed engineering or similar experience.” This is an internal buyer-side seat, not a vendor embed. A sibling Senior Forward Deployed Engineer post, same date, lists $144,100–$193,200 and asks 5+ years. Disney also posted Forward Deployed Product Engineer and Senior Forward Deployed Product Engineer seats. Those are product-manager tracks, not engineering embeds. [Disney FDE](https://www.disneycareers.com/en/job/glendale/forward-deployed-engineer/391/104435077584), [Disney Sr FDE](https://www.disneycareers.com/en/job/glendale/sr-forward-deployed-engineer/391/104435074880), [Disney FD Product Engineer](https://www.disneycareers.com/en/job/glendale/forward-deployed-product-engineer/391/103255533904)
+
+Additional internal seats verified live on 30 December 2026. These are hiring evidence, not a headcount.
+
+| Employer | What the posting says | Source |
+| --- | --- | --- |
+| Citi | Senior Forward Deployed AI Engineer, VP; embed with line-of-business squads. $142,320–$213,480. Close 29 Jan 2027 | [Citi](https://citi.eightfold.ai/careers/job/859038455859) |
+| Target | Principal Engineer, AI Platform FDE and AI Builder Experience. $168,000–$356,000. Deadline 14 Jan 2027 | [Target](https://corporate.target.com/jobs/w54/23/principal-engineer-ai-platform-forward-deployed-engineering-and-ai-builder-experience-remote-el) |
+| Morgan Stanley | Applied AI FDE; 1–3 month partner-team engagements; leave when the team can deploy, evaluate, and upgrade without the FDE. $120,000–$170,000 | [Morgan Stanley](https://morganstanley.eightfold.ai/careers/job/549801368453) |
+| Mastercard | Manager, Forward-Deployed AI Engineer; embed with business units; success is teams that can build without the engineer. Purchase/Arlington $161,000–$266,000 | [Mastercard](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Manager--Forward-Deployed-AI-Engineer---AI-Mobilization---Transformation_R-295497) |
+| PenFed | Internal FDE working with PenFed teams and Salesforce vendor pods; aim to depend less on external pods. $69,000–$146,491 | [PenFed](https://careers.penfed.org/jobs/forward-deployed-engineer-ai-agentforce-mc-lean---virginia---2026-11698-jobs) |
+| Fannie Mae | Palantir Forward Deployed Engineer on Foundry for internal business users. $123,000–$161,000 | [Fannie Mae](https://fanniemae.wd1.myworkdayjobs.com/en-US/FannieMaeCareers/job/Senior-Associate---Palantir-Forward-Deployed-Engineer_JR2961-1) |
+| New York Life | Senior Associate FDE embedded with transformation teams. $124,000–$177,000 | [New York Life](https://careers.newyorklife.com/careers/job/44875397) |
+| HCA Healthcare | Internal FDE with clinical, operational, and product teams. Pay not listed | [HCA](https://careers.hcahealthcare.com/jobs/18554657-forward-deployed-engineer) |
+| McKesson | MT Labs FDE for internal McKesson teams. $157,500–$262,500 | [McKesson](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/Forward-Deployed-Engineer--MT-Labs_JR0156016) |
+| insitro | Senior FDE, Internal AI Systems, for People, Finance, and G&A. $191,000–$204,000 | [insitro](https://jobs.ashbyhq.com/insitro/4a51fc33-8153-408e-aa48-05fef4afd7b2) |
+| Ford Energy | Advanced-manufacturing FDE; embed with plant teams. $115,000–$192,900 | [Ford](https://www.careers.ford.com/en/job/dearborn/forward-deployed-engineer-advanced-manufacturing-ford-energy/48560/104473835328) |
+| SharkNinja | Internal transformation FDE. $180,000–$300,000 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723152006) |
+| Intuit | Staff FDE, AI-Powered Work; embed with internal enterprise functions. Mountain View $202,500–$274,000 | [Intuit](https://jobs.intuit.com/job/mountain-view/staff-forward-deployed-engineer-ai-powered-work/27595/102340338848) |
+| Coinbase | FDE, Finance, Office of the CTO; embed with FP&A and Treasury. $218,025–$256,500 | [Coinbase](https://www.coinbase.com/careers/positions/8072932) |
+| Reddit | Senior FDE, AI Enablement, for internal Sales, Marketing, BD, and Finance. $180,200–$252,300. Updated 29 Dec 2026 | [Reddit](https://job-boards.greenhouse.io/reddit/jobs/8301784) |
+| Reddit | Lead FDE, AI Enablement. $194,600–$272,400. Same internal Ads Product & Engineering motion | [Reddit Lead](https://job-boards.greenhouse.io/reddit/jobs/8301736) |
+| The Trade Desk | Sr FDE; internal AI solutions for Trade Desk teams; agents, MCP, adoption. $124,900–$228,900. Careers page dated 29 Dec 2026 | [Trade Desk](https://careers.thetradedesk.com/jobs/5297279007/sr-forward-deployed-engineer) |
+| San Francisco | Mayor’s Office of Innovation FDE; embed with city departments. Broader than software engineering. $155,298–$195,338 | [SF careers](https://careers.sf.gov/role/?id=3743990017174286) |
+| Stripe | Forward Deployed AI Accelerator, Marketing. Enablement-heavy internal seat, not titled FDE. $145,200–$217,800 | [Stripe](https://stripe.com/jobs/search?gh_jid=8395851) |
+| Saab | Internal FDE in Common Tech / Product Tech, Solna; embed with Saab product teams so those teams can later run the tools. Closing 7 Jan 2027. May require security clearance | [Saab](https://arbetsformedlingen.se/platsbanken/annonser/31835572) |
+
+Caterpillar’s Forward Deployed Robotics seat is vendor-side field deployment at customer mines, not an internal buyer FDE. American Express and Barclays official pages were not confirmed live on 30 December; cite WSJ for the earlier hiring fact.
 
 UnitedHealth / Optum’s December 2026 “Forward Deployed Engineer” posting is client-facing work sold to payers and providers, not an internal buyer FDE. [UnitedHealth careers](https://careers.unitedhealthgroup.com/en/job/united-states/forward-deployed-engineer-fde-remote/34088/96560793312)
 

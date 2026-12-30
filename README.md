@@ -7,7 +7,7 @@ Curriculum design comes later. These files exist so that later design can rest o
 ## How to read
 
 1. Start with [`research/00-executive-brief.md`](research/00-executive-brief.md).
-2. Read [`research/01-origins-and-definition.md`](research/01-origins-and-definition.md) for the definition test and the historical record.
+2. Read [`research/01-origins-and-definition.md`](research/01-origins-and-definition.md) for the definition test and the historical record. Use [`research/21-definition-source-atlas.md`](research/21-definition-source-atlas.md) when a claim needs many independent definitions.
 3. Use the topical files for depth. Each file owns one question. Cross-references replace repetition.
 4. Treat [`research/08-bibliography.md`](research/08-bibliography.md) as the source of record and [`research/09-source-notes-and-caveats.md`](research/09-source-notes-and-caveats.md) as the verification log.
 
@@ -38,6 +38,10 @@ Job posts, salary pages, and hiring counts are dated snapshots. Re-open the live
 | [18-case-studies-and-outcome-evidence.md](research/18-case-studies-and-outcome-evidence.md) | Which public deployments report outcomes, and how strong is that evidence? |
 | [19-buyer-side-contracts-security-and-internal-fde.md](research/19-buyer-side-contracts-security-and-internal-fde.md) | What must a buyer, a security team, or an internal FDE get right? |
 | [20-security-compliance-legal-operational-constraints.md](research/20-security-compliance-legal-operational-constraints.md) | What security, compliance, legal, and operational constraints apply when engineers embed? |
+| [21-definition-source-atlas.md](research/21-definition-source-atlas.md) | Which independent sources define FDE, and where do they disagree? |
+| [22-compensation-source-triangulation.md](research/22-compensation-source-triangulation.md) | How do salary aggregators, H-1B filings, and official wage series differ? |
+| [23-procurement-patents-and-reference-records.md](research/23-procurement-patents-and-reference-records.md) | What do FOIA, procurement, patents, trademarks, and library catalogs actually record? |
+| [24-additional-deployment-cases.md](research/24-additional-deployment-cases.md) | Which later 2026 named deployments report outcomes, and how strong is that evidence? |
 
 ## Method
 

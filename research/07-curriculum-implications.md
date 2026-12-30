@@ -7,13 +7,15 @@ This file records what the research implies. It is not a syllabus. Full curricul
 1. **The function is older than the title.** IBM customer engineers and systems engineers, CICS and HASP field origins, semiconductor FAEs, NVIDIA DevTech, premium-support embeds, Japanese 客先常駐, and Indian onsite delivery are ancestors of customer-site engineering. Palantir’s distinctive claim is the productization loop. Teach the CICS first-customer disagreement. Do not teach a pre-Palantir “Forward Deployed Engineer” title; none was found.
 2. **The title is not one job.** Platform Delta, lab FDE plus a deployment subsidiary, hyperscaler deployment org, data-platform / SaaS FDE, application FDE, and consultancy FDE are different operating models. The same letters also cover builder, adoption, domain, and services jobs. Org placement — Business Development, Applied AI, GTM, Professional Services, Engineering, or a services firm — changes the work more than the title does.
 3. **The 2026 boom is partly consulting demand.** Deloitte and Accenture posted more U.S. FDE ads than most product companies in Lightcast’s January–September 2026 counts.
-4. **The hard work is access, workflow, and adoption.** Model skill is necessary and not sufficient. Embedding also creates security, compliance, IP, and screening constraints; see [20-security-compliance-legal-operational-constraints.md](20-security-compliance-legal-operational-constraints.md).
+4. **The hard work is access, workflow, and adoption.** Model skill is necessary and not sufficient. Embedding also creates security, compliance, IP, and screening constraints; see [20-security-compliance-legal-operational-constraints.md](20-security-compliance-legal-operational-constraints.md). For defense cloud work, teach IL5 and IL6 from DISA CSP SRG V1R7, 30 June 2026, not from vendor summaries alone.
 5. **The product loop often fails in practice.** Orosz and Gartner both say field learning rarely becomes core product at most employers.
-6. **Outcome evidence is thin.** Most public case studies are company-reported. CNBC found productivity claims without independently verified financial returns. The NHS Federated Data Platform is the rare independent test, and it does not support causal benefit claims. Later design should teach students to grade a case study, not to recite a vendor percentage.
+6. **Outcome evidence is thin.** Most public case studies are company-reported. CNBC found productivity claims without independently verified financial returns. The NHS Federated Data Platform is the rare independent test, and it does not support causal benefit claims. Teach identified versus realized savings, test-environment claims, and metric drift. Later design should teach students to grade a case study, not to recite a vendor percentage. See [18-case-studies-and-outcome-evidence.md](18-case-studies-and-outcome-evidence.md) and [24-additional-deployment-cases.md](24-additional-deployment-cases.md).
 7. **Buyer-side failure is now a first-class topic.** Gartner’s three-phase model — before signing, during delivery, exit — belongs in any serious treatment. Teach the three buyer situations: vendor FDE, partner-delivered FDE, and internal FDE. Success is the enterprise’s ability to run and change the system. Teach students to grade a number: Gartner 70% and <20% are predictions; MIT 95% is a preliminary, misquoted estimate; Palantir 86–87% gross margin is a company figure, not an FDE margin.
 8. **Labor conditions matter.** Travel, clearance, representation, and prestige shape who can do the job.
 9. **The field is global and legally uneven.** Canada’s engineer-title rules, Singapore’s 2027 shortage listing, China-language posts, and India services-scale programs change what “FDE” means locally.
-10. **No standard credential exists.** Employers still screen for shipped systems and judgment. Scholarly literature on the occupation is still thin. Teach students to grade a paper: peer-reviewed Palantir ethnography is not the same object as an SSRN taxonomy or an agent-delivery benchmark.
+10. **No standard credential exists.** Employers still screen for shipped systems and judgment. Scholarly literature on the occupation is still thin. Teach students to grade a paper: peer-reviewed Palantir ethnography is not the same object as an SSRN taxonomy, a Zenodo case study, or an agent-delivery benchmark. Two different 2026 papers use the FDE-Bench name.
+11. **Pay literacy is part of the job.** Teach students to separate posted base, self-reported total compensation, modeled Glassdoor estimates, H-1B LCA offered wages, and official software-occupation wages. See [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md).
+12. **Official records often use other nouns.** Field Service Representative, Core Engineer, and “Palantir engineers” appear in procurement and NHS papers. Teach students not to treat those labels as automatic proof of Palantir-style FDE. Patents and trademarks likewise treat FDE as a role name or a pending mark, not as a licensed profession. See [23-procurement-patents-and-reference-records.md](23-procurement-patents-and-reference-records.md).
 
 ## What later design should not do
 
@@ -28,9 +30,11 @@ This file records what the research implies. It is not a syllabus. Full curricul
 
 Primary readings already verified in this corpus:
 
+- Definition atlas with independent sources: [21-definition-source-atlas.md](21-definition-source-atlas.md)
 - Palantir origin record: Science 2009; GovCon 5 program 2010; i2 answers October 2010; Dev versus Delta; 2020 prospectus language on FDEs, contribution margin, and productized IP
 - Palantir FY2025 10-K and Q1 2026 10-Q company margins, with the warning that they are not FDE-unit margins
-- Sankar, Primacy of Winning; Stratechery 2026 interview; verified quote file [06-quotes-and-primary-voices.md](06-quotes-and-primary-voices.md)
+- Sankar, Primacy of Winning; Stratechery 29 October 2026 interview, opened in full; verified quote file [06-quotes-and-primary-voices.md](06-quotes-and-primary-voices.md)
+- WSJ 12 March 2026 on unglamorous field conditions; NYT/Seattle Times on title inflation; MarketWatch on copycat failure modes
 - Qureshi, Reflections on Palantir
 - Constantin, Great Data Integration Schlep
 - Mabrey, Sorry, that isn't an FDE
@@ -42,6 +46,7 @@ Primary readings already verified in this corpus:
 - ICONIQ pricing and attribution findings
 - OSR, Health Foundation, and Foxglove records on NHS FDP benefit claims
 - Case-study grading table in [18-case-studies-and-outcome-evidence.md](18-case-studies-and-outcome-evidence.md)
-- Academic catalog and book grading in [10-media-books-talks-and-academic.md](10-media-books-talks-and-academic.md): Bohannon 2009; Iliadis and Acker 2022; Brayne LAPD excerpt; IEEE RE 2026; Zhou et al. 2026
+- Additional 2026 named deployments and claim-quality flags in [24-additional-deployment-cases.md](24-additional-deployment-cases.md)
+- Academic catalog and book grading in [10-media-books-talks-and-academic.md](10-media-books-talks-and-academic.md): Bohannon 2009; Iliadis and Acker 2022; Brayne LAPD excerpt; IEEE RE 2026; Zhou et al. 2026; Liu and Liu 2026 preprints; Dharmadhikari 2026 preprint
 
 Education-market inventory is in [13-education-training-and-curricula.md](13-education-training-and-curricula.md). That file describes what exists. It does not prescribe a program.

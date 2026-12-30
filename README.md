@@ -1,6 +1,6 @@
 # Forward Deployed Engineering — Research Corpus
 
-Research snapshot: **30 December 2026**. Second pass. This folder is a sourced record of what forward deployed engineering (FDE) is, how it is practiced, who hires for it, and where the public evidence is thin or contradictory.
+Research snapshot: **30 December 2026**. Fourth pass. This folder is a sourced record of what forward deployed engineering (FDE) is, how it is practiced, who hires for it, and where the public evidence is thin or contradictory.
 
 Curriculum design comes later. These files exist so that later design can rest on evidence rather than on a single vendor story.
 
@@ -42,10 +42,13 @@ Job posts, salary pages, and hiring counts are dated snapshots. Re-open the live
 | [22-compensation-source-triangulation.md](research/22-compensation-source-triangulation.md) | How do salary aggregators, H-1B filings, and official wage series differ? |
 | [23-procurement-patents-and-reference-records.md](research/23-procurement-patents-and-reference-records.md) | What do FOIA, procurement, patents, trademarks, and library catalogs actually record? |
 | [24-additional-deployment-cases.md](research/24-additional-deployment-cases.md) | Which later 2026 named deployments report outcomes, and how strong is that evidence? |
+| [25-fourth-pass-addenda.md](research/25-fourth-pass-addenda.md) | Which later official, court, SEC, China-standard, and classification records were added in the fourth pass? |
+| [26-open-source-benchmarks-and-tooling.md](research/26-open-source-benchmarks-and-tooling.md) | Which public benchmarks, cookbooks, eval tools, and GitHub playbooks use the FDE name, and how do they differ from the human job? |
+| [27-sec-filings-and-earnings-transcripts.md](research/27-sec-filings-and-earnings-transcripts.md) | Which SEC filings and earnings calls use the FDE title, and which recent 10-Ks dropped it? |
 
 ## Method
 
-This pass re-read the first corpus, re-opened primary pages, and searched for missing regions, buyer-side evidence, and year-end 2026 labor data. Sources were gathered across:
+This pass re-read the corpus, re-opened primary pages, and searched remaining official, court, SEC, China-standard, classification, and regional records. Sources were gathered across:
 
 - First-party company writing, filings, and job posts
 - Journalism and labor-market research (Lightcast, Revelio Labs, LinkedIn Economic Graph, Levels.fyi)

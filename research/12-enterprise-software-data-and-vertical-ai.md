@@ -6,9 +6,11 @@ Careers-page and ATS snapshot, 30 December 2026. Job posts expire. Closed, 404, 
 
 FDE is now a deployment operating system across data platforms, frontier labs, vertical AI, and incumbent SaaS. Titles vary: FDE, FDSE, Deployed Engineer, Applied AI Engineer, Agent Deployment Engineer, Legal Engineer, Forward Deployed Product Manager. The durable test remains the same: does the engineer ship working software in the customer environment and leave reusable patterns behind?
 
-Organizational placement changes the job. Palantir historically put Deltas in Business Development. Anthropic’s founding FDE posting sits on Applied AI; the Staff FDE posting sits on GTM. Databricks FDEs sit in Professional Services and are billable. Snowflake Frontier Engineering sits in Engineering. Figma places founding FDEs in Product and Engineering, “not a sales or services function.” Notion places FDEs on the Services team inside Sales. Amplitude’s Customer FDE sits in Customer Success but works in the product codebase. Ramp’s Core FDE org is customer-facing engineering that also drives the product roadmap. LiveKit places FDE in COGS. ClickHouse places FDE in Support Services. Finout places FDE in Sales, reporting to the VP of Solutions & Success with a dotted line to R&D.
+Organizational placement changes the job. Palantir historically put Deltas in Business Development. Anthropic’s founding FDE posting sits on Applied AI; the Staff FDE posting sits on GTM. Databricks FDEs sit in Professional Services. The live non-AI FDE post says “FDEs are billable.” The live AI FDE post says professional services engagements and does not use “billable.” Snowflake Frontier Engineering sits in Engineering. Figma places founding FDEs in Product and Engineering, “not a sales or services function.” Notion places FDEs on the Services team inside Sales. Amplitude’s Customer FDE sits in Customer Success but works in the product codebase. Ramp’s Core FDE org is customer-facing engineering that also drives the product roadmap. LiveKit places FDE in COGS. ClickHouse places FDE in Support Services. Finout places FDE in Sales, reporting to the VP of Solutions & Success with a dotted line to R&D.
 
 Orosz’s November 2026 update is the caution: at many companies the product-feedback loop “rarely happens,” and the role often looks like an “AI-pilled solutions architect + product engineer combo.” Source: [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers).
+
+Salesforce’s FY2026 10-K now defines FDEs as engineers embedded with customer teams to build tailored AI agents and operationalize Agentforce. The Q3 FY2027 10-Q, opened 30 December 2026, does not repeat the title. UiPath’s FY2026 10-K lists “pre-sales and forward deployed engineers” beside professional services. C3.ai’s BHGE agreement, dated 6 June 2019 and filed with the 2020 S-1, defined FDE as pre-sales personnel. Those disclosure sentences are not the same job. Inventory: [27-sec-filings-and-earnings-transcripts.md](27-sec-filings-and-earnings-transcripts.md).
 
 ## Hiring-volume snapshots
 
@@ -17,7 +19,7 @@ These are secondary trackers. Treat them as dated indexes, not censuses.
 - Plank, updated 16 December 2026: 191 combined open FDE-related postings at OpenAI (99), Palantir (63), and Anthropic (29), up 2.8× year over year. Half of OpenAI and Anthropic postings used titles such as Applied AI Engineer or Deployment Lead rather than FDE. [joinplank.com/research/fde-openings](https://joinplank.com/research/fde-openings)
 - FDE Times, 6 December 2026: 931 open FDE roles across 228 companies. Databricks 92, Palantir 87, AWS 86, OpenAI 45, Salesforce 28, Snowflake 13, Anthropic 10. 67% used the plain FDE title; 63% were mid-level; 5% early career. Median U.S. base range on 230 postings: $162,000–$245,000. [FDE Times tracker](https://fde.me/news/fde-times-weekly-tracker-open-fde-roles-hit-931-but-like-for-f79029)
 - Kernavique, November 2026: 53 U.S. Palantir postings with “forward deployed” in the title, 36 mentioning clearance, and 13 Anduril U.S. postings. [Kernavique briefing](https://kernavique.com/briefing/who-is-hiring-forward-deployed-engineers)
-- Kernavique, last December reading 29 December 2026: 269 open U.S. postings with “forward deployed” in the title at 63 employers, down from 298 in November. Palantir 47, Anduril 23, OpenAI 21, Databricks 15, Intercom 13. 230 published a range; lowest bottom $93,000 (Invisible Technologies); highest top $445,000 (OpenAI). Method: 75 employer feeds, title-only, U.S.-only. Kernavique itself says this is not the whole market. The December report also lists Cursor 6; Cursor’s own careers page showed no open positions on 30 December 2026. [Kernavique December 2026](https://kernavique.com/forward-deployed-engineer-market-report/2026-12)
+- Kernavique, last December reading 30 December 2026: 272 open U.S. postings with “forward deployed” in the title at 63 employers, down from 298 in November. Palantir 47, Anduril 23, OpenAI 21, Intercom 16, Databricks 15. 233 published a range; lowest bottom $93,000 (Invisible Technologies); highest top $445,000 (OpenAI). Method: 75 employer feeds, title-only, U.S.-only. Kernavique itself says this is not the whole market. The December report also lists Cursor 6; Cursor’s own careers page showed no open positions on 30 December 2026. [Kernavique December 2026](https://kernavique.com/forward-deployed-engineer-market-report/2026-12)
 - Tech in Asia: Databricks planned more than 200 FDEs in Singapore as part of a $350 million local investment. [Tech in Asia](https://www.techinasia.com/visual-story/openai-anthropic-hiring-singapore)
 
 ## Travel, as posted
@@ -27,15 +29,18 @@ These are secondary trackers. Treat them as dated indexes, not censuses.
 | OpenAI | Up to 50% | [OpenAI FDE SF](https://jobs.ashbyhq.com/openai/967f94aa-1706-4dba-ac89-bfbc2c38b688/) |
 | Anthropic | About 25% | [Anthropic FDE](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) |
 | Databricks | About 20%; AI FDE visits every 4–8 weeks | [Databricks FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002), [AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
-| Snowflake | At least 25% | [Snowflake FDE Frontier](https://careers.snowflake.com/us/en/job/SNCOUSB9B411187DE248CE92CCD15F7CC20546EXTERNALENUSA276EB40644B43849D9ABAE1C263BAA6/Forward-Deployed-Engineer-Frontier-Engineering) |
+| Snowflake | At least 25% on REQ21507, a Bengaluru/Mumbai seat | [Snowflake FDE Frontier](https://careers.snowflake.com/us/en/job/SNCOUSB9B411187DE248CE92CCD15F7CC20546EXTERNALENUSA276EB40644B43849D9ABAE1C263BAA6/Forward-Deployed-Engineer-Frontier-Engineering) |
 | Glean | 25–50% | [Glean founding FDE](https://job-boards.greenhouse.io/gleanwork/jobs/4651990005) |
 | Cognition | 25–50% | [Cognition FDE](https://jobs.ashbyhq.com/cognition/d72d584c-bb11-4b6a-b043-d81425ea884a) |
 | Scale public sector | 25%, up to 50% | [Scale FDSE](https://scale.com/careers/4481921005) |
 | ServiceNow Applied AI | Up to 30% | [ServiceNow FDE](https://careers.servicenow.com/jobs/jbr0002593/forward-deployed-solution-engineer-applied-ai-fde/) |
 | Salesforce Agentforce | 25–30% | [Salesforce FDE](https://www.salesforce.com/company/careers/jobs/JR357427/forward-deployed-engineer-fde-agentforce-orchestration/) |
 | Datadog | Up to 30% | [Datadog Senior FDE](https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224) |
-| LangChain | 40% | [LangChain Deployed Engineer](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
+| LangChain | 40% on the Early Career SF Deployed Engineer post; the Seattle Deployed Engineer post does not state travel | [LangChain Early Career SF](https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522) |
 | C3.ai Senior FDE | At least 60% | [C3.ai Senior FDE](https://c3.ai/job-description?gh_jid=8965753002) |
+| Workday Senior FDE, Data Cloud | Up to 20% | [Workday Data Cloud FDE](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Senior-Forward-Deployed-Engineer--FDE----Developer-Platform_JR-0111490) |
+| SAP Forward Deployed Senior AI Engineer, New York | 0–70% | [SAP NY FDE](https://careers.sap.com/job/New-York-Forward-Deployed-Senior-AI-Engineer-NY-10001/1453571533/) |
+| AWS FDE II, Model Customization | Up to 25% | [AWS model-customization FDE](https://www.amazon.jobs/en/jobs/10585967/forward-deployed-engineer-model-customization-and-optimization-aws-forward-deployed-engineering) |
 | Anduril air defense | Up to 80% | [Anduril FDE Air Defense](https://job-boards.greenhouse.io/andurilindustries/jobs/5057206007) |
 | Hippocratic AI, Charlotte | Onsite at the client five days a week | [Hippocratic FDE](https://jobs.ashbyhq.com/Hippocratic%20AI/9b5f6c02-2e3a-4b74-9416-2a59a598b84b) |
 
@@ -43,7 +48,7 @@ These are secondary trackers. Treat them as dated indexes, not censuses.
 
 ## Stack clusters
 
-- **Data platforms:** Python, SQL, Spark, cloud, RAG/agents. Databricks, Snowflake Snowpark/Cortex, Google Cloud Data Cloud FDE (PySpark, BigQuery, LangGraph/CrewAI/ADK), Oracle Principal FDE (Spark, RAG, MCP). Sources: [Google Cloud FDE III Data Cloud](https://www.google.com/about/careers/applications/jobs/results/140180561342669510-forward-deployed-engineer-iii-data-cloud-google-cloud), [Oracle Principal FDE](https://careers.oracle.com/en/sites/jobsearch/job/354023) (fetch 404; search snippet).
+- **Data platforms:** Python, SQL, Spark, cloud, RAG/agents. Databricks, Snowflake Snowpark/Cortex, Google Cloud Data Cloud FDE (PySpark, BigQuery, LangGraph/CrewAI/ADK), Oracle Principal FDE (Spark, RAG, MCP). Sources: [Google Cloud FDE III Data Cloud](https://www.google.com/about/careers/applications/jobs/results/140180561342669510-forward-deployed-engineer-iii-data-cloud-google-cloud), [Oracle Principal FDE HTML](https://careers.oracle.com/en/sites/jobsearch/job/354023) (HTML 404 on 30 Dec 2026; job body retrieved from Oracle HCM API).
 - **Frontier labs:** Python, TypeScript, agents, evals, MCP, customer identity. OpenAI, Anthropic, Cohere.
 - **Healthcare vertical AI:** RAG, MCP, Epic/Cerner/Athena, LangChain/LangSmith. Hippocratic AI.
 - **Agent platforms:** agent logic, guardrails, CRM/ticketing. Decagon Agent Deployment Engineer; Sierra Deployed Infrastructure Engineer (AWS, Terraform, VPCs, IAM). Sources: [Decagon](https://jobs.ashbyhq.com/Decagon/30b94a32-66bb-49cb-8879-03c9d00240f0), [Sierra](https://jobs.ashbyhq.com/Sierra/d9c0aa93-e35d-4752-9cef-4c39dcad5365).
@@ -52,11 +57,17 @@ These are secondary trackers. Treat them as dated indexes, not censuses.
 
 ## Seniority ladders
 
-Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE at $120,000–$150,000 and Senior FDE requiring 5+ years and at least 60% travel. Snowflake posts FDE (3+ years), Senior, Staff ($236,000–$339,250, 10+ years), and Principal (15+ years). Atlassian posts Senior (5+ years), Principal (10+ years), and Senior Principal (15+ years) around Rovo. Anthropic Staff FDE owns account-level technical strategy and partner-delivered work. OpenAI also posts vertical FDEs and a separate Forward Deployed Software Engineer title. Sources: [Palantir new grad](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7), [C3.ai new grad](https://c3.ai/job-description?gh_jid=8804558002), [Snowflake Principal FDE](https://careers.snowflake.com/us/en/job/SNCOUS74F562AA23844B43A12E899A33FE6A26EXTERNALENUS2C4475A5C88A48FC878A8B324679745A/Principal-Forward-Deployed-Engineer-I-Frontier-Engineering), [Atlassian Senior FDE](https://www.atlassian.com/company/careers/details/27430), [Anthropic Staff FDE](https://job-boards.greenhouse.io/anthropic/jobs/5449229008), [OpenAI careers](https://openai.com/careers/search/).
+Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE at $120,000–$150,000 and Senior FDE requiring 5+ years and at least 60% travel. Snowflake’s live 3+ year Frontier FDE REQ21507 is Bengaluru and Mumbai. U.S. Frontier seats in the 30 December 2026 pass were Senior, Staff ($236,000–$339,250, 10+ years), Principal (15+ years), and Senior Principal. Atlassian posts Senior (5+ years), Principal (10+ years), and Senior Principal (15+ years) around Rovo. Anthropic Staff FDE owns account-level technical strategy and partner-delivered work. OpenAI also posts vertical FDEs and a separate Forward Deployed Software Engineer title. Sources: [Palantir new grad](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7), [C3.ai new grad](https://c3.ai/job-description?gh_jid=8804558002), [Snowflake Principal FDE](https://careers.snowflake.com/us/en/job/SNCOUS74F562AA23844B43A12E899A33FE6A26EXTERNALENUS2C4475A5C88A48FC878A8B324679745A/Principal-Forward-Deployed-Engineer-I-Frontier-Engineering), [Atlassian Senior FDE](https://www.atlassian.com/company/careers/details/27430), [Anthropic Staff FDE](https://job-boards.greenhouse.io/anthropic/jobs/5449229008), [OpenAI careers](https://openai.com/careers/search/).
 
 ## Company notes not already covered in the employer landscape
 
 **IBM** posts Senior Forward Deployed Engineer and Forward Deployed Architect. HashiCorp uses Resident Engineer / Resident Solutions Architect. Confluent’s FDE title appears on a developer blog; no live FDE opening was confirmed. Sources: [IBM Senior FDE](https://careers.ibm.com/en_US/careers/JobDetail/Senior-Forward-Deployed-Engineer/143006), [HashiCorp field operations](https://mail.hashicorpinc.com/en/careers/worldwide-field-operations.html), [Confluent blog](https://developer.confluent.io/blog/kafka-mqtt-iot/).
+
+**Oracle.** Principal FDE, AI Data Platform, posted 15 December 2026. HTML careers URL returned 404; the HCM API record places the team in Analytics and AI Service Excellence, job category Product and Research, job function Software Engineering. The post asks the engineer to write production-quality Spark/PySpark and agent code, contribute fixes to the platform, and bring field findings into the roadmap. U.S. hiring range $114,600–$234,600. Travel fields were null. Oracle’s 13 November 2026 Innovation Service blog says FDEs design, build, **and operate** the solution, and that Oracle manages and operates it with service levels. That is a managed-service motion beside the product-contribution job text. The blog’s retailer stockout example is unnamed. [Oracle HCM API](https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22354023%22,siteNumber=CX_45001), [Innovation Service](https://blogs.oracle.com/ai-data-platform/ai-data-platform-innovation-service).
+
+**SAP.** Forward Deployed Senior AI Engineer, New York, posted 30 December 2026: hybrid Hudson Yards; 8+ years; production-grade LLM/RAG/agent applications; expected travel **0–70%**; targeted annual combined range $131,000–$271,600. The older jobs.sap.com New York URL had redirected. [SAP NY FDE](https://careers.sap.com/job/New-York-Forward-Deployed-Senior-AI-Engineer-NY-10001/1453571533/).
+
+**Workday.** Senior FDE, Data Cloud, live 30 December 2026: FDE sits at the intersection of Product, Engineering, and customer execution; 7+ years hands-on coding; travel up to 20%; Pleasanton base $176,000–$264,000; 6-month cycles toward customer self-sufficiency; “primary feedback engine for Product and Engineering.” The 24 November 2026 earnings-call transcript on Motley Fool writes “FTE” in places. In Q&A, Gerrit Kazmaier said the 50 discussed were core engineering FDEs and “not all-encompassing” of AI-activation forward deployed engineers supporting pre-sales and post-sales. Two Workday FDE populations. The 50 is not a full census. [Workday Data Cloud FDE](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Senior-Forward-Deployed-Engineer--FDE----Developer-Platform_JR-0111490), [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/11/24/workday-wday-q3-2027-earnings-call-transcript/).
 
 **MongoDB** lists Forward Deployed Engineer, Industry Solutions, and Senior/Staff Forward Deployed AI Engineer. Individual job URLs were unstable on fetch. [MongoDB board](https://boards.greenhouse.io/embed/job_board?for=mongodb).
 
@@ -76,7 +87,7 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 
 **Sierra** Software Engineer, Agent owns production agents and the Agent Development Life Cycle. Onsite at Sierra offices. $180,000–$390,000. Natalie Meurer: Sierra chose “agent engineer” because “forward deployed” had become too vague. [Sierra Agent Engineer](https://jobs.ashbyhq.com/Sierra/e9f5fdb6-91ee-4c55-9230-41ec8865650e/), [Latent Space](https://latent.space/p/forward-deployed-engineers-aiewf/).
 
-**Salesforce** Agentforce Orchestration FDE: Sales org; pod with a Deployment Strategist; 3+ years; 25–30% travel. [Salesforce FDE](https://www.salesforce.com/company/careers/jobs/JR357427/forward-deployed-engineer-fde-agentforce-orchestration/). MarketWatch, 4 April 2026, quoted Jennifer Cramer, Salesforce SVP of forward-deployed engineering, saying the FDE team had tripled in six months and that Salesforce planned to grow it to 1,000 members. That is dated journalism, not a current headcount. Live MarketWatch still paywalls; the quote was read in the Wayback snapshot JSON.
+**Salesforce** Agentforce Orchestration FDE: Sales org; pod with a Deployment Strategist; 3+ years; 25–30% travel. [Salesforce FDE](https://www.salesforce.com/company/careers/jobs/JR357427/forward-deployed-engineer-fde-agentforce-orchestration/). MarketWatch, 4 April 2026, quoted Jennifer Cramer, Salesforce SVP of forward-deployed engineering, saying the FDE team had tripled in six months and that Salesforce planned to grow it to 1,000 members. That is dated journalism, not a current headcount. Live MarketWatch still paywalls; the quote was read in the Wayback snapshot JSON. Salesforce’s 19 November 2025 FDE blog was still live on 30 December 2026. It still says customers must be AE-nominated into the Momentum program, offered to select customers for free, and that “sometime in the next year” customers will be able to purchase FDE services. Treat that purchase sentence as dated November 2025 copy, not as a December 2026 commercial fact. [Salesforce FDE blog](https://www.salesforce.com/blog/forward-deployed-engineer/).
 
 **Scale AI** Frontier Agents Engineer (Forward Deployed Engineering): Engineering; 4+ years; evals, guardrails, reusable patterns. Public-sector FDSE is a separate clearance track. [Scale Frontier Agents](https://scale.com/careers/4694861005).
 
@@ -85,6 +96,22 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 **Aiven** posted Forward Deployed Engineer, AI, in San Francisco on 30 December 2026. The seat sits in Solutions Architecture inside GTM. Duties include taking proofs of concept to production, evals, reusable Terraform modules, and product feedback. [Aiven FDE](https://careers.atomico.com/companies/aiven/jobs/104316564-forward-deployed-engineer-ai).
 
 **Hippocratic AI** hires FDEs and an FDE residency for health-system deployments. [Hippocratic residency](https://jobs.ashbyhq.com/Hippocratic%20AI/af91b9bd-4452-42c0-93d5-e1943070618e/application).
+
+**Medeloop** FDE, live 30 December 2026: deploy into the customer’s cloud; FHIR connectors; HIPAA patient data; walk CISOs through what stays in the customer environment. Travel to customer sites. [Medeloop](https://job-boards.greenhouse.io/medeloop/jobs/4434047009).
+
+**OpenAI** live FDE board on 30 December 2026 listed Life Sciences, Legal, and Financial Services FDE titles. It did not list a Healthcare FDE title. Aggregator Healthcare FDE pages are unstable. Life Sciences FDE, SF: inspection readiness, audit trails, $185,000–$300,000, travel up to 50%. Legal FDE, SF: software seat; embed with law firms; “Contribute directly in the code”; 5+ years; legal-tech experience helpful but not required; $185,000–$300,000; travel up to 50%. That Legal seat is the software counterpart to Harvey’s lawyer GTM seat. [OpenAI FDE search](https://openai.com/careers/search/?team=forward-deployed-engineering), [Life Sciences FDE](https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7), [Legal FDE](https://jobs.ashbyhq.com/OpenAI/832094fd-4d89-4fe4-bc18-9ba88d347a18).
+
+**EvenUp** Legal Engineer sits in Product Management. Active bar license; 3+ years PI litigation; builds drafting systems and evals; client contact “when the moment calls for it.” $160,000–$189,000. Knowledge-engineering seat, not field FDE. [EvenUp](https://jobs.ashbyhq.com/evenup/d1b54417-3c27-4dd6-8050-68429ddd394e).
+
+**Cognite** Forward Deployed AI Engineer: energy, refining, chemicals, manufacturing, utilities; stay “until people use it in production and the value is measured”; travel roughly 40–50%; Houston or Phoenix. [Cognite](https://job-boards.greenhouse.io/cognite/jobs/5034372101).
+
+**Re:Build / Re:CAM** Forward Deployed Software Engineer, Rock Hill: plant embed; MES/robotics; 5+ years manufacturing software. [Re:Build](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4760353005).
+
+**Sixfold** FDE: vendor embed with carrier underwriting stacks; $175,000–$225,000; travel required. [Sixfold](https://job-boards.greenhouse.io/sixfold/jobs/5234031008).
+
+**Catbird** FDE: embed with underwriters, claims handlers, and actuaries at carriers, syndicates, and MGAs. [Catbird](https://www.hicatbird.com/careers/forward-deployed-engineer).
+
+**Accenture** Bengaluru “Forward Deployed Engineer,” job ATCI-5714500, live 30 December 2026: title is FDE; body is Principal Engineer Database & Middleware / Oracle DBA. The post says financial-services platform decisions must satisfy PCI DSS, SOX, DORA, and data residency. Title collision: regulated-platform operations, not a Palantir-style software Delta. [Accenture](https://www.accenture.com/ph-en/careers/jobdetails?id=ATCI-5714500-S2064927_en).
 
 **Abridge** listed Deployment Strategy Director and a closed Forward Deployed Product Manager motion, not an open FDE engineer title at fetch time. [Abridge board](https://jobs.ashbyhq.com/Abridge).
 
@@ -96,7 +123,7 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 
 **Baseten** Applied AI Engineer posting describes the job as Forward Deployed Engineer. [Baseten](https://jobs.ashbyhq.com/baseten/db6477fc-111a-4340-bf00-525fe023e6f3).
 
-**Weights & Biases / CoreWeave** careers now route through CoreWeave, including Inference Support / FDE roles. [CoreWeave FDE](https://coreweave.com/careers/job?4735211006=&board=coreweave&gh_jid=4735211006).
+**Weights & Biases / CoreWeave** careers now route through CoreWeave. The live careers list on 30 December 2026 named Senior Forward Deployed Engineer, AI Agents (San Francisco / Sunnyvale) and two Inference Support / FDE seats (Bellevue / Sunnyvale). Official job URLs, including [gh_jid=4735211006](https://coreweave.com/careers/job?4735211006=&board=coreweave&gh_jid=4735211006) and `gh_jid=4703200006`, still rendered as the generic openings shell, so the posting bodies were not confirmed.
 
 **Rippling** Senior FDE: agentic workflows, about 25% travel, $132,000–$220,000. [Rippling FDE](https://ats.rippling.com/rippling/jobs/ca0e0fad-019c-4a52-850d-2e6588aa5ff8).
 
@@ -110,9 +137,9 @@ Palantir still hires new grads and interns into FDSE. C3.ai posts new-grad FDE a
 
 **Twilio / Segment** FDE, GTM Innovation: 6–12 week engagements. [Segment FDE](https://jobs.accel.com/companies/segment/jobs/103313132-forward-deployed-engineer).
 
-**ServiceNow** Forward Deployed Solution Engineer – Applied AI: 10+ years, RAG/agents, $201,300–$352,300. [ServiceNow FDE](https://careers.servicenow.com/jobs/jbr0002593/forward-deployed-solution-engineer-applied-ai-fde/).
+**ServiceNow** Forward Deployed Solution Engineer – Applied AI: 10+ years, RAG/agents, $201,300–$352,300. [ServiceNow FDE](https://careers.servicenow.com/jobs/jbr0002593/forward-deployed-solution-engineer-applied-ai-fde/). A 1 September 2026 ServiceNow talent post says an internal skills screen of roughly 30,000 employees produced 14,000 possible matches, then 1,100 after platform filtering, then **100 internal FDE candidates**. That is a hiring-funnel figure, not current FDE headcount. [ServiceNow talent post](https://www.servicenow.com/workflow/hr/talent-readiness-your-new-workforce-strategy.html).
 
-**Adobe** FDE ladder includes Senior FDE, Lead FDE, Workfront FDE, and Manager, Firefly FDE. San Jose Senior FDE $159,200–$301,600. [Adobe FDE Bangalore](https://careers.adobe.com/us/en/job/R174269/Forward-Deployed-Engineer).
+**Adobe** FDE ladder includes Senior FDE, Lead FDE, Workfront FDE, and Manager, Firefly FDE. San Jose Senior FDE $159,200–$301,600. Org placement is mixed on the live pages: Bangalore CX Coworker FDE, posted 21 December 2026, is categorized **Sales** and requires writing and debugging code from prototype through production. San Jose Senior FDE, AEP, posted 16 November 2026, is associated with **Design** and says the engineer writes code and ships working software. Travel was not stated on those two IC posts. [Adobe FDE Bangalore](https://careers.adobe.com/us/en/job/R174269/Forward-Deployed-Engineer), [Adobe Senior FDE San Jose](https://careers.adobe.com/us/en/job/R169945/Senior-Forward-Deployed-Engineer).
 
 **Atlassian** Senior / Principal / Senior Principal FDE around Rovo and applied AI. [Atlassian Principal FDE UK](https://www.atlassian.com/company/careers/details/27183).
 
@@ -182,6 +209,7 @@ Figma founding FDE and Amplitude Senior Customer FDE remained live on 30 Decembe
 | Applied AI Engineer | Mistral, Baseten, some OpenAI/Anthropic embedded titles |
 | Customer Engineer | Hex, Mixpanel; Amplitude uses Customer Forward Deployed Engineer |
 | Legal Engineer / Forward Deployed Finance Engineer | Harvey, EvenUp |
+| OpenAI FDE, Legal | Software FDE for law firms and legal teams; not a lawyer seat |
 | Forward Deployed Product Manager / Product Engineer | Glean, Abridge, Hebbia; Disney Forward Deployed Product Engineer is a PM track |
 | Deployment Strategist | Palantir Echo, Hippocratic, Salesforce pods, Abridge |
 | Resident Engineer | HashiCorp |
@@ -224,7 +252,7 @@ These bands show that “FDE” is not one labor market. Industrial/platform FDE
 
 ## Dead, closed, or unstable links from this pass
 
-- 404: Cursor FDE URL; Hebbia Ashby board; Oracle job pages 354023 and 354026; MongoDB `gh_jid=8304146`; Shovels FDE careers URL; LiveKit UK/Ireland/Spanish FDE Ashby URLs; Notion India FDE Ashby URL; Amplitude Staff Customer FDE aggregator URL; Hatch remote FDE Ashby URL.
+- 404: Cursor FDE URL; Hebbia Ashby board; Oracle job HTML pages 354023 and 354026; MongoDB `gh_jid=8304146`; Shovels FDE careers URL; LiveKit UK/Ireland/Spanish FDE Ashby URLs; Notion India FDE Ashby URL; Amplitude Staff Customer FDE aggregator URL; Hatch remote FDE Ashby URL. Oracle 354023 job text was retrieved from the HCM API after the HTML 404.
 - Aggregator-only or redirected with no live employer FDE: Coveo Greenhouse short links; Coveo Built In / JobLeads / Learn4Good pages; Shovels remoshift listing.
 - Redirected: Cloudflare FDE `jobs/7778816`; Mixpanel Delivery Engineer `jobs/8124207`.
 - Closed or removed: Harvey founding FDE; Retool Deployed AI Engineer; LlamaIndex Deployment Engineer; EvenUp Forward Deployed AI Strategist; Jasper Senior FDE; Writer FDE; Cursor Accel mirror; Abridge founding Forward Deployed PM.

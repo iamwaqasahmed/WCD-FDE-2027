@@ -20,10 +20,10 @@ Snapshot date: 30 December 2026. This file extends [04-labor-market-and-compensa
 | --- | --- | --- | --- |
 | Levels.fyi HTML and markdown | Median U.S. FDE total compensation **$230,000** | **182** salaries; updated 30 Dec 2026 | Self-reported TC. [HTML](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer), [markdown](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer.md) |
 | Levels.fyi FAQ, same HTML page | “Paid the most in the United States” **$320,000** | Same page | Internally inconsistent with the $230,000 headline. The same page lists Virtual Reality Software Engineer at $320,000. Prefer the dated headline. |
-| Glassdoor U.S. | Median total pay **$141,000**; most likely **$107,000–$187,000**; base **$84,000–$143,000**; additional **$23,000–$43,000** | **701** salaries; snapshot **8 Oct 2026** | Modeled estimate. Live automated fetch timed out or returned 403 on 30 Dec 2026. Search-index extract of the same page still printed those figures, plus body average **$109,617 + $30,999** and FAQ average **$140,616**. FAQ “highest” **$186,740** is the 75th percentile. Recent submissions run through 21 Dec 2026 while the snapshot date remains 8 Oct 2026. [Glassdoor](https://www.glassdoor.com/Salaries/forward-deployed-engineer-salary-SRCH_KO0,25.htm) |
+| Glassdoor U.S. | FAQ average **US$140,616**; typical range **US$107,076–US$186,740**; base **US$84K–US$143K**; additional **US$23K–US$43K** | **702** salaries; FAQ as of Dec 2026 | Modeled estimate. Browser reopen later on 30 Dec 2026 printed FAQ average US$140,616. Earlier corpus text rounded that to $141,000. Prefer the printed FAQ figure. The same reopen redirected to glassdoor.ca; Location still said United States. The recent-salaries module on that render listed Canada rows, latest Toronto **22 Dec 2026**. U.S. recent-submission dates were not visible on that render. [Glassdoor](https://www.glassdoor.com/Salaries/us-forward-deployed-engineer-salary-SRCH_IL.0,2_IN1_KO3,28.htm) |
 | Indeed U.S. | Average base **$177,405**; **$114,535–$274,783** | **3.5k** posting salaries; updated **21 Dec 2026** | Posted/estimated base, past 36 months. [Indeed](https://www.indeed.com/career/forward-deployed-engineer/salaries) |
 | LinkedIn Salary Insights | No public FDE salary page | Checked 30 Dec 2026 | Standalone Salary Explorer URLs returned 404. |
-| LinkedIn Economic Graph, via CNBC | Median listed **$199,000** | Study Aug 2026; CNBC 18 Aug 2026 | PDF methodology: listed base-salary midpoint on U.S. postings. FDE pay *n* not printed in the extracted PDF text. |
+| LinkedIn Economic Graph, via CNBC | Median listed **$199,000**; 2026 median low–high **~$150k–$220k** | Study Aug 2026; CNBC 18 Aug 2026 | PDF methodology: listed base-salary midpoint on U.S. postings. A later 30 Dec 2026 PDF extract recovered the 2026 chart table: Forward deployed median low–high **~$150k–$220k**, median midpoint **$199k**, p25–p75 **~$170k–$220k**, p05–p95 **~$140k–$260k**. Appendix A.1 prints 2023 and 2024 median midpoint **~$150,000**. The education scatter prints **$195,000**. Chart-derived. FDE pay *n* is still not printed. |
 | Lightcast via CNBC | Median advertised **$195,456** | Jan–Sep 2026 | Advertised salary. |
 | Revelio Labs | Average listed U.S. FDE salary **$193,000** since 2025 | Published 22 Dec 2026; updated 28 Dec 2026 | Listed posting salary. |
 | Comprehensive.io | Median disclosed range **$153,950–$211,728**; mid **$182,839** | Headline: **770** postings, **156** companies. Same page also says **141** data points | Advertised ranges. Country is not printed. [Comprehensive](https://app.comprehensive.io/benchmarking/postings?title=Forward+Deployed+Engineer) |
@@ -70,10 +70,10 @@ Levels.fyi country markdown files still print `Location: United States` even whe
 | Levels.fyi India markdown | Median TC **₹25,22,369** | **13**; 30 Dec 2026 | Tiny. An earlier same-day pass listed ₹25,20,096. [India markdown](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer/locations/india.md) |
 | Levels.fyi Germany markdown | Median TC **€118,527** | *n* not shown; 30 Dec 2026 | Opaque sample. [Germany markdown](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer/locations/germany.md) |
 | Levels.fyi Singapore / Japan markdown | No median published | 30 Dec 2026 | No usable FDE median. |
-| Indeed UK | Average **£107,393**; **£63,017–£183,018** | **269**; 20 Dec 2026 | Posting salaries. FAQ still prints Lockheed Martin as **$162,845**. An earlier same-day pass listed £107,010 / n=264 / 13 Dec 2026. [Indeed UK](https://www.indeed.co.uk/career/forward-deployed-engineer/salaries) |
+| Indeed UK | Average **£107,577**; **£63,125–£183,330** | **270**; 20 Dec 2026 | Posting salaries. Live reopen later on 30 Dec 2026. One FAQ line still prints Lockheed Martin as **$162,845**; the company table prints **£162,845**. Earlier same-day readings printed £107,010 / n=264 / 13 Dec 2026 and £107,393 / n=269. Prefer the latest live dated headline and teach the oscillation. [Indeed UK](https://www.indeed.co.uk/career/forward-deployed-engineer/salaries) |
 | Indeed Canada | Average **$152,274**; **$88,998–$260,536** | **145**; 20 Dec 2026 | York, PE **$282,361** and Burlington **$47,434** look like thin-city artifacts. [Indeed Canada](https://www.indeed.ca/career/forward-deployed-engineer/salaries) |
 | Indeed India | Average **₹11,33,706** | **6**; 25 Nov 2026 | Tiny. Indeed previously said the India FDE sample was too small for a reliable median. [Indeed India](https://in.indeed.com/career/forward-deployed-engineer/salaries) |
-| Indeed Singapore | Average **$136,301**; **$70,336–$264,133** | **162**; 10 Dec 2026 | City rows include Anson Road **$32,864**. An earlier same-day pass listed $136,807 / n=172 / 18 Dec 2026. [Indeed Singapore](https://sg.indeed.com/career/forward-deployed-engineer/salaries) |
+| Indeed Singapore | Average **$136,807**; **$71,141–$263,084** | **172**; 18 Dec 2026 | Live reopen later on 30 Dec 2026. City rows still include Anson Road **$32,864**. The same day also served **$136,301 / n=162 / 10 Dec 2026**. Both snapshots appeared on 30 Dec 2026. Prefer the later dated headline and teach the oscillation. [Indeed Singapore](https://sg.indeed.com/career/forward-deployed-engineer/salaries) |
 | Ravio, 16 Dec 2026 | Europe FDE base **+4%** vs SWE at same level and country | FDE *n* not published; data as of Nov 2026 | Illustrative UK P3 **£76,900**; Germany P3 **€86,800**. Ravio says these are SWE medians plus 4%, not FDE country benchmarks. [Ravio](https://ravio.com/blog/forward-deployed-engineer-salary) |
 
 Glassdoor UK, Canada, India, Singapore, and Germany pages were not re-opened live on this pass. Earlier extracts showed modeled estimates with tiny samples and internal inconsistencies. Do not teach Glassdoor UK **£34,567**, Glassdoor Canada **$67,208**, or Glassdoor Singapore *n*=1 as market medians.
@@ -84,20 +84,45 @@ Indeed Germany’s FDE salary URL was not confirmed as an FDE series on this pas
 
 These are advertised ranges, not market medians. Re-open the post before teaching a band.
 
+U.S. live-post disagreements confirmed 30 December 2026: Snowflake ASHREQ-6764 printed $200,000–$287,500 on Careers and $200K–$270K on Ashby. AWS job 10618370 listed Seattle as a location and omitted Seattle from the printed pay table. OpenAI London printed no pay range; do not copy the U.S. $185,000–$300,000 band onto London. Detail: [04-labor-market-and-compensation.md](04-labor-market-and-compensation.md), [14-frontier-labs-and-big-tech.md](14-frontier-labs-and-big-tech.md).
+
 **UK**
 - Anthropic FDE London: **£225,000–£255,000** annual salary + equity. Live. [Greenhouse](https://job-boards.greenhouse.io/anthropic/jobs/5423029008)
+- DeployCo FDE UK, London/Edinburgh: **£90,000–£150,000** + equity. Live. [DeployCo UK](https://deploy.co/careers/forward-deployed-engineer-uk)
 - Ravio cited UK Ministry of Justice FDE I **£49,325–£53,081** and a London AI-platform FDE **£130,000–£170,000** base. Article examples, not a census.
+
+**Europe, live employer pages 30 December 2026**
+- OpenAI Deployment Company Cyber FDE, Paris: **€115,000–€200,000** + equity. [Ashby](https://jobs.ashbyhq.com/openai-deployment-company/cf5e0da6-fdd1-456c-a37c-74957510c6b5)
+- Capgemini / Sogeti FDE, Groningen: up to **€8,200**/month gross including holiday pay and mobility. [Capgemini](https://careers.capgemini.com/job/Groningen-Forward-Deployed-Engineer/1456833733/)
+- Sogeti Outcome Deployed Engineer, Utrecht: up to **€6,500**/month. Adjacent title. [Sogeti](https://careers.capgemini.com/job/Utrecht-Outcome-Deployed-Engineer/1458776833/)
+- Cloudflare FDE Professional Services: Netherlands **€108,000–€149,000**; Portugal **€80,000–€110,000**. Solutions/TAM-leaning. [Cloudflare](https://job-boards.greenhouse.io/cloudflare/jobs/8472824)
+- Google Cloud FDE III, Warsaw: **zł280,000–zł287,000** + 15% bonus + equity. [Google](https://www.google.com/about/careers/applications/jobs/results/98662620025758406-forward-deployed-engineer-iii-google-cloud)
+- fonio FDE DACH, Vienna: **€65,000–€95,000** + equity. [Ashby](https://jobs.ashbyhq.com/Fonio/a6c3a50c-ba3b-464e-9c2b-38d322b52864)
+- BCG X Forward Deployed AI Engineer, Milan: base at least **€54,000** + discretionary bonus. [BCG](https://careers.bcg.com/global/en/job/63384/Forward-Deployed-AI-Engineer-Italy-BCG-X)
+- 10x Partners Senior FDE, Zurich: **CHF 120,000–150,000** + bonus. [10x Partners](https://www.10x-partners.com/careers/senior-fde-foundry-zurich)
+- OpenAI London, Dublin, Paris, Munich, Zurich, and Madrid FDE pages printed no pay. Anthropic Paris and Munich printed no pay.
 
 **Canada**
 - Cohere FDE, Infrastructure Specialist: **CA$175,000–CA$385,000** + equity. Live. [Ashby](https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a)
+- Cohere FDE, Infrastructure Specialist (Public Sector), Ottawa: **CA$215,000–CA$385,000** + equity. Live. 20–40% travel. Top Secret clearance strongly preferred. [Ashby](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0)
+- Cohere FDE, Agentic Platform: headline **CA$175K–CA$385K**, multiple ranges. Live Ashby API tiers: Canada **CA$175K–CA$385K**; USA CA/NY/WA **$140K–$325K**; USA other states **$120K–$275K**. [Ashby](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9)
+- Cohere FDE, Inference: headline **$140K–$415K**, multiple ranges. Live Ashby API tiers: USA CA/NY/WA **$150K–$325K**; USA other states **$140K–$295K**; Canada **$185K–$415K**, currency coded **USD**. Do not treat the $415K top as a U.S. band. [Ashby](https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09)
+- Cohere FDE, Agentic Platform (Korea): **₩230M–₩315M** + equity. Live Ashby API. Japan, Europe, Middle East, and UK Public Sector FDE posts listed; pay not displayed.
 - Justworks Senior FDE Toronto: **CA$167,500–CA$235,000** base. Live. Internal AI enablement for Justworks International, not a vendor embed. [Greenhouse](https://boards.greenhouse.io/justworks/jobs/8289444)
 - Indeed Canada listings on 30 Dec 2026 included Accenture Vancouver **$100,300–$216,700** and EY Toronto **$90,500–$171,000**.
 
 **Singapore**
 - OpenAI DeployCo FDE Singapore: **SGD 145,000–350,000** + equity. Live. The page title is Forward Deployed Engineer; the body also says Senior Applied AI Software Engineer. [DeployCo](https://deploy.co/careers/forward-deployed-engineer-sgp-singapore)
+- MyCareersFuture, Google Asia Pacific GenAI FDE Singapore: **S$11,500–S$23,000 / month**; posted 16 Dec 2026; applications closed 30 Dec 2026. Government board listing. Google Careers Singapore pages checked this pass printed no pay. [MCF](https://www.mycareersfuture.gov.sg/job/forward-deployed-engineer-generative-ai-google-cloud-singapore-google-asia-pacific-5e889574c5b74a78a01f1e6f8d4cc66e)
 
 **Japan**
 - SoftBank / SB OAI Japan FDE: theoretical annual **¥8,123,000–¥20,346,200**; monthly **¥523,750–¥999,000**. Live. The annual figure includes bonus and special bonus. [SoftBank](https://www.softbank.jp/recruit/career/positions/detail/004813/)
+- Finatext FDE: **¥9,000,000–¥20,000,000**. Live 30 Dec 2026. [Finatext](https://herp.careers/v1/finatexthd/N0C5AqAM6Qz1)
+- FDX FDE: **¥8,000,000–¥18,000,000**. Posted 9 Jun 2026. [FDX](https://fd-x.co.jp/recruit/01-forward-deployed-engineer)
+- SALT2 顧客常駐型AIエンジニア（FDE）: **¥6,000,000〜**. Posted 18 Oct 2026. [SALT2](https://salt-2.com/careers/jobs/fde)
+- DeployCo FDE Australia: **A$135,000–A$360,000 + equity**. Live 30 Dec 2026. [DeployCo AUS](https://deploy.co/careers/forward-deployed-engineer-aus-sydney-australia)
+- Utopia Group internal FDE, Kuala Lumpur: **RM3,500–RM12,000/month** by level. Posted 19 Aug 2026. [Utopia](https://utopiagroup.com.my/career/forward-deployed-engineer)
+- Wysolink Taiwan FDE: **NT$1,000,000–1,800,000**. Updated 20 Dec 2026. Duties are inference/GPU deployment. [Wysolink](https://www.104.com.tw/job/976r0)
 - FDE board, updated 3 Dec 2026: among 78 listed Japan FDE ads, **40%** published pay; median of published **upper** bounds **¥15,000,000**. Secondary index of range tops, not a median offer. [FDE board](https://westeria.jp/fde/salary/)
 
 OpenAI London, Singapore, and Tokyo FDE pages, Palantir FDSE London, AWS FDE London and Singapore, and Anthropic Munich and Tokyo posts were live in the triangulation pass and printed no pay.
@@ -109,15 +134,20 @@ OpenAI London, Singapore, and Tokyo FDE pages, Palantir FDSE London, AWS FDE Lon
 
 These are federal not-to-exceed hourly ceilings for vendors that list an FDE labor category. They are not wages paid. Palantir’s schedule uses Core Engineer, not FDE. Full award examples are in [23-procurement-patents-and-reference-records.md](23-procurement-patents-and-reference-records.md). [GSA CALC](https://buy.gsa.gov/pricing/qr/mas?q=Forward%20Deployed%20Engineer)
 
+Live HTML search on 30 December 2026 returned **9** labor-category rows. Page percentiles for this query: 25th **$172.80**, median **$219.45**, 75th **$299.10**. Data date **12/30/2026**. The CALC API keyword `Forward Deployed` the same day returned **18** hits, including PAT V MACK “Forward Deployed Specialist” rows and duplicate schedule rows. Teach the keyword and the count.
+
 | Vendor | Category | Ceiling / hour |
 | --- | --- | --- |
 | Morton Analytics | Junior Forward Deployed Engineer | $129.60 |
-| Morton Analytics | Forward Deployed Engineer | $172.80 |
 | Epitome Research and Innovations | IT Forward Deployed Engineer / Customer Solutions Engineer | $169.57 |
-| 1 Inc. | Forward Deployed Engineer - Cloud / IT Services | $299.10 |
+| Morton Analytics | Forward Deployed Engineer | $172.80 |
+| Epitome Research and Innovations | IT Senior Forward Deployed Engineer / Customer Solutions Engineer | $204.48 |
+| Epitome Research and Innovations | IT Forward Deployed Engineering Manager | $219.45 |
+| 1 Inc. | Forward Deployed Engineer - Cloud (2 rows) | $299.10 |
+| 1 Inc. | Forward Deployed Engineer - IT Services (2 rows) | $299.10 |
 
 ## What can be used
 
-Use Levels.fyi **$230,000 / n=182 / 30 Dec 2026** as the current U.S. self-reported TC headline, and say the FAQ **$320,000** is inconsistent. Use Glassdoor U.S. **$141,000 / n=701 / 8 Oct 2026** only as a dated modeled total-pay estimate. Use Indeed **$177,405 / 21 Dec 2026**, Lightcast **$195,456**, LinkedIn listed **$199,000**, and Revelio **$193,000** as advertised or listed pay, not TC. Use H-1B LCA medians around **$155,000–$161,000** only as offered base on certified filings.
+Use Levels.fyi **$230,000 / n=182 / 30 Dec 2026** as the current U.S. self-reported TC headline, and say the FAQ **$320,000** is inconsistent. Use Glassdoor U.S. **US$140,616 / n=702 / FAQ as of Dec 2026** only as a dated modeled total-pay estimate. Use Indeed **$177,405 / 21 Dec 2026**, Lightcast **$195,456**, LinkedIn listed **$199,000**, and Revelio **$193,000** as advertised or listed pay, not TC. Use H-1B LCA medians around **$155,000–$161,000** only as offered base on certified filings. Use WSJ / Christian & Timbers **$586,000–$1.45 million** only as a recruiter estimate for an elite slice. Use Reuters 26 February 2026 OpenAI base up to **$325,000** and Anthropic up to **$400,000** as dated lab reporting, not a market median.
 
 Do not treat Levels.fyi Canada *n*=11, Levels.fyi India *n*=13, Indeed India *n*=6, or Glassdoor Singapore *n*=1 as reliable market medians. Do not substitute BLS **$135,980**, ASHE **£59,863**, Job Bank **$57.69/hour**, or MOM **S$7,808/month** for FDE pay.

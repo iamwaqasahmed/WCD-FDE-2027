@@ -2,7 +2,7 @@
 
 Research snapshot: **30 December 2026**. This file records public constraints that apply when a vendor engineer works inside a customer’s environment, on the customer’s data, identity, and facilities. It is about **forward deployed engineering (FDE)** as a delivery model. It is not an offensive-cyber, exploit, or attack-procedure document.
 
-The constraints below are drawn from official rules, first-party job posts and product pages, and named practitioner accounts. Secondary FDE explainer sites are cited only when they describe a commonly reported operating pattern, and they are labeled as secondary. This file is a research brief, not legal advice. Contracts, sector rules, and agency authorizations vary by customer.
+The constraints below are drawn from official rules, first-party job posts and product pages, and named practitioner accounts. Deloitte’s November 2026 complaint, still at the allegation stage, is a public example of FDE playbooks and customer-implementation files being treated as trade secrets, and of a contractor accused of copying those files off a firm laptop. See [25-fourth-pass-addenda.md](25-fourth-pass-addenda.md). Secondary FDE explainer sites are cited only when they describe a commonly reported operating pattern, and they are labeled as secondary. This file is a research brief, not legal advice. Contracts, sector rules, and agency authorizations vary by customer.
 
 Related files: [03-skills-practice-and-interviews.md](03-skills-practice-and-interviews.md), [05-critiques-ethics-and-failure-modes.md](05-critiques-ethics-and-failure-modes.md), [07-curriculum-implications.md](07-curriculum-implications.md), [11-defense-government-and-dual-use.md](11-defense-government-and-dual-use.md), [19-buyer-side-contracts-security-and-internal-fde.md](19-buyer-side-contracts-security-and-internal-fde.md). File 19 is the buyer checklist. This file is the sourced constraint record.
 
@@ -146,9 +146,19 @@ The FTC Safeguards Rule requires covered financial institutions to oversee servi
 
 The 2023 interagency third-party guidance from the Federal Reserve, FDIC, and OCC states that using a third party does not diminish a banking organization’s responsibility to operate safely and in compliance, and that contracts, due diligence, and ongoing monitoring are part of that duty. Sources: [Federal Reserve third-party guidance](https://www.federalreserve.gov/frrs/guidance/interagency-guidance-on-third-party-relationships.htm), [OCC Bulletin 2023-17](https://www.occ.gov/news-issuances/bulletins/2023/bulletin-2023-17.html).
 
-OpenAI’s Financial Services FDE posting is the clearest 2026 lab specimen of this constraint set. It requires work with Security, Legal, and GRC; launch criteria that include controls, audit artifacts, and acceptance thresholds; and building “in sensitive data environments where access controls, data lineage, explainability, and failure modes shape architecture.” Source: [OpenAI FDE, Financial Services](https://jobs.ashbyhq.com/OpenAI/c90cfa58-7513-4998-a1ce-f6168dd8fc95).
+No public FDE-specific buyer security questionnaire was found. Banks already use ordinary third-party instruments. Shared Assessments SIG standardizes vendor questionnaires; it is not free. CSA CAIQ v4.1, released 27 January 2026, is a yes/no questionnaire mapped to the Cloud Controls Matrix. AWS FDE Terms replace a generic questionnaire with a mutually approved Security Plan before production access. Secondary FDE training pages that say engagements “typically” face SIG or CAIQ are explainers, not buyer evidence. [Shared Assessments SIG](https://sharedassessments.org/about-sig/), [CSA CAIQ v4.1](https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1), [AWS FDE Terms](https://aws.amazon.com/legal/fde_terms/)
+
+OpenAI’s Financial Services FDE posting is the clearest 2026 lab specimen of this constraint set. It requires work with Security, Legal, and GRC; launch criteria that include controls, audit artifacts, and acceptance thresholds; and building “in sensitive data environments where access controls, data lineage, explainability, and failure modes shape architecture.” OpenAI’s Life Sciences FDE posting adds “inspection readiness with audit trails and traceable evidence.” Coinbase’s internal Finance FDE post names SOX compliance, segregation of duties, and human-in-the-loop controls as first-class design concerns. Sources: [OpenAI FDE, Financial Services](https://jobs.ashbyhq.com/OpenAI/c90cfa58-7513-4998-a1ce-f6168dd8fc95), [OpenAI FDE, Life Sciences](https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7), [Coinbase Finance FDE](https://www.coinbase.com/careers/positions/8072932).
 
 **Researcher constraint:** in banks, insurers, and payment firms, document model-risk or GRC review, audit artifacts, change windows, and whether the FDE may touch systems in PCI or financial-reporting scope. A working agent is not a launched system until those gates pass.
+
+### Insurance: NAIC AI bulletin
+
+The NAIC Model Bulletin on Use of Artificial Intelligence Systems by Insurers was adopted 4 December 2023. It is a bulletin, not a model law. Insurers are expected to keep a written AIS Program covering governance, risk management, internal controls, and third-party oversight. The NAIC adoption map, status 3 December 2026, lists adoption in 30 jurisdictions. California, Colorado, and New York have separate insurance-specific AI rules or guidance. Health plans that are HIPAA covered entities also face BAA and PHI duties. Sources: [NAIC bulletin PDF](https://content.naic.org/sites/default/files/inline-files/2023-12-4%20Model%20Bulletin_Adopted_0.pdf), [adoption map, 3 Dec 2026](https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf).
+
+### Legal: ABA Formal Opinion 512
+
+ABA Formal Opinion 512, 29 July 2024, says lawyers using generative AI must protect confidentiality under Model Rule 1.6. Before inputting information relating to a representation into a self-learning GAI tool, informed client consent is required unless an exception applies. A vendor legal engineer or FDE who sees client matter files inherits that confidentiality problem through the firm. Source: [Opinion 512 PDF](https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/ABA-Formal-Opinion-512-2024-07-29.pdf).
 
 ### GDPR
 
@@ -183,12 +193,14 @@ GovCloud and Azure Government add U.S.-person administration constraints for cer
 This pass did **not** find a first-party OpenAI, AWS, Google, or Microsoft FDE page that states a universal rule of “always use the customer laptop” or “always use the vendor laptop.” What public sources do show is a set of customer-controlled constraints:
 
 - Navi AI: government computers without admin rights.
+- EdgeRunner AI FDE: packaging desktop software onto government-managed endpoints; Iron Bank / Platform One / IL4/IL5/IL6; RMF.
 - NIST SP 800-171: restrictions on external systems, including contractor systems.
 - HIPAA workstation-use and workstation-security standards, plus device-and-media controls for hardware that contains ePHI.
 - IDManagement: dedicated privileged workstations, jump boxes, or bastion hosts.
 - CISA: bastion or jump hosts as controlled entry points, with logging.
+- AWS FDE Terms: the customer must provide equipment as reasonably necessary. The Terms do not name whose laptop is used.
 
-Sources: [Navi AI FDE](https://jobs.ashbyhq.com/navi/b5d57289-83fa-45fd-9301-3cb0873e385e), [NIST SP 800-171](https://csrc.nist.gov/pubs/sp/800/171/r3/final), [45 CFR 164.310](https://www.ecfr.gov/current/title-45/section-164.310), [PAM Playbook](https://www.idmanagement.gov/playbooks/pam/), [CISA AA25-212A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-212a).
+Sources: [Navi AI FDE](https://jobs.ashbyhq.com/navi/b5d57289-83fa-45fd-9301-3cb0873e385e), [EdgeRunner FDE](https://jobs.ashbyhq.com/edgerunner-ai/3b2b46af-23e6-44bf-ac0a-f068423d8550), [NIST SP 800-171](https://csrc.nist.gov/pubs/sp/800/171/r3/final), [45 CFR 164.310](https://www.ecfr.gov/current/title-45/section-164.310), [PAM Playbook](https://www.idmanagement.gov/playbooks/pam/), [CISA AA25-212A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-212a), [AWS FDE Terms](https://aws.amazon.com/legal/fde_terms/).
 
 Secondary FDE explainers describe three common patterns: vendor laptop plus customer VPN; customer-issued laptop or VDI; and jump host or bastion in front of private systems. Those pages are operating folklore, not regulation. Examples: [Harun R. Rayhan, VPNs and private networks](https://harun.dev/roadmaps/forward-deployed-engineering/customer-environments/vpns-and-private-networks), [SuperML, working on customer infrastructure](https://superml.org/tutorials/fde-secure-on-prem).
 

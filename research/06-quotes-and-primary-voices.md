@@ -7,8 +7,8 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 > “In 2006, Alex Karp asked me if I knew why French restaurants were so good. … I did just that, and in 2007, I gave it the name ‘forward deployed engineering’ (FDE) in homage to our customers.”
 > — Shyam Sankar, [The Primacy of Winning](https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir)
 
-> “Sankar, 27, and Sinensky, 29, are ‘forward-deployed engineers’ here at Palantir Technologies.”
-> — John Bohannon, [Science, 24 July 2009](https://www.science.org/doi/10.1126/science.325_409)
+> “Sankar, 27, and Sinensky, 29, are ‘forward-deployed engineers’ here at Palantir Technologies, the software company behind this data analysis platform.”
+> — John Bohannon, [Science, 24 July 2009](https://www.science.org/doi/10.1126/science.325_409). The same article also calls Sankar “the software engineer.”
 
 > “Instead of traditional salespeople, Palantir has what it calls forward deployed engineers.”
 > — Bloomberg, [22 November 2011 archive](https://web.archive.org/web/20200922010507/https://www.bloomberg.com/news/articles/2011-11-22/palantir-the-war-on-terrors-secret-weapon)
@@ -91,8 +91,9 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 > “the forward-deployed engineers was completely taken from noticing that in France, the food tasted better because essentially, the waiter was forward-deployed”
 > — Alex Karp, [AIPCon 11 transcript, 10 September 2026](https://stockanalysis.com/stocks/pltr/transcripts/750256-aipcon-11/). This retelling does not include Sankar’s 2007 naming claim.
 
-> “We had to work with NLP. So we had to develop forward deployed engineer model to extend the technology and deliver value.”
-> — Karp, Palantir Q2 2026 earnings call, [Motley Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/)
+> Fool: “We had to work with NLP. So we had to develop forward deployed engineer model to extend the technology and deliver value.”
+> StockAnalysis: “We had to work with NLP, so we had to develop forward-deployed engineer model to extend the technology and deliver value.”
+> — Karp, Palantir Q2 2026 earnings call. Transcripts disagree on punctuation and hyphenation. Neither was checked against a Palantir IR audio file on this pass. [Fool](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/), [StockAnalysis](https://stockanalysis.com/stocks/pltr/transcripts/660319-q2-2026/)
 
 > “It is this culture that gave rise to the Ontology, Forward Deployed Engineers, Foundry, and Maven Smart System… Terms and titles that we casually coined decades ago are now widespread.”
 > — Karp, [Q2 2025 letter](https://www.palantir.com/q2-2025-letter/en/)
@@ -141,11 +142,17 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 > “Every engagement should produce a couple of things for us. One, feedback into product. Two, it needs to create some sort of blueprint or playbook, so we don’t have to do that type of engagement again.”
 > — Khurana, same interview
 
+> “These aren’t just sales engineers or IT support. FDEs are versatile engineers who embed with clients, navigate internal politics and write production-grade code to make models deliver results.”
+> — Krystal Hu, [Reuters, 26 February 2026](https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/). Live article opened in a browser on 30 December 2026.
+
+> “The goal, she said, is not to permanently do the work for customers but to guide them through early, complex stages of adoption until they can become self-sufficient.”
+> — Reuters reporting Denise Dresser, same article
+
 > “In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself.”
-> — Anthropic FDE team, [Notes from the Field, 7 December 2026](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+> — Anthropic FDE team, [Notes from the Field](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents). Article metadata `datePublished` 2026-12-07. The collection card prints Dec 14, 2026. The articles index prints Dec 7, 2026.
 
 > “When we asked 15 of our forward deployed engineers about their recent deployments, 14 said the infrastructure the agent needed wasn’t in place when work began.”
-> — Anthropic FDE team, [14 December 2026](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
+> — Anthropic FDE team, [infrastructure note](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build). Article metadata `datePublished` 2026-12-14. The collection card prints Nov 13, 2026. The articles index prints Dec 14, 2026.
 
 > “When we do an SOW, we don’t actually define the build in the SOW. What we define is the problem we want to solve and the metrics that prove the problem was solved successfully.”
 > — Malik Ismail, Glean, [FDE Hub, 1 December 2026](https://www.fdehub.org/p/define-the-problem-not-the-build)
@@ -239,6 +246,15 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 > “they need to be rebels. Or Sham would probably call them heretics.”
 > — McGrew, same talk, about Echo hires. This is McGrew’s wording, not a verified Sankar sentence.
 
+> “if you had a really good product, you wouldn't need the forward-deployed engineers.”
+> — Bob McGrew, [YC Library, 31 January 2025](https://www.ycombinator.com/library/M6-bob-mcgrew-ai-agents-and-the-path-to-agi)
+
+> “We have this position, which is kind of like the unsung all stars of OpenAI called forward deployed engineers.”
+> — Ronnie Chatterji, [OpenAI Forum, 5–6 August 2026](https://forum.openai.com/public/videos/event-replay-ai-and-the-next-development-leap-2026-08-05)
+
+> “We're still big believers in forward deployed engineering as let's figure out what works best for a customer and then take it back to the product uh and build something generalizable.”
+> — Anker Ryhl, [YC Library / Parahelp](https://www.ycombinator.com/library/cu-parahelp-the-end-to-end-ai-support-agent)
+
 > “it is more clearly defined by accountability to customers than by the shape of the role or the work you are doing.”
 > — Natalie Meurer, [Latent Space, 30 June 2026](https://latent.space/p/forward-deployed-engineers-aiewf/)
 
@@ -290,7 +306,7 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 > — Keith Ballinger, Google Cloud, same WSJ article. He was not in a formally titled FDE role.
 
 > “it sounds cool.”
-> — Nick Bloom, [Seattle Times reprint of NYT, 9 September 2026](https://www.seattletimes.com/explore/careers/help-wanted-forward-deployed-humans-for-the-ai-era/). Live NYT still paywalls.
+> — Nick Bloom, [NYT, 30 August 2026](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html), live browser reopen, and [Seattle Times reprint, 9 September 2026](https://www.seattletimes.com/explore/careers/help-wanted-forward-deployed-humans-for-the-ai-era/). Live NYT paywalls after this graf.
 
 > “You are upselling through a title”
 > — Bloom, same reprint
@@ -335,7 +351,7 @@ Quotes below were checked against the cited page in this pass unless labeled oth
 - Sankar, spoken about FDEs: “I describe forward deployed engineers as people that … metabolize pain and excrete product.” [Joe Lonsdale clip, 27 May 2026](https://www.youtube.com/watch?v=VZGkSznAO_E) “Eat pain” and “absorb pain” are later paraphrases.
 - McGrew’s gravel-road wording is from the YC talk. [YC Library](https://www.ycombinator.com/library/Mt-the-fde-playbook-for-ai-startups-with-bob-mcgrew)
 - WSJ McCardel hotel quote was opened in the live 12 March 2026 article in a browser on 30 December 2026. Automated fetch still returned only the lede.
-- MarketWatch 4 April 2026 live page still paywalls after the opening. Later Mabrey, McCardel, Cramer, and Luria quotes were read in the Wayback snapshot JSON.
+- MarketWatch 4 April 2026 visible live page still paywalls after the opening. Later Mabrey, McCardel, Cramer, Luria, and Kanekar quotes were re-read from live page JSON on 30 December 2026.
 - Sankar’s 2007 naming date is verified as his 2024 first-person account. No 2007 document naming the practice was found. Science 2009 remains the earliest contemporary public use checked here.
 - Karp’s AIPCon 11 opening remarks contain the French-waiter origin story. They do not contain “artistic and painful.”
 - PostHog’s claim that Sankar said “heretics” or “rebels” make perfect FDEs was not verified on a primary Sankar page. McGrew used those words for Echo hires and attributed “heretics” to Sankar.

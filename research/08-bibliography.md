@@ -25,7 +25,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 14. [Who Wants to be a Delta? — Engineering.fyi](https://www.engineering.fyi/article/who-wants-to-be-a-delta) — S.
 15. [Palantir FDSE, New York](https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0) — P. “Original Forward Deployed Software Engineer.”
 16. [Palantir New York jobs](https://jobs.lever.co/palantir?location=New+York%2C+NY) — P. FDSE variants.
-17. [Palantir FDSE New Grad, Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) — P.
+17. [Palantir FDSE New Grad, Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) — P. Travel up to 25%; U.S. Person; $135,000–$145,000.
 18. [Palantir FDSE, US Government, Federal Health](https://jobs.lever.co/palantir/be4ab5cb-9caa-4c2a-97b9-c73805fca4fc) — P. Clearance and startup-CTO language.
 19. [Palantir Echo / Deployment Strategist listings](https://jobs.lever.co/palantir?team=Echo) — P.
 20. [Deployment Strategist, US Government, New York](https://jobs.lever.co/palantir/30c2563d-9a16-4dd7-81e8-b6f646384199) — P.
@@ -121,7 +121,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 98. [Snowflake Staff FDE](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) — P.
 99. [Snowflake Principal FDE](https://careers.snowflake.com/us/en/job/SNCOUS74F562AA23844B43A12E899A33FE6A26EXTERNALENUS2C4475A5C88A48FC878A8B324679745A/Principal-Forward-Deployed-Engineer-I-Frontier-Engineering) — P.
 100. [Ramp FDE AI Solutions](https://jobs.ashbyhq.com/Ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27) — P.
-101. [Ramp FDE Enterprise Product](https://jobs.ashbyhq.com/Ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce) — P.
+101. [Ramp FDE Enterprise Product](https://jobs.ashbyhq.com/Ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce) — P. Prefers 3+ years. Travel % not stated.
 102. [Stripe FDE, Privy](https://stripe.com/careers/listing/forward-deployed-engineer-privy/7230452) — P.
 103. [Stripe Forward-Deployed AI Accelerator](https://stripe.com/careers/listing/forward-deployed-ai-accelerator-fda/8506653) — P. Title spread beyond engineering.
 104. [Stripe Professional Services FDE, archived mirror](https://jobs.thrivecap.com/companies/stripe/jobs/89442100-forward-deployed-engineer-professional-services) — P mirror; listing later closed.
@@ -143,7 +143,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 117. [Anduril FDE, Air Defense](https://job-boards.greenhouse.io/andurilindustries/jobs/5057206007) — P. Hardware, travel, clearance.
 118. [Anduril Technical Field Operations, Hazard Zone](https://job-boards.greenhouse.io/andurilindustries/jobs/5318802007) — P.
 119. [Anduril Senior FDSE, Strategic Defense](https://job-boards.greenhouse.io/andurilindustries/jobs/5247821007) — P.
-120. [Anduril FDE, Production Technology](https://job-boards.greenhouse.io/andurilindustries/jobs/5309459007) — P. Factory-floor platform deployment.
+120. [Anduril FDE, Production Technology](https://job-boards.greenhouse.io/andurilindustries/jobs/5309459007) — P. Factory-floor platform deployment. 3+ years; $114,000–$152,000.
 121. [Anduril Field Software Engineer — Cleared+](https://clearedplus.com/app/jobs/field-software-engineer-anduril-industries-inc-dc2a527e) — S/P listing.
 
 ## Consultancies
@@ -166,10 +166,10 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 134. [TechCrunch: FDEs are the AI industry’s latest talent obsession](https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/) — J.
 135. [WSJ: The Hottest Job in Tech Isn’t Very Glamorous](https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e) — J. 12 Mar 2026. Live article opened in a browser on 30 Dec 2026. Automated fetch still returned only the lede.
 136. [WSJ Chinese edition of the same story](https://cn.wsj.com/articles/%E7%A7%91%E6%8A%80%E5%9C%88%E6%9C%80%E6%83%B3%E6%8B%9B%E4%BA%BA%E7%9A%84%E5%B4%97%E4%BD%8D-%E6%B2%92%E6%9C%89%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%83%B3%E5%B9%B2-4436d790) — J.
-137. [WSJ: AI Startups Have a New (Old) Secret Weapon: Forward Deployed Engineers](https://www.wsj.com/articles/ai-startups-have-a-new-old-secret-weapon-forward-deployed-engineers-d18ee609) — J. Vartabedian and Chernova, 13 Oct 2025. Live page still paywalls after the lede. Page JSON includes automated bullets: vacancies +1,066% to 1,050 through August; FDE use can lower gross margins by about 10%. Those bullets are not a substitute for the unread body.
-138. [NYT: Help Wanted: Forward-Deployed Humans for the A.I. Era](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html) — J.
+137. [WSJ: AI Startups Have a New (Old) Secret Weapon: Forward Deployed Engineers](https://www.wsj.com/articles/ai-startups-have-a-new-old-secret-weapon-forward-deployed-engineers-d18ee609) — J. Vartabedian and Chernova, 13 Oct 2025. Live browser reopen on 30 Dec 2026 still paywalls after the lede. Page JSON includes automated bullets: vacancies +1,066% to 1,050 through August; FDE use can lower gross margins by about 10%. Those bullets are not a substitute for the unread body.
+138. [NYT: Help Wanted: Forward-Deployed Humans for the A.I. Era](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html) — J. Live browser reopen on 30 Dec 2026 shows the opening through Bloom “it sounds cool,” then paywalls.
 139. [NYT Shop Talk listing](https://www.nytimes.com/column/shop-talk?page=7) — J.
-140. [MarketWatch: Palantir pioneered the hottest job; copycats may not succeed](https://www.marketwatch.com/story/palantir-pioneered-the-hottest-job-in-tech-its-legions-of-copycats-may-not-succeed-bdd581e3) — J. 4 Apr 2026. Live page still paywalls after the opening. Later body read from Wayback snapshot JSON.
+140. [MarketWatch: Palantir pioneered the hottest job; copycats may not succeed](https://www.marketwatch.com/story/palantir-pioneered-the-hottest-job-in-tech-its-legions-of-copycats-may-not-succeed-bdd581e3) — J. 4 Apr 2026. Visible live page still paywalls after the opening. Later body re-read from live page JSON on 30 Dec 2026.
 141. [Fortune: fastest-growing Silicon Valley job, Lightcast data](https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/) — J/D.
 142. [Business Insider: FDE postings up 700%](https://www.businessinsider.com/forward-deployed-engineer-jobs-in-demand-2026-5) — J/D.
 143. [Business Insider: 24-year-old with the hottest job in AI](https://www.businessinsider.com/hottest-job-ai-forward-deployed-engineer-skills-need-2026-3) — J/E.
@@ -320,7 +320,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 261. [Sankar congressional biography](https://www.congress.gov/118/meeting/house/117651/witnesses/HHRG-118-AS00-Bio-SankarS-20240916.pdf) — P. Employee #13; envisaged the FDE role.
 262. [Stratechery Sankar interview excerpt](https://www.machinebrief.com/news/an-interview-with-palantir-cto-shyam-sankar-about-the-ai-rel-l824) — E. 29 Oct 2026. Secondary excerpt. Prefer the live Stratechery interview.
 263. [IBM Systems Journal: Worldwide systems engineering](https://www.mirrorservice.org/sites/www.bitsavers.org/pdf/ibm/IBM_Systems_Journal/243/ibmsj2403a4C.pdf) — P. 1985. Systems engineering created 5 Dec 1960; CICS and JES2 field origins. Bitsavers blocked automated fetch; Kent mirror used.
-264. [Singapore MOM SOL employer guide](https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook-upcoming.pdf) — P. Forward Deployed Engineer on the 2027 shortage list.
+264. [Singapore MOM SOL employer guide](https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook-upcoming.pdf) — P. Forward Deployed Engineer as infocomm occupation 21; applies from 1 Jan 2027.
 265. [Infosys 6,000 frontier engineers](https://www.moneycontrol.com/news/business/information-technology/infosys-to-hire-6-000-forward-deployed-engineers-over-the-next-few-years-ceo-parekh-13982062.html) — J.
 266. [TCS FDE workforce plan](https://indianexpress.com/article/technology/artificial-intelligence/indias-tata-consultancy-services-plans-up-to-8900-ai-deployment-engineers-seeks-ai-acquisitions-10783755/) — J.
 267. [AIM: Indian IT FDE scramble](https://analyticsindiamag.com/it-services/inside-indian-its-scramble-to-build-an-army-of-forward-deployed-engineers) — J. Xpheno talent-pool estimate.
@@ -336,11 +336,11 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 277. [EY Assurance FDEs](https://www.ey.com/en_us/newsroom/2026/11/ey-us-introduces-assurance-forward-deployed-engineers) — P. 19 Nov 2026.
 278. [Palantir Q3 2026 results](https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth-of-148-YY/) — P. U.S. commercial revenue surpassed U.S. government.
 279. [CNBC, 11 Dec 2026, Indeed 6,940% and UK Draup estimates](https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html) — J/D.
-280. [WSJ elite FDE pay](https://www.wsj.com/cio-journal/demand-for-forward-deployed-engineers-is-leading-to-1-5-million-paychecks-c1cd713a) — J. 3 Nov 2026. Recruiter estimates; paywalled.
+280. [WSJ elite FDE pay](https://www.wsj.com/cio-journal/demand-for-forward-deployed-engineers-is-leading-to-1-5-million-paychecks-c1cd713a) — J. 3 Nov 2026. Belle Lin. Live article opened in a browser on 30 Dec 2026. Recruiter estimates for an elite slice.
 281. [MIIT notice encouraging FDE teams](https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_6fbc038bf15c445ab53b2a94a3f9d4e4.html) — P. China industrial policy.
 282. [Shanghai advanced-manufacturing plan mentioning FDE](https://www.shanghai.gov.cn/nw12344/20260109/3c4f820bca7b46cd878efcb121337bdd.html) — P.
 283. [LinkedIn Labor Market Report, January 2026](https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:915e9071-e290-4924-a49b-54debb6823e5/original/as/linkedIn-labor-market-report-building-a-future-of-work-that-works-jan-2026.pdf) — D. “Forward-Deployed Engineer / PM” 9K jobs created; FDE 42× growth.
-284. [Reuters on LinkedIn FDE demand](https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/) — J. 26 Feb 2026.
+284. [Reuters on LinkedIn FDE demand](https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/) — J. Krystal Hu, 26 Feb 2026. Live article opened in a browser on 30 Dec 2026.
 285. [i2 v. Palantir complaint](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673/gov.uscourts.vaed.256673.1.0.pdf) — P. August 2010. Names Sankar Director of Forward Deployed Engineering.
 286. [Palantir answer, i2 case](https://storage.courtlistener.com/recap/gov.uscourts.vaed.256673.72.0.pdf) — P. October 2010. Sinensky FDE since about mid-2007.
 287. [DeployCo Northslope announcement](https://deploy.co/news/the-openai-deployment-company-to-acquire-northslope) — P. 8 July 2026. Tomoro described as recent acquisition; Northslope subject to closing.
@@ -355,7 +355,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 296. [Citi VP Forward Deployed Engineer](https://jobs.citi.com/job/new-york/vice-president-forward-deployed-engineer/287/104609916992) — P. Internal buyer-side posting.
 297. [NVIDIA internal Foundry FDE](https://jobs.nvidia.com/careers/job/893398512598) — P. Internal supply-chain FDE.
 298. [OpenAI FDE UAE](https://openai.com/careers/forward-deployed-engineer-uae-abu-dhabi-uae/) — P.
-299. [Foxglove FOI on NHS FDP theatre tool](https://www.foxglove.org.uk/2026/06/17/nhs-england-palantir-delivering-benefit-nhs/) — A. 17 Jun 2026. Trust-level procedure counts.
+299. [Foxglove FOI on NHS FDP Inpatient Care Coordination Solution](https://www.foxglove.org.uk/2026/06/17/nhs-england-palantir-delivering-benefit-nhs/) — A. 17 Jun 2026. 13 of 41 trusts delivered fewer operations. Not NAO’s later theatre-scheduling count.
 300. [OSR letter on FDP figures, 1 Dec 2026](https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/12/Letter_Ed_Humpherson_to_Rob_Thompson_communicating_changes_FDP_figures.pdf) — P. Benefits pages removed pending review.
 301. [POLITICO on Helsing HX-2 in Ukraine](https://www.politico.eu/article/ukrainian-battlefield-data-undercuts-germanys-big-drone-bet/) — J. German defense-ministry evaluation: 5 of 14 missions reached target.
 302. [Army War College Parameters on Scale Donovan](https://press.armywarcollege.edu/cgi/viewcontent.cgi?article=3365&context=parameters) — A. 2025. May 2025 war-game findings.
@@ -405,7 +405,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 346. [Microsoft Principal Software Engineer – FDE](https://microsoft.eightfold.ai/careers/job/1970393556939571) — P. Posted 30 Nov 2026. U.S. $142,800–$274,800.
 347. [Snowflake Staff FDE, Frontier Engineering](https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7) — P. $236,000–$339,250.
 348. [Business Insider Indeed FDE index](https://www.businessinsider.com/forward-deployed-engineer-jobs-in-demand-2026-5) — J/D. 16 May 2026. Later corrected: figures are indexed values.
-349. [NYT: Help Wanted, Forward-Deployed Humans](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html) — J. 30 Aug 2026. Live page still paywalls. Later grafs read on the Seattle Times reprint.
+349. [NYT: Help Wanted, Forward-Deployed Humans](https://www.nytimes.com/2026/08/30/business/forward-deployed-ai.html) — J. 30 Aug 2026. Live browser reopen shows the opening through Bloom “it sounds cool,” then paywalls. Later grafs read on the Seattle Times reprint.
 350. [People Matters: India FDE postings 19-fold](https://www.peoplematters.in/news/workforce-planning/demand-for-forward-deployed-engineers-jumps-19-fold-in-india-report-52770) — J/D. 15 Oct 2026.
 351. [Indian Express: India FDE surge and pay](https://indianexpress.com/article/education/india-1807-percent-surge-forward-deployed-engineer-jobs-salary-trends-manager-levels-courses-best-cities-indeed-survey-10919861/) — J. 15 Oct 2026. Indeed sample too small; Glassdoor India ₹12 lakh, n=28.
 352. [Cognizant Gemini Frontier Capability Group](https://news.cognizant.com/2026-10-19-Cognizant-and-Google-Cloud-Expand-Alliance-to-Accelerate-Agentic-Enterprise-Transformation) — P. 19 Oct 2026. More than 18,000 dedicated associates, not an FDE census.
@@ -491,12 +491,12 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 432. [Accenture Microsoft FDE practice](https://newsroom.accenture.com/news/2026/accenture-launches-microsoft-forward-deployed-engineering-practice-to-help-organizations-scale-ai-across-the-enterprise) — P. 18 Mar 2026.
 433. [Iliadis and Acker, The Information Society, 2022](https://www.tandfonline.com/doi/full/10.1080/01972243.2022.2100851) — A. Palantir FDEs on-premises; SaaS label blurred.
 434. [Kim and Hwang, SSRN 6374660](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6374660) — A. Preprint. 2006 origin and 800% posting claims are disputed.
-435. [Siddiqui, SSRN 7472198](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7472198) — A. Preprint. Claims no prior formal definition; Kim and Hwang posted earlier. Author discloses Claude assistance.
-436. [Zhou et al., ECNU journal, 2026](https://xblk.ecnu.edu.cn/EN/10.3969/j.issn.1000-5641.2026.05.017) — A. Ontology and FDE co-evolution. English abstract confirmed.
+435. [Muhammad Faisal Laiq Siddiqui, SSRN 7472198](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7472198) — A. Preprint. Claims no prior formal definition; Kim and Hwang posted earlier. Author discloses Claude assistance. Fuller definition recovered 30 Dec 2026. Not Amaan Ul Haq Siddiqui.
+436. [Zhou et al., ECNU journal, 2026](https://xblk.ecnu.edu.cn/EN/10.3969/j.issn.1000-5641.2026.05.017) — A. Ontology and FDE co-evolution. Chinese abstract recovered from the 2026 issue 5 TOC. Full PDF not retrieved.
 437. [Brayne, Logic excerpt](https://logicmag.io/commons/enter-the-dragnet/) — A/B. LAPD meeting with a Palantir “forward-deployed” engineer, 2013.
 438. [Ding and Zhan, EMNLP 2026 Industry](https://aclanthology.org/2026.emnlp-industry.52/) — A. Agents as FDEs; “trains but doesn’t learn.”
 439. [Liu et al., arXiv 2611.03551](https://arxiv.org/abs/2611.03551) — A. One text-to-SQL engagement. None matched the human FDE shipped system.
-440. [FDE-Bench, arXiv 2610.14539](https://arxiv.org/abs/2610.14539) — A. 49 cases; highest DSR 6.12%. arXiv v4 says Accepted at ICLR 2027. Live OpenReview still blocked; acceptance also appears on OpenReview mirrors.
+440. [FDE-Bench, arXiv 2610.14539](https://arxiv.org/abs/2610.14539) — A. 49 cases; highest DSR 6.12%. arXiv v4 says Accepted at ICLR 2027. Live OpenReview still blocked. potentialpaper still reports Accept. acceptodds, reopened 30 Dec 2026, headlines Under review.
 441. [FDE-Gym, arXiv 2610.22350](https://arxiv.org/abs/2610.22350) — A. 95 tasks; best mean score 0.56.
 442. [Egbert and Ulbricht, ICS, 2024](https://doi.org/10.1080/1369118X.2024.2442394) — A. Palantir SaaS label questioned because FDEs go on site.
 443. [Gundhus and Wathne, ICS, 2024](https://doi.org/10.1080/1369118X.2024.2325533) — A. Norway Omnia failure. Paper does not use the FDE title.
@@ -557,7 +557,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 498. [Forrester RES197133 summary](https://www.forrester.com/report/forward-deployed-engineers-use-provider-embedded-builders-to-improve-outcomes/RES197133) — A. 22 Jun 2026.
 499. [Dharmadhikari GitHub PDF](https://github.com/advait27/AI-Research) — preprint. DOI on PDF: 10.5281/zenodo.22813634.
 500. [thefdebook December 2026 job snapshot](https://thefdebook.com/blog/fde-job-market-december-2026.html) — S/D. 1,412 roles; Greenhouse/Lever/Ashby only.
-501. [Anti Job Board FDE, 30 Dec 2026](https://www.theantijobboard.com/startups/jobs/forward-deployed-engineer) — S/D. 1,183 startup roles.
+501. [Anti Job Board FDE, 30 Dec 2026](https://www.theantijobboard.com/startups/jobs/forward-deployed-engineer) — S/D. Later same-day reopen: 1,184 startup roles. Earlier same-day pass: 1,183.
 502. [Disney FDE, 10 Dec 2026](https://www.disneycareers.com/en/job/glendale/forward-deployed-engineer/391/104435077584) — P. Internal Glendale seat; $119,200–$159,800.
 503. [EPIC ICE FOIA Palantir FDE mention](https://epic.org/wp-content/uploads/foia/dhs/ice/palantir-databases/EPIC-17-08-14-ICE-FOIA-20180821-6thInterim-Production-pt4.pdf) — P. JOFOC: coordinate with Palantir FDEs.
 504. [Lenny / Jack Gaul, 6 Dec 2026](https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role) — E. Serval deployed engineering.
@@ -571,7 +571,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 512. [AWS Partner FDE pathways, 1 Oct 2026](https://aws.amazon.com/blogs/apn/new-fde-pathways-for-aws-partners-get-ready-for-production-agentic-ai-delivery/) — P. FDE Validated / Advanced.
 513. [Channel Dive: Anthropic, AWS step up FDE push](https://www.channeldive.com/news/anthropic-aws-forward-deployed-engineer-certifications/832157/) — J. 5 Oct 2026. Gartner ~2,000 estimate.
 514. [DHS FOIA Coast Guard Palantir SOW](https://www.dhs.gov/sites/default/files/2022-05/2020-hqfo-00934_-_records.pdf) — P. FDE and Deployment Strategist staffing rows.
-515. [Palantir FY2021 10-K](https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm) — P. Repeats S-1 FDE sentence.
+515. [Palantir FY2020 10-K](https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm) — P. Year ended 31 Dec 2020. Repeats S-1 FDE sentence. This URL is not the FY2021 10-K.
 516. [Liu and Liu, FDE as a project role](https://doi.org/10.5281/zenodo.24430519) — preprint. 25 Nov 2026.
 517. [Liu and Liu, organising AI-enabled project delivery](https://doi.org/10.5281/zenodo.25256174) — preprint. 15 Dec 2026.
 518. [Aiven FDE, AI, 30 Dec 2026](https://careers.atomico.com/companies/aiven/jobs/104316564-forward-deployed-engineer-ai) — P. GTM Solutions Architecture seat.
@@ -621,7 +621,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 562. [Citi Senior Forward Deployed AI Engineer](https://citi.eightfold.ai/careers/job/859038455859) — P. Internal.
 563. [Target Principal Engineer, FDE and AI Builder Experience](https://corporate.target.com/jobs/w54/23/principal-engineer-ai-platform-forward-deployed-engineering-and-ai-builder-experience-remote-el) — P. Internal.
 564. [Stripe Forward Deployed AI Accelerator, Marketing](https://stripe.com/jobs/search?gh_jid=8395851) — P. Internal enablement seat.
-565. [Kernavique December 2026 FDE market report](https://kernavique.com/forward-deployed-engineer-market-report/2026-12) — S/D. Last reading 29 Dec 2026: 269 U.S. title-matched postings at 63 employers.
+565. [Kernavique December 2026 FDE market report](https://kernavique.com/forward-deployed-engineer-market-report/2026-12) — S/D. Last reading 30 Dec 2026: 272 U.S. title-matched postings at 63 employers.
 566. [The Trade Desk Sr Forward Deployed Engineer](https://careers.thetradedesk.com/jobs/5297279007/sr-forward-deployed-engineer) — P. Internal AI enablement; $124,900–$228,900.
 567. [Fin Principal FDE, San Francisco](https://job-boards.greenhouse.io/intercom/jobs/8518028) — P. Fin, now part of Salesforce; $322,000–$357,800.
 568. [Fin Senior FDE, San Francisco](https://job-boards.greenhouse.io/intercom/jobs/8333690) — P. Coding side-by-side; $180,000–$237,000.
@@ -679,13 +679,13 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 620. [Niles Lawrence, FDE is not professional services](https://nileslawrence.substack.com/p/building-the-delta-fde-is-not-professional) — E. 4 Jan 2026.
 621. [Apoorv Agrawal, Palantir founder foundry](https://tailwinds.substack.com/p/palantir-the-founder-foundry) — E. 16 Oct 2024.
 622. [Amandeep Khurana, Anthropic FDE](https://productschool.com/resources/product-podcast/amandeep-khurana-anthropic-building-and-selling) — E. 2 Sep 2026.
-623. [Anthropic FDE agent playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) — P. 7 Dec 2026.
-624. [Anthropic FDE infrastructure note](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build) — P. 14 Dec 2026. 14 of 15 FDEs.
+623. [Anthropic FDE agent playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) — P. Article metadata 7 Dec 2026. Collection card 14 Dec 2026.
+624. [Anthropic FDE infrastructure note](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build) — P. Article metadata 14 Dec 2026. Collection card 13 Nov 2026. 14 of 15 FDEs.
 625. [Anthropic code modernization note](https://claude.com/resources/articles/how-to-prepare-for-ai-driven-code-modernization-projects) — P. 23 Sep 2026.
 626. [Towards AI / Eoin Boylan](https://towardsai.com/p/machine-learning/tai-228-ai-roi-beyond-labs-revenue-our-interview-with-openais-eoin-boylan) — J. 30 Oct 2026. Reported speech.
 627. [Issei Nakamura, Google Cloud Japan FDE](https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff) — E. 23 Dec 2026.
 628. [Mohamed F. Ahmed, leave-behind principle](https://mohamedfahmed.com/field-notes/the-leave-behind-principle/) — E. 13 Jul 2026.
-629. [Amaan Ul Haq Siddiqui, what transfers](https://amaanx86.github.io/blog/forward-deployed-engineer-what-transfers/) — E. 31 Oct 2026.
+629. [Amaan Ul Haq Siddiqui, what transfers](https://amaanx86.github.io/blog/forward-deployed-engineer-what-transfers/) — E. 31 Oct 2026. Not the SSRN 7472198 author.
 630. [Kevin Shatzkamer, transformation capacity](https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production/) — P/E. 17 Dec 2026.
 631. [Molly Nagamuthu, Databricks regulated patterns](https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries) — P/E. 19 Nov 2026.
 632. [Malik Ismail, Glean FDE](https://www.fdehub.org/p/define-the-problem-not-the-build) — E. 1 Dec 2026.
@@ -710,7 +710,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 651. [DXC–Anthropic alliance](https://dxc.com/newsroom/06112026-dxc-and-anthropic-announce-multi-year-global-alliance-to-bring-ai-into-mission-critical-enterprise-systems) — P. Tens of thousands plan.
 652. [DXC Q1 FY27 transcript](https://stockanalysis.com/stocks/dxc/transcripts/662733-q1-2027/) — P. First 86 trained.
 653. [DXC Q2 FY27 transcript](https://stockanalysis.com/stocks/dxc/transcripts/720316-q2-2027/) — P. 5,700 certifications; 500+ bootcamp; 86 not updated.
-654. [TCS Q2 FY27 transcript](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208%2C%202026.pdf) — P. 21 FDEs on executions.
+654. [TCS Q2 FY27 transcript](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208%2C%202026.pdf) — P. Official PDF: 21 Forward-Deployment Engineers on executions. StockAnalysis writes execution. Not established as a company-wide bench.
 655. [EPAM Frontier AI service](https://investors.epam.com/news/news-details/2026/EPAM-Unveils-New-Frontier-AI-Service-Bridging-the-Enterprise-Intelligence-Gap-for-GenAI-and-Autonomous-Agents/default.aspx) — P. 5 Oct 2026. 3,000+ OpenAI-certified FDEs.
 656. [Kyndryl Human Systems Architect](https://www.kyndryl.com/us/en/about-us/news/2026/04/agentic-ai-human-systems-architect) — P. FDE + HSA + SME triad.
 657. [Thoughtworks 3/3/3](https://www.thoughtworks.com/how-we-work/methods/3-3-3) — P. Client owns code and IP.
@@ -718,7 +718,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 659. [NTT DATA Japan FDE / Data Enablement Suite](https://mob.nttdata.com/jirei-1.html) — P. 15 at end-Sep 2026; target ~100.
 660. [Samsung SDS Real Summit 2026](https://www.samsungsds.com/en/news/1295412_5252.html) — P. ~200 FDEs by year-end target.
 661. [iSoftStone IR record, Oct 2026](http://static.cninfo.com.cn/finalpage/2026-10-22/1225616592.PDF) — P. 100+ FDE engineers; 1,000 AI developers.
-662. [NAO: digital patient records and NHS productivity](https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records-but-barriers-remain/) — P. 11 Dec 2026. FDP £570m vs £163m; 40 vs 89 trusts.
+662. [NAO: digital patient records and NHS productivity](https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records-but-barriers-remain/) — P. 11 Dec 2026. FDP £570m vs £163m; 40 vs 89 trusts. Attribution wording is in the [full report](https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf).
 663. [NHS England FDP contract explainer](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/contract-explainer/) — P. Extension to March 2029; IP and lock-in terms.
 664. [Science and Technology Committee: Palantir “unacceptable point of weakness”](https://committees.parliament.uk/committee/135/science-and-technology-committee-commons/news/214048/mps-warn-that-palantirs-increasing-presence-in-the-uk-public-sector-is-an-unacceptable-point-of-weakness/) — P. 3 Jun 2026.
 665. [Health and Social Care Committee: drop Palantir FDP](https://committees.parliament.uk/committee/81/health-and-social-care-committee/news/214760/drop-palantirs-federated-data-platform-and-look-for-alternative-mps-tell-health-minister/) — P. 9 Jul 2026.
@@ -780,7 +780,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 721. [Google Cloud FDE IV, GenAI](https://www.google.com/about/careers/applications/jobs/results/129988979490464454-forward-deployed-engineer-iv-genai-google-cloud) — P. Embedded builder; product feedback.
 722. [UT Austin McCombs MSBTAI](https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-technology-and-artificial-intelligence/admissions/why-msbtai/) — P. Lists AI FDE as a career path.
 723. [Indeed U.S. FDE salaries](https://www.indeed.com/career/forward-deployed-engineer/salaries) — D. 21 Dec 2026. Average base $177,405; 3.5k posting salaries.
-724. [Glassdoor U.S. FDE salaries](https://www.glassdoor.com/Salaries/forward-deployed-engineer-salary-SRCH_KO0,25.htm) — D. 8 Oct 2026 snapshot. Median total pay $141,000; n=701. Live fetch blocked on 30 Dec 2026.
+724. [Glassdoor U.S. FDE salaries](https://www.glassdoor.com/Salaries/us-forward-deployed-engineer-salary-SRCH_IL.0,2_IN1_KO3,28.htm) — D. Browser reopen 30 Dec 2026: FAQ average US$140,616; n=702; FAQ as of Dec 2026. Earlier rounding used $141,000.
 725. [Comprehensive.io FDE postings](https://app.comprehensive.io/benchmarking/postings?title=Forward+Deployed+Engineer) — D. Dec 2026. Median disclosed range $153,950–$211,728. Page prints both 770 postings and 141 data points.
 726. [Pave August 2026 FDE benchmark](https://www.pave.com/blog-posts/august-market-data-release-forward-deployed-engineering) — D. FDE becomes a catalog job family. No public dollar median.
 727. [Pave, FDE on the rise, 7 Nov 2025](https://www.pave.com/blog-posts/forward-deployed-engineer-on-the-rise) — D. Preview: −9.2% vs SWE Generalist.
@@ -796,7 +796,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 737. [Job Bank NOC 21231](https://www.jobbank.gc.ca/marketreport/wages-occupation/5482/ca) — D. Adjacent software wage. Median $57.69/hour.
 738. [MOM Occupational Wage 2025](https://stats.mom.gov.sg/publications/statistical-tables-occupational-wages-2025/) — D. Software developer, not FDE.
 739. [Levels.fyi UK FDE markdown](https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer/locations/united-kingdom.md) — D. Median TC £144,733; n=38.
-740. [Indeed UK FDE salaries](https://www.indeed.co.uk/career/forward-deployed-engineer/salaries) — D. 20 Dec 2026. Average £107,393; n=269.
+740. [Indeed UK FDE salaries](https://www.indeed.co.uk/career/forward-deployed-engineer/salaries) — D. Later live 30 Dec 2026: average £107,577; n=270; updated 20 Dec 2026. Earlier same-day readings disagreed.
 741. [Anthropic FDE London](https://job-boards.greenhouse.io/anthropic/jobs/5423029008) — P. £225,000–£255,000.
 742. [Cohere FDE Infrastructure Specialist Canada](https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a) — P. CA$175,000–CA$385,000.
 743. [Justworks Senior FDE Toronto](https://boards.greenhouse.io/justworks/jobs/8289444) — P. CA$167,500–CA$235,000. Internal enablement.
@@ -853,12 +853,12 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 794. [Camera and Campbell, Quantum Safe FDE](https://doi.org/10.5281/zenodo.22819220) — A. Position paper v1.17, 17 Sep 2026. Hypothesis, not measured results.
 795. [Muralikrishnan, SDLC, AI, FDE and Frontier AI](https://doi.org/10.21275/mr26829210001) — A. IJSR 15(8), Aug 2026, pp. 2072–2074. Opinion article.
 796. [Sankaranarayanan, Beyond Offshore Delivery](https://doi.org/10.34218/ijitmis_17_06_004) — A. IJITMIS 17(6), 25 Dec 2026. 312-to-200-hour figure is assumed.
-797. [Satyanarayana, Complete FDE Pipeline](https://doi.org/10.70153/ijcmi/2026.18108) — A. IJCMI vendor-pipeline article.
+797. [Satyanarayana, Complete FDE Pipeline](https://doi.org/10.70153/ijcmi/2026.18108) — A. IJCMI 18(1), July 2026, pp. 202600180080–202600180087. Vendor-pipeline article.
 798. [Ding et al. FDE-Bench, arXiv 2609.27571](https://arxiv.org/abs/2609.27571) — A. 136 configuration tasks. Name collision with Baidu FDE-Bench.
 799. [Sakhinana and Runkana, arXiv 2608.29615](https://arxiv.org/abs/2608.29615) — A. Agent MLOps framework. Not a human-occupation study.
 800. [Wolfe, Choe, and Kidd, arXiv 2509.02853](https://arxiv.org/abs/2509.02853) — A. Palantir FDE as collaborative-intelligence case. Repeats MIT 95%. Cutler/Dickson citation unverified.
 801. [Costa, The Deployment Wall, arXiv 2607.29089](https://arxiv.org/abs/2607.29089) — A. Adjacent deployment diagnosis. Repeats MIT 95%.
-802. [Canale, The Last Human Gate, arXiv 2609.29345](https://arxiv.org/abs/2609.29345) — A. Governance-automation architecture. 80% FTE reduction is a target.
+802. [Canale, The Last Human Gate, arXiv 2609.29345](https://arxiv.org/abs/2609.29345) — A. Governance-automation architecture. 80% FTE reduction is a target. “The job title itself does not establish an advantage.”
 803. [Santos, Forward Deployed Agents](https://doi.org/10.47363/jaicc/ai-datax2026(5)5) — A. AI-DataX 2026 abstract. Agents doing embedded work.
 804. [Sarazin, causal analysis for FDE](https://doi.org/10.58079/15vfh) — A. Hypotheses post, 13 Mar 2026. Page states Claude Sonnet 4.6 generated the article.
 805. [EPIC ICE FOIA FALCON SOO PDF](https://epic.org/wp-content/uploads/foia/dhs/ice/palantir-databases/EPIC-17-08-14-ICE-FOIA-20180821-6thInterim-Production-pt3.pdf) — P. Same FDE coordination sentence; Secret clearance; JTF-I HQ.
@@ -889,7 +889,7 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 830. [AI Engineer / Cognition FDE](https://ai.engineer/talks/RVxym6mmIns-forward-deployed-engineering-is-done-at-cognition) — E. Official recap. Map Devin to customer problems.
 831. [AI Engineer / Varick FDE tools](https://ai.engineer/talks/l0FLhNqBOic-ai-tools-forward-deployed-engineering) — E. Official recap. Map failure paths.
 832. [Latent Space / Ode, 4 Dec 2026](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/) — E. Ode says AI engineer; FDE can mean solutions architect.
-833. [Latent Space / Legora, 2 Nov 2026](https://latent.space/p/building_legal_agents_when_you_can_t_see_the_data_-_jacob_lauritzen_cto_of_legora/) — E. Chapter on Legora FDEs. Transcript not opened.
+833. [Latent Space / Legora, 2 Nov 2026](https://latent.space/p/building_legal_agents_when_you_can_t_see_the_data_-_jacob_lauritzen_cto_of_legora/) — E. Chapter on Legora FDEs. Written recap recovered 30 Dec 2026.
 834. [Latent Space / YC Friedman, 21 Dec 2026](https://latent.space/p/yc-ai/) — E. Tagged Forward Deployed; not an FDE how-to.
 835. [Sequoia / Peregrine transcript](https://sequoiacap.com/podcast/making-cities-awesome-peregrine%E2%80%99s-nick-noone-ben-rudolph) — E. Customer’s win; own the customer’s problem.
 836. [CRN / Ramaswamy, 4 Jun 2025](https://www.crn.com/news/ai/2025/snowflake-ceo-ramaswamy-says-zero-chance-ai-agent-era-sis-look-the-same) — J. Snowflake experimenting with FDEs.
@@ -907,9 +907,9 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 848. [Hamel Husain status JSON Wayback, 7 Dec 2026](https://web.archive.org/web/20261207184238id_/https://twitter.com/HamelHusain/status/2130010111536185541) — E. Original post text and timestamp.
 849. [Deloitte WSJ CIO FDE piece Wayback, 4 Oct 2026](https://web.archive.org/web/20261004111528id_/https://deloitte.wsj.com/cio/forward-deployed-engineering-bridging-the-ai-execution-gap-3d54aacc) — A. Sponsored content; WSJ news department not involved.
 850. [SCMP China FDE pay Wayback, 26 Oct 2026](https://web.archive.org/web/20261026013350id_/https://www.scmp.com/tech/tech-trends/article/3371925/chinas-tech-giants-are-paying-1-million-yuan-new-kind-ai-engineer) — J. Maimai +1,523%; ByteDance 35,000–65,000 yuan/month.
-851. [MarketWatch copycats Wayback, 4 Apr 2026](https://web.archive.org/web/20260404163352id_/https://www.marketwatch.com/story/palantir-pioneered-the-hottest-job-in-tech-its-legions-of-copycats-may-not-succeed-bdd581e3) — J. Body JSON includes Mabrey, McCardel, Cramer, Luria quotes.
-852. [FDE-Bench OpenReview mirror, potentialpaper](https://potentialpaper.com/s/47574) — S. Reports Accept, 17 Dec 2026. Live OpenReview blocked.
-853. [FDE-Bench OpenReview mirror, acceptodds](https://acceptodds.com/papers/iclr2027-39301) — S. Same acceptance record.
+851. [MarketWatch copycats Wayback, 4 Apr 2026](https://web.archive.org/web/20260404163352id_/https://www.marketwatch.com/story/palantir-pioneered-the-hottest-job-in-tech-its-legions-of-copycats-may-not-succeed-bdd581e3) — J. Earlier pass used this capture. On 30 Dec 2026 the later quotes were re-read from live MarketWatch page JSON.
+852. [FDE-Bench OpenReview mirror, potentialpaper](https://potentialpaper.com/s/47574) — S. Still reports Accept, 17 Dec 2026. Live OpenReview blocked.
+853. [FDE-Bench OpenReview mirror, acceptodds](https://acceptodds.com/papers/iclr2027-39301) — S. Reopened 30 Dec 2026: headline Under review. Reviews and AC poster recommendation still on the page.
 854. [IEEE Annals TOC, Jan–Mar 2024](https://www.computer.org/csdl/magazine/an/2024/01) — A. Cortada customer-engineering manuals, pp. 48–58. Full article not opened.
 855. [FT Chinese: OpenAI DeployCo talks, 22 Apr 2026](https://www.ftchinese.com/interactive/262766) — J. Readable lede: up to $1.5bn; first $500m; $10bn valuation. Remainder paywalled.
 856. [Fast Company: AI companies are banking on this job title](https://www.fastcompany.com/91615945/ai-companies-are-banking-on-this-job-title) — J. 30 Sep 2026. Eley on MTS and military-inspired FDE titles. Not the AMR paper.
@@ -932,8 +932,483 @@ Quality labels: **P** primary / first-party; **J** journalism; **E** practitione
 873. [Gramatikov hardcover ISBN 9798180334640](https://www.isbnsearch.org/isbn/9798180334640) — P. Independently published, 6 Jun 2026.
 874. [Niazi ISBN 9798150318601](https://www.isbnsearch.org/isbn/9798150318601) — P. *Two Rooms*, 2026.
 875. [Odasnac ISBN 9798147294352](https://www.isbnsearch.org/isbn/9798147294352) — P. Different handbook from Vaughan’s Leanpub title.
+876. [CSIA FDE competency-standard consultation notice, 22 Dec 2026](https://www.csia.org.cn/content/6584.html) — P. Draft for comment; comments due 22 Jan 2027.
+877. [CSIA draft PDF, T/SIA 074-2027](https://www.csia.org.cn/files/2026/12/571971c6f9ea40fba1aa278710b01ed3.pdf) — P. Group-standard draft. Cover year disagrees with the September 2026 co-drafter call’s T/SIA 074—2026 proposal.
+878. [CSTP consultation notice, 23 Dec 2026](https://www.cstpchina.cn/View.aspx?id=443) — P. Same CSIA draft.
+879. [CSTP expert-review notice, 21 Dec 2026](https://www.cstpchina.cn/View.aspx?id=442) — P. Review held 15 Dec 2026.
+880. [CSIA Hangzhou FDE camp, 10 Dec 2026](https://www.csia.org.cn/content/6574.html) — P. Paid camp; ¥6,980; dual certificates. Not the group standard.
+881. [Zhejiang Daily, 20 Dec 2026](https://zjrb.zjol.com.cn/html/2026-12/20/content_3955603.htm?div=-1) — J. Zhejiang trial FDE talent standard.
+882. [The Paper, 20 Dec 2026](https://www.thepaper.cn/newsDetail_forward_34749576) — J. Same Zhejiang standard.
+883. [Hangzhou.com, 21 Dec 2026](https://ori.hangzhou.com.cn/ornews/content/2026-12/21/content_9440541.htm) — J. Same Zhejiang standard.
+884. [浙企AI+ FDE training platform](https://fde.zheqiai.com/) — P. Provincial industry FDE training. Not a national qualification.
+885. [FAA FAALC sources sought 6973GH-26-R-Data](https://sam.gov/workspace/contract/opp/a482a2d76f194b278ab5bc7fdfded26d/view) — P. Official FDE Model language, 21 Jan 2026.
+886. [FAA FAALC single-source justification 6973GH-26-J-data](https://sam.gov/workspace/contract/opp/6a09feebd8034839b4e36046aa406bbb/view) — P. Palantir Foundry award language; FDE noun not repeated.
+887. [Deloitte v. Niyazov complaint](https://storage.courtlistener.com/recap/gov.uscourts.nysd.677437/gov.uscourts.nysd.677437.1.0.pdf) — P. Allegations about a Deloitte FDE-function lead.
+888. [Deloitte v. Niyazov docket](https://www.courtlistener.com/docket/75126774/deloitte-services-lp-v-niyazov/) — P. S.D.N.Y. 1:26-cv-10041.
+889. [Deloitte v. Niyazov order, 3 Dec 2026](https://storage.courtlistener.com/recap/gov.uscourts.nysd.677437/gov.uscourts.nysd.677437.45.0.pdf) — P. Preliminary injunction denied.
+890. [Fusemachines 10-K, FY2025](https://www.sec.gov/Archives/edgar/data/2033383/000149315226013285/form10-k.htm) — P. Services delivered by FDEs on AI Studio.
+891. [Rackspace 8-K exhibit, 9 Jul 2026](https://www.sec.gov/Archives/edgar/data/1810019/000181001926000078/ex991-pressrelease.htm) — P. ~400 Palantir certifications; 94% quote-cycle claim.
+892. [Rackspace–Palantir joint release, 9 Jul 2026](https://ir.rackspace.com/news-releases/news-release-details/rackspace-technology-launches-operating-framework-palantir/) — P. Certified FDEs; unnamed solar-tracker case.
+893. [Ruanyun exhibit 99.1, 23 Sep 2026](https://www.sec.gov/Archives/edgar/data/1873454/000173112226001381/e7992_ex99-1.htm) — P. Ningxia archive FDE implementation; no metric.
+894. [Scienjoy exhibit 99.1, 26 Oct 2026](https://www.sec.gov/Archives/edgar/data/1753673/000121390026112296/ea030947001ex99-1.htm) — P. FDE solutions language; no metric.
+895. [Tampa General Analytics FDSE 2](https://tgh.taleo.net/careersection/ex/jobdetail.ftl?job=687356) — P. Internal hospital FDE seat, posted 17 Dec 2026.
+896. [Google Cloud Spanish/English FDE, LATAM](https://www.google.com/about/careers/applications/jobs/results/80148188538774214-forward-deployed-engineer-generative-ai-google-cloud-spanish-english) — P. GTM placement; Mexico citizenship rule.
+897. [Cognition FDE LATAM, Mexico City](https://jobs.ashbyhq.com/Cognition/09fa3cff-f57d-41dd-a56b-cb323c927ce6) — P. Titled FDE; body says Deployed Engineers.
+898. [Workwize LATAM FDE](https://job-boards.greenhouse.io/workwize/jobs/5042891101) — P. Integration FDE; not an ML research role.
+899. [TAÏGA Middle East FDE](https://www.taiga-technologies.com/careers/forward-deployed-engineer-middle-east) — P. Qatar/UAE; English and Arabic.
+900. [O*NET keyword search, FDE](https://www.onetonline.org/find/quick?s=forward+deployed+engineer) — P. No FDE occupation. First hits: Command and Control Center Officers, Freight Forwarders, Infantry. 15-1252.00 appears later. 30 Dec 2026.
+901. [ESCO API occupation search, FDE](https://ec.europa.eu/esco/api/search?text=forward%20deployed%20engineer&language=en&type=occupation&limit=10) — P. No FDE occupation; 30 Dec 2026.
+902. [ONS SOC 2020 coding index, Version 14](https://www.ons.gov.uk/file?uri=%2Fmethodology%2Fclassificationsandstandards%2Fstandardoccupationalclassificationsoc%2Fsoc2020%2Fsoc2020volume2codingrulesandconventions%2Fsoc2020volume2thecodingindexexcel20260827v3.xlsx) — P. No “forward deployed” title in the downloaded index.
+903. [newroles.ai FDE page, 30 Dec 2026](https://newroles.ai/roles/forward-deployed-engineer) — S/D. 763 postings at 274 companies; title absent from O*NET/ESCO/SOC.
+904. [证券日报, 23 Dec 2026](http://www.zqrb.cn/gscy/gongsi/2026-12-23/A1798013427034.html) — J. CSIA review-draft role types and grades.
+905. [神州信息 on AIIA/T 0356-2026](https://www.dcits.com/news-and-insights/content-269-7433-1.html) — P. Drafting participant. Organizational L1–L5 spec.
+906. [中国电子云 via Sina, 9 Nov 2026](https://www.sina.cn/news/detail/5363391766990360.html) — P. Same maturity-spec title; five domains, 20 items.
+907. [CAICT FDE practice-guide workshop, 4 Nov 2026](https://aihub.caict.ac.cn/docs/XhWXb55oe74c) — P. Guide still in drafting.
+908. [MIIT 531 mirror path](https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_0e15e841adaf44da8a6f8f9e43539d8b.html) — P. Same 智赋万企 notice as the SME-bureau URL.
+909. [每日经济新闻, 16 Sep 2026, Maimai 1,522.73%](https://www.nbd.com.cn/articles/2026-09-16/4583369.html) — J/D. January–July window; FDE/现场部署工程师 bucket.
+910. [China News / China Youth Daily, 2 Sep 2026](https://www.chinanews.com/sh/2026/09-02/10688635.shtml) — J. Maimai H1 21×; Wuhan 1,000-FDE plan.
+911. [每日经济新闻, 27 Dec 2026, Baidu FDE training](https://www.nbd.com.cn/articles/2026-12-27/4688513.html) — J. 2,000+ seats; 500+ certified; 10,000+ plan.
+912. [36Kr / 镜相工作室, 1 Dec 2026](https://www.36kr.com/p/4093179704219524) — J. Chinese FDE-washing critique.
+913. [Tomoro AI Ltd filing history, Companies House](https://find-and-update.company-information.service.gov.uk/company/15208678/filing-history) — P. Confirmation statement dated 12 Oct 2026: OpenAI Group PBC majority after Sep 2026 transfers.
+914. [Tomoro AI Ltd officers](https://find-and-update.company-information.service.gov.uk/company/15208678/officers) — P. Director change 1 Jul 2026.
+915. [Tomoro AI Ltd PSC](https://find-and-update.company-information.service.gov.uk/company/15208678/persons-with-significant-control) — P. Prior PSCs ceased 1 Jul 2026.
+916. [Northslope Technologies Limited filing history](https://find-and-update.company-information.service.gov.uk/company/16442878/filing-history) — P. Accounts note 8: U.S. parent acquired by The OpenAI Deployment Company in Sep 2026.
+917. [Google AI Outcome Customer Engineer, Singapore](https://www.google.com/about/careers/applications/jobs/results/136812014197449414-ai-outcome-customer-engineer-google-cloud) — P. Adjacent to FDE org; validates FDE requests.
+918. [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026/) — P. 1 Dec 2026. Joint FDE staffing claim.
+919. [Microsoft Frontier Tuning, 18 Nov 2026](https://devblogs.microsoft.com/microsoft365dev/frontier-tuning-opens-to-more-customers-with-new-tools-for-your-teams/) — P. Early preview worked with FDEs; later tools for customer makers.
+920. [OpenAI Deployment Company Ashby board](https://jobs.ashbyhq.com/openai-deployment-company) — P. 44 openings on 30 Dec 2026. Not a headcount.
+921. [Google Outcome Customer Engineer, AI](https://www.google.com/about/careers/applications/jobs/results/122202287803114182-outcome-customer-engineer-ai-google-cloud) — P. Adjacent GTM seat; validates FDE requests.
+922. [SAP Forward Deployed Senior AI Engineer, New York](https://careers.sap.com/job/New-York-Forward-Deployed-Senior-AI-Engineer-NY-10001/1453571533/) — P. Posted 30 Dec 2026. Travel 0–70%; $131,000–$271,600 combined.
+923. [IBM Think FDU model, 18 Jun 2026](https://www.ibm.com/think/insights/forward-deployed-units-ibm-consulting-field-model-scaling-ai-transformation) — P. Not billed by the hour; pay for outcomes.
+924. [Workday Q3 FY27 transcript, Motley Fool](https://www.fool.com/earnings/call-transcripts/2026/11/24/workday-wday-q3-2027-earnings-call-transcript/) — P/J. 50 core-engineering FDEs; AI-activation FDEs separate. Transcript writes FTE in places.
+925. [Workday Senior FDE, Data Cloud](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Senior-Forward-Deployed-Engineer--FDE----Developer-Platform_JR-0111490) — P. Up to 20% travel; $176,000–$264,000 Pleasanton.
+926. [Oracle AI Data Platform Innovation Service, 13 Nov 2026](https://blogs.oracle.com/ai-data-platform/ai-data-platform-innovation-service) — P. FDEs design, build, and operate; managed service levels.
+927. [Oracle HCM API, Principal FDE 354023](https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22354023%22,siteNumber=CX_45001) — P. HTML 404; API body live. Product and Research; $114,600–$234,600.
+928. [Microsoft Frontier Co-Engineering, UK G-Cloud](https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/717154275744560) — P. UK day rates; FDE capability named.
+929. [AWS FDE II, Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10630346/forward-deployed-engineer-forward-deployment-engineering) — P. 30–50% travel. Department string uses Deployment.
+930. [AWS FDE II, Model Customization and Optimization](https://www.amazon.jobs/en/jobs/10585967/forward-deployed-engineer-model-customization-and-optimization-aws-forward-deployed-engineering) — P. Up to 25% travel.
+931. [ServiceNow talent readiness, 1 Sep 2026](https://www.servicenow.com/workflow/hr/talent-readiness-your-new-workforce-strategy.html) — P. 100 internal FDE candidates from ~30,000 employees. Funnel, not headcount.
+932. [Baidu USA Forward Deployed Engineer Intern](https://job-boards.greenhouse.io/baidu/jobs/8197142) — P. Coding intern; distinct from Forward Deployment Engineer.
+933. [Salesforce FDE blog, 19 Nov 2025](https://www.salesforce.com/blog/forward-deployed-engineer/) — P. Still live 30 Dec 2026. Momentum free; paid FDE described as future.
+934. [Scale AI / Mayo Clinic, 15 Jul 2026](https://scale.com/blog/mayo-clinic-scale) — P. Eleven more minutes with each patient. Blog does not name FDE.
+935. [Adobe FDE Bangalore, CX Coworker](https://careers.adobe.com/us/en/job/R174269/Forward-Deployed-Engineer) — P. Category Sales; write and debug code through production.
+936. [Medeloop FDE](https://job-boards.greenhouse.io/medeloop/jobs/4434047009) — P. Customer cloud; FHIR; HIPAA; CISO walkthrough.
+937. [Cognite Forward Deployed AI Engineer](https://job-boards.greenhouse.io/cognite/jobs/5034372101) — P. Industrial/energy; 40–50% travel; value measured in production.
+938. [Sargent & Lundy FDE, SLC](https://sargentlundy.wd503.myworkdayjobs.com/en-US/SargentLundyCareers/job/Forward-Deployed-Engineer---SLC_JR-2026-31063) — P. Internal energy consulting; $70,510–$103,820.
+939. [FCCI Forward Deployed Engineer-AI](https://recruiting.ultipro.com/FCC1000FCCI/JobBoard/2c77d453-c919-41f8-8882-b2de7a1c068a/OpportunityDetail?opportunityId=e95e08c4-f599-4f9c-9b41-c19af8b64905) — P. Internal P&C; $118,864–$183,051.
+940. [Sixfold FDE](https://job-boards.greenhouse.io/sixfold/jobs/5234031008) — P. Carrier underwriting embed; $175,000–$225,000.
+941. [Catbird FDE](https://www.hicatbird.com/careers/forward-deployed-engineer) — P. Specialty insurance embed.
+942. [Re:Build FDSE, Manufacturing Systems](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4760353005) — P. Plant embed; MES/robotics.
+943. [OpenAI FDE, Legal, SF](https://jobs.ashbyhq.com/OpenAI/832094fd-4d89-4fe4-bc18-9ba88d347a18) — P. Software legal FDE; $185,000–$300,000.
+944. [OpenAI FDE, Life Sciences, SF](https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7) — P. Inspection readiness; $185,000–$300,000.
+945. [OpenAI FDE careers search](https://openai.com/careers/search/?team=forward-deployed-engineering) — P. 30 Dec 2026. Life Sciences, Legal, FS listed; Healthcare FDE title absent.
+946. [EvenUp Legal Engineer](https://jobs.ashbyhq.com/evenup/d1b54417-3c27-4dd6-8050-68429ddd394e) — P. Product Management; bar license; $160,000–$189,000.
+947. [LegalTech.ca, Harvey legal engineers, 22 Dec 2026](https://legaltech.ca/2026/12/22/harvey-and-the-rise-of-the-legal-engineer/) — J. “Over 300” legal engineers. Not a first-party census.
+948. [Business Insider, HSF Kramer, 19 Mar 2026](https://www.businessinsider.com/hsf-kramer-chief-ai-officer-ilona-logvinova-2026-3) — J. Forward-deployed legal engineers.
+949. [ABA Formal Opinion 512, 29 Jul 2024](https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/ABA-Formal-Opinion-512-2024-07-29.pdf) — P. Confidentiality and informed consent for GAI.
+950. [NAIC AI Model Bulletin adoption map, 3 Dec 2026](https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf) — P. 30 adopting jurisdictions.
+951. [Hippocratic payor readmission page](https://hippocraticai.com/ai-readmission-prevention-payor/) — P/D. 30% UHS claim; also 3pp line. No method.
+952. [Hippocratic OhioHealth pre-charting case study](https://hippocraticai.com/case-study-improving-pre-charting-for-medicare-wellness-visits-at-ohiohealth/) — P. Gated stub on 30 Dec 2026.
+953. [Becker’s, Nurse Co-Pilot, 16 Apr 2026](https://www.beckershospitalreview.com/healthcare-information-technology/agentic-ai-arrives-for-nursing-shifts-and-health-system-call-centers/) — J. 1–4 hours is a goal.
+954. [Accenture FDE Bengaluru ATCI-5714500](https://www.accenture.com/ph-en/careers/jobdetails?id=ATCI-5714500-S2064927_en) — P. Title FDE; body Oracle DBA.
+955. [Reflection AI FDE, Public Sector](https://jobs.ashbyhq.com/reflectionai/dea72756-5e23-4a04-813f-5af718605edb) — P. Air gap; TS/SCI preferred; EAR notice.
+956. [UnitedHealth / Optum FDE, Gurgaon](https://careers.unitedhealthgroup.com/job/gurgaon/forward-deployed-engineer-fde-remote/34088/105153472640) — P. Posted 28 Dec 2026. Client implementation.
+957. [HCA Healthcare FDE, Nashville](https://careers.hcahealthcare.com/jobs/18554657-forward-deployed-engineer) — P. Re-opened 30 Dec 2026. 10+ years; FHIR/HL7 preferred.
+958. [Microsoft Source, Apollo Hospitals, 17 Nov 2026](https://news.microsoft.com/source/features/digital-transformation/at-apollo-hospitals-clinicians-use-a-continuous-learning-ai-system-to-improve-patient-safety-reviews/) — P. Four FDEs; before/after hospital metrics.
+959. [Microsoft, platform approach to becoming Frontier, 27 Oct 2026](https://blogs.microsoft.com/blog/2026/10/27/the-platform-approach-to-becoming-frontier/) — P. Telstra 272,000 migrations; 95%+ accuracy.
+960. [Salesforce / Bouygues Telecom, 19 May 2026](https://www.salesforce.com/customer-stories/bouygues-telecom/agentic-service-faqs/) — P. Customer names FDEs; 95% accuracy.
+961. [Salesforce / Equinox, 11 Aug 2026](https://www.salesforce.com/customer-stories/equinox/building-agents/) — P. FDEs built NYC; PS did 10-week expansion.
+962. [Salesforce / Rocket Pro, 9 Sep 2026](https://www.salesforce.com/customer-stories/rocket-pro/agentic-outreach-prep/) — P. Four FDEs; prep-time metric expected.
+963. [Palantir / AmeriLife, 5 Nov 2026](https://investors.palantir.com/news-details/2026/AmeriLife-and-Palantir-Announce-Enterprise-Partnership-to-Bring-AI-Driven-Transformation-to-Insurance-and-Retirement-Distribution/) — P. Production at Crump; no number.
+964. [Palantir / Customers Bank, 15 Oct 2026](https://investors.palantir.com/news-details/2026/Customers-Bank-and-Palantir-Collaborate-to-Build-an-AI-Native-Future-for-Banking/) — P. Embedded engineers; deposit growth is bank context.
+965. [Palantir / GE Aerospace, 12 Mar 2026](https://investors.palantir.com/news-details/2026/GE-Aerospace-and-Palantir-Expand-Partnership-to-Transform-Military-Aircraft-Readiness-with-AI) — P. Qualitative readiness.
+966. [Palantir AIPCon 12, 10 Dec 2026](https://investors.palantir.com/news-details/2026/A-New-Surge-of-Customers-Deliver-Sovereign-AI-at-Palantir-AIPCon-12) — P. Named customers; FDE spotlights; no IR-page metrics.
+967. [Palantir Tampa General impact page](https://www.palantir.com/impact/tampa-general-hospital/) — P/D. 28% PACU hold time; 30% staffing ratio.
+968. [NIQ / DeployCo, 25 Aug 2026](http://investors.nielseniq.com/news/news-details/2026/NIQ-and-The-OpenAI-Deployment-Company-Collaborate-to-Bring-Consumer-Intelligence-into-Enterprise-Workflows/default.aspx) — P. Collaboration; NIQ FDE named for ConnectAI.
+969. [Ode / Circana, 29 Oct 2026](https://www.ode.com/press/circana-puts-ai-to-work-engages-ode-with-anthropic-to-build-a-faster-smarter-market-intelligence-engine) — P. Engagement; results promised later.
+970. [Google Cloud / Proxima Fusion](https://cloud.google.com/customers/proximafusion) — P. Four-week specialist embed; FDE title unused.
+971. [Hitachi / Google Cloud FDE alliance, 8 Jun 2026](https://www.hitachi.com/en-us/press/hitachi-and-google-cloud-expand-strategic-alliance-to-accelerate-real-world-deployment-of-physical-ai/) — P. FDE model plan.
+972. [Harvey / Foley Hoag](https://www.harvey.ai/customers/foley-hoag) — P. Survey n=55; legal engineers.
+973. [Harvey / Jackson Lewis, 24 Aug 2026](https://www.harvey.ai/blog/jackson-lewis-deploys-harvey-firmwide) — P. 1,100+ attorneys; no outcome number.
+974. [Cognition / Comarch](https://devin.ai/customers/comarch) — P. Onsite team; FDE title unused.
+975. [Sierra / SoFi](https://sierra.ai/customers/sofi) — P. 61% containment; NPS +33.
+976. [Caylent / Glean FDE case](https://caylent.com/case-study/glean) — P. Partner FDE pod; unnamed semiconductor customer.
+977. [AWS re:Invent recap, 2 Dec 2026](https://press.aboutamazon.com/aws/2026/12/in-the-skies-and-on-the-road-companies-are-putting-ai-agents-to-work-where-trust-and-accuracy-are-non-negotiable) — P. Cox FDE; Delta Professional Services; Marriott unlabeled.
+978. [FDE Jobs Japan market report](https://fde-jobs.jp/report/) — D. 31 Dec 2026 stamp: 381 Japan-located; homepage printed 382.
+979. [Finatext FDE](https://herp.careers/v1/finatexthd/N0C5AqAM6Qz1) — P. ¥9,000,000–¥20,000,000.
+980. [FDX FDE](https://fd-x.co.jp/recruit/01-forward-deployed-engineer) — P. ¥8,000,000–¥18,000,000.
+981. [SALT2 FDE](https://salt-2.com/careers/jobs/fde) — P. ¥6,000,000〜; 顧客常駐型.
+982. [Indeed Singapore FDE salaries](https://sg.indeed.com/career/forward-deployed-engineer/salaries) — D. Later live 30 Dec 2026: $136,807 / n=172 / 18 Dec 2026. Same day also served $136,301 / n=162 / 10 Dec 2026.
+983. [DeployCo FDE Australia](https://deploy.co/careers/forward-deployed-engineer-aus-sydney-australia) — P. A$135,000–A$360,000.
+984. [SEEK Australia FDE search](https://au.seek.com/forward-deployed-engineer-jobs) — D. 792 mixed ads on 30 Dec 2026.
+985. [Xero FDE, Wellington](https://careers.xero.com/jobs/78a6a074-43bc-4a74-9c09-9bc0d306d399/forward-deployed-engineer/) — P. Pay not listed.
+986. [Accenture FDE, New Zealand](https://www.accenture.com/nz-en/careers/jobdetails?id=R00339500_en) — P. Auckland or Wellington.
+987. [Wysolink FDE, Taiwan](https://www.104.com.tw/job/976r0) — P. NT$1,000,000–1,800,000; inference duties.
+988. [資策會 FDE competency study, 23 Nov 2026](https://www.iii.org.tw/zh-TW/news/newsroom/iii-news/a8c96ae0-041e-43d0-8a05-eabfa55dff93) — P. Training planned from 2027.
+989. [Savvycom FDE, Hanoi](https://careers.savvycom.vn/vi/jobs/24-forward-deployed-engineer) — P. Sales & Marketing; deadline 31 Dec 2026.
+990. [fdevietnam FDE ads index](https://fdevietnam.com/tuyen-dung-fde-viet-nam/) — D. 7 ads checked 16 Dec 2026.
+991. [Wonderful FDE, Indonesia](https://jobs.ashbyhq.com/Wonderful/2202bc32-c2a4-4161-b007-b872c9877722) — P. S&M team.
+992. [Utopia Group FDE, Kuala Lumpur](https://utopiagroup.com.my/career/forward-deployed-engineer) — P. Internal; RM3,500–RM12,000/month.
+993. [Digile Junior FDE](https://digile.com/careers/junior-fde/) — P. Customer-site stationing.
+994. [HarmonyX FDE, Bangkok](https://www.harmonyx.co/careers/forward-deployed-engineer) — P. Senior; pay not listed.
+995. [IIT Delhi CEP Batch 2, re-opened 30 Dec 2026](https://cepqip.iitd.ac.in/post/program/advanced-certificate-in-ai-forward-deployed-engineering-batch-2) — P. Start 6 Feb 2027; end 31 Jul 2027; applications close 28 Jan 2027. 5 Feb 2027 is the second-instalment date.
+996. [Varsity / IIT Delhi FDE program](https://www.interviewbit.com/varsity/iit-delhi/ai-engineering) — P. Start 6 Feb 2027. Applications close 29 Jan 2027; second instalment by 29 Jan 2027. CEP does not offer placements.
+997. [O’Reilly Intensive: Forward Deployed Engineering](https://www.oreilly.com/live/intensive-forward-deployed-engineering.html) — P. 2–30 Mar 2027; $3,950; not in membership.
+998. [Maven: Hamza Farooq FDE Bootcamp](https://maven.com/boring-bot/ai-system-design) — P. 21 Jan–28 Feb 2027. Join page $2,750.
+999. [Maven: Paden Gayle, Interview-Ready in 4 Weeks](https://maven.com/paden/become-an-fde) — P. Price not printed 30 Dec 2026.
+1000. [Maven: Paden Gayle, FDE or Product Engineer](https://maven.com/paden/be-an-fde) — P. Last printed cohort 26 Oct–8 Nov 2026. Repeats 643-to-5,300 figures.
+1001. [Maven: Agent Lab FDE Bootcamp](https://maven.com/agent-lab/agent-engineering-bootcamp) — P. Last syllabus 16 Nov–11 Dec 2026. Price not printed.
+1002. [Altaviva AI FDE training](https://altaviva.ai/ai-fde-training) — P. 32 / 20 / 12 week tracks. Price not printed. Marketing claims labeled.
+1003. [ADaSci CFDE self-paced](https://adasci.org/certifications/certified-forward-deployed-engineer-cfde) — P. 28 hours; $164.99 / ₹15,999; 50 questions; 70%.
+1004. [AIU CFDE examinations](https://aiu.ac/certification/cfde/) — P. £499 per exam; first window April 2027; valid 3 years.
+1005. [GSDC Certified Forward Deployed Engineer](https://www.gsdcouncil.org/certified-forward-deployed-engineer) — P. 40 MCQ; 90 min; 65%. Exam block prints Lifetime. Later browser reopen FAQ: “The certification comes with the Lifetime validity.” Syllabus PDF prints 5 yrs Validity and “Valid for 5 years.” A same-day confirmation reading said the FAQ printed 5 years; that FAQ wording was not reproduced on the later reopen. Markdown extract omitted price. Browser reopen 30 Dec 2026: Today’s Offer $800 → $390.
+1006. [AWS Skill Builder Partner FDE credential](https://skillbuilder.aws/certification/credential/partner-fde) — P. Beta Applied Proficiency Credential. Valid 12 months.
+1007. [Huawei HCCSP-FDE certification](https://edu.huaweicloud.com/certification/27fe9e3ec377406bab3c4c51e763711a) — P. 7 lessons; 6 labs; theory exam; valid 2 years.
+1008. [Tencent Cloud ADP FDE exam guide](https://cloud.tencent.com/document/product/658/137832) — P. 60 questions; 90 min; 70/100. Fee not on this page.
+1009. [Tencent ADP FDE certification guide, 17 Sep 2026](https://adp.tencent.com/zh/blog/adp-fde-certification-guide) — P. ¥1,200 per sitting; valid 2 years.
+1010. [Anthropic Partner Academy certifications](https://anthropic-partners.skilljar.com/page/partner-certifications) — P. $99 / $125 / $125 / $175. Partner-only Claude product exams. The opened page does not mention Frontier Academy.
+1011. [Cognizant Frontier Certified Engineer glossary](https://www.cognizant.com/us/en/glossary/frontier-certified-engineer) — P. Distinguishes the role from FDE.
+1012. [Cognizant Frontier workforce release, 9 Jul 2026](https://investors.cognizant.com/news-and-events/news/news-details/2026/Cognizant-to-scale-to-5000-Frontier-Certified-Engineers-and-10000-Frontier-Business-Operators/default.aspx) — P. 5,000 / 10,000 targets. Company plan.
+1013. [IoT検定 FDE検定 Level 1](https://www.iotcert.org/fdekentei/level1-kentei/) — P. ¥19,800; 100 questions; 60 min; pass 80/100.
+1014. [Yonyou CAICT FDE special assessment, 29 Dec 2026](https://www.yonyou.com/news/9593) — P. Vendor claim: 先进级. Six domains; 34 items; 110 requirements.
+1015. [Coursera Plus](https://www.coursera.org/courseraplus) — P. 91% figure is Coursera-wide, from the 2025 Learner Outcomes Report.
+1016. [Northwestern Forge catalog, Winter 2027](https://class-descriptions.northwestern.edu/5050/MEAS/COMP_SCI/28427) — P. Title does not use FDE. Overview: contact the department.
+1017. [Reforge courses](https://www.reforge.com/courses) — P. No FDE-titled course on 30 Dec 2026.
+1018. [SPA: Saudi Digital Academy FDE program, 27 Dec 2026](https://www.spa.gov.sa/en/N2766104) — P. 6 weeks; 4 hours/day; starts 10 Jan 2027; register by 3 Jan 2027.
+1019. [Tuwaiq FDE Bootcamp](https://tuwaiq.edu.sa/bootcamp/wEWRebgL/view) — P. 8 weeks; Saudi nationals; starts 20 Dec 2026; registration closed.
+1020. [IIIT-Bangalore Executive PG FDE programme](https://www.iiitb.ac.in/executive-post-graduate-programme-in-forward-deployed-ai-engineering) — P. Re-opened 30 Dec 2026. ₹1,60,000 inclusive of taxes.
+1021. [Gartner, From FDE-Washing, 9 Jul 2026](https://www.gartner.com/en/documents/8113897) — A. Public summary. Full note paywalled. Robert Brown.
+1022. [IDC: What is Forward-Deployed Engineering](https://www.idc.com/resource-center/definitions/what-is-forward-deployed-engineering/) — A. Label outran a single definition. Two interviewed firms named FDE washing.
+1023. [Channel Insider: AWS FDE washing, 14 Oct 2026](https://www.channelinsider.com/ai/building-channel-revenue/aws-forward-deployed-engineers-ai-partners/) — J. Karmarkar vendor speech.
+1024. [Huxiu / 申悦, 9 Jul 2026](https://www.huxiu.com/article/4873792.html) — E. Chinese FDE as乙方外包. One practitioner.
+1025. [Kingdee second 伪 FDE essay, 9 Nov 2026](https://vip.kingdee.com/article/907565550803328512) — E. 30% figure is an author estimate.
+1026. [53AI / 持续交付2.0, 25 Dec 2026](https://www.53ai.com/news/Palantir/2026122583540.html) — E. 套了 FDE 外壳的驻场外包.
+1027. [Mankun Law, 30 Oct 2026](https://www.mankunlaw.com/insights/fde-labor-law-compliance-china/) — S. 假外包真派遣 risk. Not a decided FDE case.
+1028. [Nikkei Business, 30 Jul 2026](https://business.nikkei.com/atcl/gen/19/00322/071300244/) — J. Paywalled after the lede. ニセFDE.
+1029. [NewsPicks, 24 Jun 2026](https://newspicks.com/news/16944962/body/) — J. エセFDE. Full body after three checks not fully retrieved.
+1030. [ITmedia Accenture interview, 1 Jun 2026](https://www.itmedia.co.jp/aiplus/article/2606/01/2000000039/) — J. Vendor denial of rebranding.
+1031. [潮新闻 via Tencent, 12 Aug 2026](https://news.qq.com/rain/a/20260812A03T9C00) — J. Pseudonymous travel and multi-role accounts.
+1032. [Glassdoor Palantir FDE reviews](https://www.glassdoor.com/Reviews/Palantir-Technologies-Forward-Deployed-Engineer-Reviews-EI_IE236375.0,21_KO22,47.htm) — D. Browser 30 Dec 2026: 4.0/5; 173 reviews; work/life 3.0.
+1033. [Glassdoor C3 AI FDE reviews](https://www.glassdoor.co.uk/Reviews/C3-AI-Forward-Deployed-Engineer-Reviews-EI_IE312703.0,5_KO6,31.htm) — D. 3.1/5; 37 reviews; work/life 2.8. FAQ prints 36.
+1034. [Reddit former senior FDE, 30 Jul 2026](https://www.reddit.com/r/ITCareerQuestions/comments/1vba0mk/forward_deployed_engineers_are_a_great_role_but/) — F. n=1. Multi-role load.
+1035. [Findem FDE insights, 14 Jan 2026](https://www.findem.ai/blog/insights-forward-deployed-engineers) — D. Tenure shares. Vendor dataset. Not a burnout study.
+1036. [Bonterra / NGP VAN FDE](https://bonterra.wd1.myworkdayjobs.com/en-US/ngpvan/job/EA--Forward-Deployed-Engineer_R2026-0490-1) — P. No sponsorship. CWA unit. $130,000–$145,000.
+1037. [Real Analyst Jobs FDE visa page](https://realanalystjobs.com/ai-jobs/forward-deployed-engineer/visa-sponsorship) — D. Later live 30 Dec 2026: 265 roles; 61 will not sponsor; 9 sponsor. Earlier same-day snapshot: 270 / 61 / 10.
+1038. [Infor FDE Engagement Terms, July 2026](https://dam.infor.com/api/public/content/b5c5c4d63ebe413e8b74ff649414edfa?v=de9ed090) — P. Infor owns FDE work product. Opposite of AWS terms.
+1039. [InformationWeek, 25 Nov 2026](https://www.informationweek.com/it-strategy/the-boundaries-cios-need-before-vendor-engineers-move-in) — J. Coqueiro dependency quote; Epstein IP split.
+1040. [NDG FDP data-access statement](https://www.gov.uk/government/news/national-data-guardian-statement-on-nhs-federated-data-platform-data-access-in-response-to-the-not-with-my-nhs-data-campaign) — P. 3 Jun 2026; updated 28 Jul 2026. Not a regulator.
+1041. [NHS England response to NDG](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/security-privacy/response-to-the-national-data-guardians-request/) — P. DPIA error; 3 Palantir admin engineers; 33 further supplier engineers.
+1042. [The Register, 29 Jul 2026](https://www.theregister.com/public-sector/2026/07/29/nhs-england-rapped-over-inaccurate-palantir-patient-data-disclosure/5280233) — J. Apology and NDG “no surprises.”
+1043. [ICO IC-461010, 30 Apr 2026](https://ico.org.uk/action-weve-taken/decision-notices/2026/04/ic-461010-l9k9/) — P. Palantir invoice pricing FOI. Not a DP enforcement finding.
+1044. [ICO IC-413447, 17 Mar 2026](https://ico.org.uk/action-weve-taken/decision-notices/2026/03/ic-413447-n9x2/) — P. DHSC ministerial submissions withheld under s. 35(1)(a).
+1045. [[2026] UKFTT 01626 (GRC)](https://caselaw.nationalarchives.gov.uk/ukftt/grc/2026/1626/data.pdf) — P. Appeal dismissed. Would not materially advance understanding of Palantir ethics.
+1046. [ICO IC-531431, 23 Jul 2026](https://ico.org.uk/about-the-ico/our-information/disclosure-log/2026/07/ic-531431-d1b8/) — P. Correspondence request refused.
+1047. [Good Law Project, 18 Jul 2026](https://goodlawproject.org/more-than-100-palantir-staff-have-access-to-nhs-systems/) — A. FOI: 145 Palantir contractors; 87 subcontractors. Onboarding, not admin access.
+1048. [Amnesty, 12 Mar 2026](https://www.amnesty.org/en/latest/news/2026/03/uk-global-human-rights-and-health-groups-in-new-briefing-urge-hospitals-not-to-use-palantir-software-and-demand-that-nhs-england-cancels-the-contract-entirely/) — A. Advocacy. Supports Medact briefing.
+1049. [Computer Weekly, 17 Mar 2026](https://www.computerweekly.com/news/366640417/Health-workers-call-for-Palantir-to-be-booted-from-NHS-contracts) — J. Medact risks; Palantir access reply.
+1050. [Foxglove Palantir NHS report, Oct 2026](https://www.foxglove.org.uk/wp-content/uploads/2026/10/2026_10_20-Palantir-NHS-Report.pdf) — A. Cause-and-effect caveat. Advocacy synthesis.
+1051. [Foxglove, 17 Nov 2026](https://www.foxglove.org.uk/2026/11/17/fdp-end-2029-kick-palantir-out-of-the-nhs/) — A. Lock-in campaign statement.
+1052. [BMA, 30 Nov 2026](https://www.bma.org.uk/bma-media-centre/doctors-urge-government-to-reverse-course-and-end-palantir-nhs-contract-before-february-deadline) — A. No Place for Palantir. Break clause already unused.
+1053. [CIO Dive, 3 Aug 2026](https://www.ciodive.com/news/enterprises-seek-help-deploy-ai-complexity-mounts/826043/) — J. Hamel: staff-augmentation comparison. Coqueiro seven-in-ten forecast.
+1054. [Channel Dive, 30 Sep 2026](https://www.channeldive.com/news/can-forward-deployed-engineers-fdes-fix-ai-gartner/831816/) — J. Saha 2,000 active FDEs. Analyst estimate.
+1055. [DeployCo FDE UK](https://deploy.co/careers/forward-deployed-engineer-uk) — P. £90,000–£150,000 + equity.
+1056. [Cohere FDE Inference](https://jobs.ashbyhq.com/cohere/8df498e9-aba8-487f-80ba-362b492bad09) — P. Headline $140K–$415K. Live API tiers: U.S. CA/NY/WA $150K–$325K; other U.S. $140K–$295K; Canada $185K–$415K USD.
+1057. [Cohere FDE Public Sector, Ottawa](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) — P. CA$215,000–CA$385,000.
+1058. [MyCareersFuture Google GenAI FDE Singapore](https://www.mycareersfuture.gov.sg/job/forward-deployed-engineer-generative-ai-google-cloud-singapore-google-asia-pacific-5e889574c5b74a78a01f1e6f8d4cc66e) — P. S$11,500–S$23,000/month. Closed 30 Dec 2026.
+1059. [Cohere Ashby posting API, 30 Dec 2026](https://api.ashbyhq.com/posting-api/job-board/cohere?includeCompensation=true) — P. Live compensation tiers, including Korea ₩230M–₩315M.
+1060. [Baidu FDE-Bench project page](https://baidubce.github.io/FM-Agent/FDE-Bench/) — A. 49 cases; Quality 0.5510; DSR 6.12%. Claims Accepted at ICLR 2027.
+1061. [baidubce/FM-Agent](https://github.com/baidubce/FM-Agent) — P. 153 stars, 30 Dec 2026. FDE-Bench harness under `FDE-Bench/`.
+1062. [FDE-Bench LICENSE_STATUS.md](https://github.com/baidubce/FM-Agent/blob/main/FDE-Bench/LICENSE_STATUS.md) — P. Harness MIT; case data CC BY-NC-ND 4.0.
+1063. [FDE-Bench data release fde-bench-v0.1.0](https://github.com/baidubce/FM-Agent/releases/tag/fde-bench-v0.1.0) — P. Published 19 Dec 2026. Mirrors sponyo531/fde-bench@v0.1.0.
+1064. [FM-Agent FDE-Bench DATA.md](https://github.com/baidubce/FM-Agent/blob/main/FDE-Bench/DATA.md) — P. Case 040 synthetic; all 49 cases complete.
+1065. [sponyo531/fde-bench DATA.md](https://github.com/sponyo531/fde-bench/blob/main/DATA.md) — P. Mirror still withholds HRS files for case 040; public data cover 48 cases.
+1066. [Anonymous review mirror, FDE-Bench](https://anonymous.4open.science/r/FDE-Bench/) — P. Earlier anonymous release; still opened 30 Dec 2026.
+1067. [Ding et al. FDE-Bench project page](https://charlesdingd.github.io/fde-bench/) — A. 136 tasks; headline 77.3% best agent. Scores land on 0 · 20 · 45 · 65 · 80 · 100. NeurIPS 2026 workshop.
+1068. [Ding FDE-Bench anonymous repo](https://anonymous.4open.science/r/fde-bench-dev-B471/) — P. Browser opened 30 Dec 2026. README printed GitHub access needs attention. WebFetch 403. Repo metadata 401. No public GitHub under Charlesdingd.
+1069. [FDE-Bench v2](https://github.com/SangbumChoi/FDE-Bench-v2) — S. Community benchmark; 0 stars; 13 cases on the live site. No paper found.
+1070. [FDE-Gym site](https://fde-gym.com/) — A. Dual use: model benchmark and human online judge. Leaderboard printed opus-5.5 at 0.563 on 30 Dec 2026.
+1071. [deeplethe/fde-gym](https://github.com/deeplethe/fde-gym) — P. 90 stars; Apache-2.0.
+1072. [DeepLethe/FDE-Gym dataset](https://huggingface.co/datasets/DeepLethe/FDE-Gym) — P. Gated manual; 44 likes; 564 downloads.
+1073. [DeepLethe/FDE-Gym-examples](https://huggingface.co/datasets/DeepLethe/FDE-Gym-examples) — P. Ungated; CC BY-NC 4.0.
+1074. [Palantir Architecture Center](https://www.palantir.com/docs/foundry/architecture-center) — P. Forward Deployed Engineering as the human equivalent of backpropagation.
+1075. [Palantir AIP, Foundry, and Apollo](https://www.palantir.com/docs/foundry/architecture-center/platforms) — P. Same human-method phrase; war zones to factory floors.
+1076. [Palantir AI FDE overview](https://www.palantir.com/docs/foundry/ai-fde/overview) — P. Interactive Foundry agent. Requires AIP.
+1077. [Palantir AI FDE best practices](https://www.palantir.com/docs/foundry/ai-fde/best-practices) — P. Verify generated resources; AIP Evals. Page wording: AI FDE can execute operations in rapid succession, with only seconds between each action.
+1078. [Palantir AIP Evals](https://www.palantir.com/docs/foundry/aip-evals) — P. Also available inside AI FDE.
+1079. [Palantir announcements, November 2025](https://www.palantir.com/docs/foundry/announcements/2025-11) — P. AI FDE beta, week of 17 Nov 2025.
+1080. [Palantir announcements, March 2026](https://www.palantir.com/docs/foundry/announcements/2026-03) — P. AI FDE generally available, 12 Mar 2026.
+1081. [Snowflake Frontier FDE, Sydney](https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e) — P. Same five eval tools as REQ21507.
+1082. [Snowflake Senior FDE, Applied AI](https://careers.snowflake.com/us/en/job/SNCOUS12E8A44482BF410FB8FDAB1CC02F05F4EXTERNALENUSFE41FD7E56AD4BDCB13F20ADB2542171/Senior-Forward-Deployed-Engineer-Applied-AI) — P. ASHREQ-8547; 7+ years; $200,000–$287,500; five eval tools.
+1083. [Snowflake Senior FDE, Frontier Engineering – Applied AI](https://careers.snowflake.com/us/en/job/SNCOUSA253CD7A2E69453EB8B604BE3E91B6C2EXTERNALENUS12455179F3FF4739B8C0C21F3C116B87/Senior-Forward-Deployed-Engineer-Frontier-Engineering-Applied-AI) — P. ASHREQ-6764; 8+ years. Careers $200,000–$287,500; Ashby $200,000–$270,000.
+1084. [Hire Overseas FDE PCS919](https://apply.workable.com/j/DF81651861) — P. LangSmith, Langfuse, or promptfoo nice-to-have.
+1085. [Braintrust FDE, San Francisco](https://www.braintrust.dev/careers/2fd567c7-e7b6-411e-a9e5-0dbbb70c7bb0) — P. Post-sales FDE.
+1086. [Arize FDE, APJ](https://arize.com/role/?gh_jid=5993317004) — P. Singapore area.
+1087. [LangChain Deployed Engineer, Seattle](https://jobs.ashbyhq.com/LangChain/60d3bd4f-e80f-45fb-9801-725d8b681d54) — P. Title is Deployed Engineer, not FDE. 5+ years; $165,000–$380,000. Travel % not stated.
+1088. [Arize Phoenix docs](https://arize.com/docs/phoenix) — P. Elastic License 2.0. 12,892 GitHub stars on 30 Dec 2026.
+1089. [W&B Weave docs](https://weave-docs.wandb.ai/) — P. Last modified 20 Nov 2026. Agent Lens named as successor.
+1090. [Promptfoo docs](https://www.promptfoo.dev/docs/intro/) — P. 29,051 GitHub stars on later 30 Dec 2026 REST recheck.
+1091. [OpenAI cookbook, Eval Driven System Design](https://developers.openai.com/cookbook/examples/partners/eval_driven_system_design/receipt_inspection) — P. Archived recipe, 2 Jun 2025. Does not use the FDE title.
+1092. [Anthropic cookbook, Hosting your agent](https://platform.claude.com/cookbook/claude-agent-sdk-07-hosting-the-agent) — P. Docker / Modal / Kubernetes. Does not mention FDE.
+1093. [Anthropic Notes from the Field collection](https://claude.com/resources/collections/notes-from-the-field) — P. Human FDE playbooks. Agent-playbook card 14 Dec 2026. Infrastructure card 13 Nov 2026.
+1094. [xdash FDE guidance book](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) — S. 5,975 stars. Secondary handbook.
+1095. [priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook) — S. 497 stars. Practice and interview prep.
+1096. [lilyanAhmetoglu/fde-interview-handbook](https://github.com/lilyanAhmetoglu/fde-interview-handbook) — S. 88 stars. README: Claude-written; invented case customers and numbers.
+1097. [Wiktionary FDE](https://en.wiktionary.org/wiki/FDE) — S. Noun sense: forward-deployed engineer. Near-synonyms include sales engineer and field application engineer.
+1098. [ISO/IEC 17024:2026](https://www.iso.org/standard/17024) — P. Personnel-certification-body standard, published Mar 2026. Does not define FDE.
+1099. [Palantir FY2025 10-K, EDGAR](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm) — P. Reopened 30 Dec 2026. Embed language. 0 FDE hits.
+1100. [Salesforce FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm) — P. Heading: Customer Service and Support. FDEs embedded with customers to operationalize Agentforce.
+1101. [UiPath FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1734722/000173472226000012/path-20260131.htm) — P. Pre-sales and forward deployed engineers.
+1102. [C3.ai S-1, 2020](https://www.sec.gov/Archives/edgar/data/1577526/000162828020016443/c3ais-1.htm) — P. Forward deployed engineering organization.
+1103. [C3.ai S-1 exhibit 10.10, BHGE agreement](https://www.sec.gov/Archives/edgar/data/1577526/000162828020016443/exhibit1010-sx1.htm) — P. Agreement dated 6 June 2019. FDE defined as pre-sales personnel.
+1104. [ServiceNow 8-K exhibit, 22 Jul 2026](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000072/erq2fy26.htm) — P. Joint forward deployed engineering program with Accenture.
+1105. [MongoDB investor-day 8-K exhibit, 17 Sep 2025](https://www.sec.gov/Archives/edgar/data/1441816/000144181625000197/main-investorday2025pres.htm) — P. Building teams of forward-deployed engineers.
+1106. [IBM 8-K exhibit, 22 Jul 2026](https://www.sec.gov/Archives/edgar/data/51143/000005114326000077/ibm-20260722xex991.htm) — P. Investing in Forward Deployed Engineers.
+1107. [Cognizant 8-K exhibit, 29 Apr 2026](https://www.sec.gov/Archives/edgar/data/1058290/000105829026000015/exhibit9913312026.htm) — P. Forward-deployed engineers with Google Cloud.
+1108. [Infosys 6-K, 20 Jan 2026](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000004/exv99w05.htm) — P. Scaling the forward deployed engineer team.
+1109. [Infosys 6-K earnings call, 28 Oct 2026](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000044/exv99w05.htm) — P. Building out the FDE capability.
+1110. [Wipro 6-K exhibit, 25 Jun 2026](https://www.sec.gov/Archives/edgar/data/1123799/000119312526281751/d154883dex991.htm) — P. Forward deployed engineering teams.
+1111. [Palantir FY2021 10-K](https://www.sec.gov/Archives/edgar/data/1321655/000119312522050913/d273589d10k.htm) — P. Risk factor uses forward-deployed engineers.
+1112. [Salesforce Q3 FY2027 StockAnalysis transcript](https://stockanalysis.com/stocks/crm/transcripts/739397-q3-2027/) — P. FDE investment; 8x usage claim.
+1113. [C3.ai Q1 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/09/09/c3ai-ai-q1-2027-earnings-call-transcript/) — P. Siebel: FDEs since about 2014, with a one-to-two-year caveat.
+1114. [Datadog Investor Day 2026 transcript](https://stockanalysis.com/stocks/ddog/transcripts/544582-investor-day-2026/) — P. Forward deploy engineers on staff; term called elastic.
+1115. [Snowflake Q3 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/12/03/snowflake-snow-q3-2027-earnings-call-transcript/) — P. FDE motion; FDE projects.
+1116. [GitLab Q4 FY2026 transcript](https://www.fool.com/earnings/call-transcripts/2026/03/03/gitlab-gtlb-q4-2026-earnings-call-transcript/) — P. Begin investing in forward-deployed engineers.
+1117. [Cloudflare Q3 2026 transcript](https://www.fool.com/earnings/call-transcripts/2026/11/06/cloudflare-net-q3-2026-earnings-call-transcript/) — P. FDEs already at largest customers; count will increase.
+1118. [Oracle Q1 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/09/11/oracle-orcl-q1-2027-earnings-call-transcript/) — P. Deploying forward-deployed engineers at customers.
+1119. [UiPath Q3 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/12/04/uipath-path-q3-2027-earnings-call-transcript/) — P. FDE pods for larger pilots.
+1120. [Palantir Q1 2026 StockAnalysis transcript](https://stockanalysis.com/stocks/pltr/transcripts/550434-q1-2026/) — P. AI FDE product label; FDEs. Fool Q1 body writes AIFD.
+1121. [Palantir Q3 2026 transcript](https://www.fool.com/earnings/call-transcripts/2026/11/02/palantir-pltr-q3-2026-earnings-call-transcript/) — P. AI FDE used by service members.
+1122. [DXC Q1 FY2027 Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/07/30/dxc-dxc-q1-2027-earnings-call-transcript/) — P. Prepared remarks: first 86 trained. Takeaways box: 86 certified. Later line writes FTE pods.
+1123. [Accenture Q4 FY2026 StockAnalysis transcript](https://stockanalysis.com/stocks/acn/transcripts/690113-q4-2026/) — P. FDE model as growth opportunity.
+1124. [TCS Q2 FY2027 transcript](https://stockanalysis.com/quote/nse/TCS/transcripts/706973-q2-26-27/) — P. 21 forward deployment engineers on execution. Official PDF writes Forward-Deployment Engineers and executions.
+1125. [Wipro Q2 FY2027 transcript](https://stockanalysis.com/quote/bom/507685/transcripts/709630-q2-26-27/) — P. Over 2,000 engineers, including FDEs.
+1126. [Citi Forward Deployed AI Engineer, AVP](https://jobs.citi.com/job/new-york/forward-deployed-ai-engineer-assistant-vice-president/287/102161077184) — P. $121,200–$181,800. Close 29 Jan 2027.
+1127. [Citi Senior Forward Deployed Engineer, VP, London](https://jobs.citi.com/en/job/london/senior-forward-deployed-engineer-vice-president/287/102205692176) — P. Posted 30 Dec 2026. Pay not printed.
+1128. [The Hartford Staff Software Engineer talent community](https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/Forward-Deploy-Engineering---Talent-Community_R2627952) — P. URL slug says Forward-Deploy-Engineering. Live title does not.
+1129. [Gartner FDE Playbook summary](https://www.gartner.com/en/documents/8287721) — A. 20 Aug 2026. Force multiplier, not a substitute. Full text paywalled.
+1130. [Gartner IT sourcing note on FDEs](https://www.gartner.com/en/documents/8541209) — A. 22 Oct 2026. Rate-premium claim. Full text paywalled.
+1131. [Shared Assessments SIG](https://sharedassessments.org/about-sig/) — P. Ordinary third-party questionnaire. Not FDE-specific.
+1132. [CSA CAIQ v4.1](https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1) — P. Released 27 Jan 2026. Cloud-provider questionnaire.
+1133. [EdgeRunner AI FDE](https://jobs.ashbyhq.com/edgerunner-ai/3b2b46af-23e6-44bf-ac0a-f068423d8550) — P. Government-managed endpoints; RMF; IL4/IL5/IL6.
+1134. [Kyungin: Gyeonggi FDE hire](https://www.kyeongin.com/article/1777772) — J. 28–29 Dec 2026. Notice titles are specialist posts. MSIT 26 / 11 / 7 figures.
+1135. [Mastercard Manager, Forward-Deployed AI Engineer](https://careers.mastercard.com/us/en/job/R-295497/Manager-Forward-Deployed-AI-Engineer-%E2%80%94-AI-Mobilization-Transformation) — P. Purchase/Arlington $161,000–$266,000. Atlanta $140,000–$231,000.
+1136. [Target Sr Engineer FDE, Workday](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/Sr-Engineer---Forward-Deployed-Engineer--FDE--AI-Platforms-team_R0000475428-1) — P. $98,000–$176,000. Deadline 28 Jan 2027.
+1137. [Scale AI Staff FullStack, Forward Deployed, Doha](https://job-boards.greenhouse.io/scaleai/jobs/4673314005) — P. Public sector; 10+ years; Arabic a plus.
+1138. [LigaData FDE, Doha](https://ligadata.bamboohr.com/careers/168) — P. On-site with customers; Arabic and English required.
+1139. [Cognition FDE, Doha](https://jobs.ashbyhq.com/cognition/9fe1f2b9-8fda-4ae2-98c2-afbd670fb90e) — P. Body titles the work Deployed Engineers. 50% MENA travel.
+1140. [ALPHA10X Senior FDE, Doha](https://alpha10x.com/careers/senior-fde-engineer/) — P. 7+ years.
+1141. [Synapse Analytics FDE II, Maadi](https://synapseanalytics.recruitee.com/o/forward-deployed-engineer-ii) — P. Banking; on-prem / air-gapped; 2–4 years.
+1142. [IST Networks Senior FDE, Cairo](https://istnetworks.com/careers/senior-forward-deployed-engineer-fde) — P. TP.ai FAB; configuration over custom code.
+1143. [BCG X Forward Deployed AI Engineer, Egypt](https://careers.bcg.com/global/en/job/57627/Forward-Deployed-AI-Engineer-Egypt-BCG-X) — P. Cairo; 4+ years. Live 30 Dec 2026.
+1144. [BCG X Forward Deployed AI Engineer, Johannesburg](https://careers.bcg.com/global/en/job/66515/Forward-Deployed-AI-Engineer-Johannesburg-BCG-X) — P. 2/3 years.
+1145. [Salesforce Johannesburg FDE](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Deployment-Strategist_JR350168) — P. Live title misspelled “Forwarded Deployed Engineer.”
+1146. [Google Cloud FDE III Data Cloud, São Paulo](https://www.google.com/about/careers/applications/jobs/results/77730362469294790-forward-deployed-engineer-iii-data-cloud-google-cloud-english-portuguese) — P. English and Portuguese; GTM.
+1147. [UNI7 AI bachelor’s, Fortaleza](https://vest.uni7.edu.br/cursos/fortaleza/uni7-sete-de-setembro/bacharelado-em-inteligencia-artificial/56.1_56.330.1) — P. Residency names Forward Deployed Engineer. Not an FDE degree.
+1148. [Bridge by Wekoya FDE, Lagos](https://bridge.wekoya.tech/careers) — P. Hybrid Lagos.
+1149. [Adalat AI FDE, Kenya](https://www.adalat.ai/careers/forward-deployed-engineer) — P. Court deployments; 5+ years.
+1150. [The National: Northslope Abu Dhabi, 18 Jun 2026](https://www.thenationalnews.com/future/technology/2026/06/18/what-is-northslope-ai-uae-abu-dhabi/) — J. Six engineers in the UAE; FDE wording from CEO.
+1151. [Clarín FDE explainer, 2 Dec 2026](https://www.clarin.com/servicios/hace-forward-deployed-engineer-perfil-buscan-empresas-gana-us-2700-mes_0_Bnujgj2dpc.html) — J. No Argentine university FDE degree. US$2,700 is a SalaryExpert estimate.
+1152. [BCG X Forward Deployed AI Engineer, Türkiye](https://careers.bcg.com/global/en/job/58912/Forward-Deployed-AI-Engineer-T%C3%BCrkiye-BCG-X) — P. Istanbul; Master’s or PhD required.
+1153. [Deloitte Israel FDE, Tel Aviv](https://careers.deloitte.co.il/position/0d-274-en/) — P. Hybrid; 4+ years.
+1154. [MCIT DEPI](https://mcit.gov.eg/en/human_capacity/mcit/digital_egypt_pioneers_initiative) — P. Official tracks do not name FDE.
+1155. [AWS FDE country list](https://aws.amazon.com/professional-services/forward-deployed-engineering/) — P. 15 countries, including Mexico, Brazil, and Saudi Arabia. UAE, Qatar, South Africa, Nigeria, and Kenya omitted.
+1156. [Salesforce Trailhead: sales-team interview](https://trailhead.salesforce.com/content/learn/modules/strategies-for-a-successful-sales-team-interview/discover-why-salesforce-sales-teams-are-successful) — P. SEs demo; FDEs build custom agentic solutions.
+1157. [Salesforce Solution Engineer (Pre-Sales)](https://www.salesforce.com/company/careers/jobs/jr317953/solution-engineer-pre-sales-all-levels/) — P. Sales org; configure and demonstrate.
+1158. [AWS Sr. Solutions Architect, Commercial MidMarket](https://www.amazon.jobs/en/jobs/10626331/sr-solutions-architect-commercial-midmarket) — P. Hands-on builder in non-production environments.
+1159. [NVIDIA Field Application Engineer, EMEA](https://jobs.nvidia.com/careers/job/893396016875) — P. Design-in, bring-up, firmware/software stack support.
+1160. [Anthropic Applied AI Engineer, Enterprise](https://job-boards.greenhouse.io/anthropic/jobs/5057647008) — P. Portfolio advisory; $200,000–$320,000.
+1161. [Anthropic Forward Deployed Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) — P. Embed; production applications; $280,000–$320,000.
+1162. [Palantir Deployment Strategist, US Government](https://jobs.lever.co/palantir/44d3394e-003e-4609-b864-ff141e233635) — P. Echo; works with FDEs; Secret clearance.
+1163. [Socket Customer Success Engineer](https://jobs.ashbyhq.com/socket/41042cb5-8cea-4b30-ad45-0a0878e31276) — P. Post-sale product success.
+1164. [OpenGov Implementation Consultant](https://jobs.ashbyhq.com/opengov/af369ffc-2b66-4bb9-b772-b3e8cb2423b1) — P. Configuration and training against a known product.
+1165. [ICONIQ 2026 State of AI PDF](https://ai.lounge.ai/files/research/iconiq-state-of-ai-2026.pdf) — A. Q2 2026 survey ~305. FDE pricing N=203: 30/29/25/11/5.
+1166. [Sequoia: Services: The New Software](https://sequoiacap.com/article/services-the-new-software) — A. 5 Mar 2026. Does not mention FDE.
+1167. [Palantir Q2 2026 10-Q](https://investors.palantir.com/files/2026%20Q2%20PLTR%2010-Q.pdf) — P. GAAP gross margin 85%; ex-SBC 86%; contribution 74%.
+1168. [Palantir Q3 2026 10-Q](https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf) — P. GAAP gross margin 83%; ex-SBC 85%; contribution 73%. 0 FDE hits in the extract.
+1169. [Indeed Hiring Lab](https://hiringlab.org/) — D. Re-opened 30 Dec 2026. No FDE series on the homepage.
+1170. [Indeed U.S. FDE jobs](https://www.indeed.com/q-forward-deployed-engineer-jobs.html) — D. Title: “Now Hiring: 5,000 Forward Deployed Engineer Jobs.” Rounded marketing count; mixes field-service roles.
+1171. [Cursor careers](https://cursor.com/careers) — P. 30 Dec 2026: “No open positions at this time.”
+1172. [Latent Space / Legora recap, 2 Nov 2026](https://latent.space/p/building-ai-for-lawyers-jacob-lauritzen-cto-of-legora/) — E. Legal engineers configure; FDEs write production code.
+1173. [Latent Space / Linear, 19 Nov 2026](https://latent.space/p/linear-scaling/) — E. Linear does not do FDE.
+1174. [OpenAI Forum / Chatterji, 6 Aug 2026](https://forum.openai.com/public/videos/event-replay-ai-and-the-next-development-leap-2026-08-05) — E. Official transcript. “unsung all stars.”
+1175. [YC / McGrew AGI interview, 31 Jan 2025](https://www.ycombinator.com/library/M6-bob-mcgrew-ai-agents-and-the-path-to-agi) — E. Official transcript.
+1176. [YC Lightcone prompting / FDE chapter](https://www.ycombinator.com/library/MS-state-of-the-art-prompting-for-ai-agents) — E. “Every founder has become a forward deployed engineer.”
+1177. [YC / Parahelp](https://www.ycombinator.com/library/cu-parahelp-the-end-to-end-ai-support-agent) — E. Official transcript. FDE as generalize-back-to-product.
+1178. [Sequoia / Edra, 18 Mar 2026](https://sequoiacap.com/article/partnering-with-edra-context-for-agents-at-scale) — A. Sequoia account of Palantir FDAI role.
+1179. [Sequoia seed/venture funds, 27 Oct 2025](https://sequoiacap.com/article/seed-venture-funds-2025) — A. Bek interested in AI FDEs.
+1180. [Colossus / The Patriot, Feb 2026](https://colossus.com/article/the-patriot-shyam-sankar-palantir/) — J. Jain: Sankar invented the FDE term. Journalism.
+1181. [Zabriskie: De-Palantirization, 18 Jan 2026](https://reasonableparty.substack.com/p/de-palantirization) — E. FDEs skilled at integration.
+1182. [Sutter: FDE role doesn't scale, 14 Jul 2026](https://rlsutter.substack.com/p/the-fde-role-doesnt-scale-the-label) — E. Label scaling critique. 6–10% pass rate is author’s claim.
+1183. [FDEOps playbook, 3 Dec 2026](https://fdeops.substack.com/p/the-forward-deployed-engineering) — E. Illustrative examples. Pilot does not automatically earn expansion.
+1184. [Palantir DevCon 4](https://www.palantir.com/devcon4/) — P. AI FDE customer proof. Written page.
+1185. [Palantir DevCon 5](https://www.palantir.com/devcon5/) — P. “Forward deployed engineering is no longer limited to humans.”
+1186. [OpenAI Forum life-sciences FDE, 20 Nov 2026](https://forum.openai.com/public/videos/event-replay-how-openai-is-accelerating-life-sciences-a-forward-deployed-engineering-deep-dive-2026-11-19) — P. Summary only. Transcript body not retrieved.
+1187. [OpenAI Forum Japan FDE, 10 Dec 2026](https://forum.openai.com/public/videos/event-replay-openainoforward-deployed-engineergaru-denoaino-2026-12-10) — P. Japanese summary. Transcript body not retrieved.
+1188. [Lenny job-market report, 10 Nov 2026](https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late) — D. FDE openings up 4.6x; about 1,500 open roles. Not a census.
+1189. [MARFORRES MAVEN FSR sources sought](https://sam.gov/workspace/contract/opp/44f9f0b3981e46309a67369324e2ff79/view) — P. Notice uses FSR. PWS uses FDET.
+1190. [GovTribe MARFORRES FDET PWS extract](https://govtribe.com/file/government-file/performance-work-statement-pws-marforres-fdet-engineer-support-services-oct2026-dot-docx) — P extract. FDET mapped to Maven FSR.
+1191. [USASpending W912CM26FA033](https://www.usaspending.gov/award/CONT_AWD_W912CM26FA033_9700_W519TC25D0039_9700) — P. Palantir Maven FSR; $335,461.01.
+1192. [USASpending W56KGY26F0031](https://www.usaspending.gov/award/CONT_AWD_W56KGY26F0031_9700_W519TC25D0039_9700) — P. Capability Drop 2 licenses and FSRs; $16,500,000 obligated.
+1193. [GSA CALC API Forward Deployed, 30 Dec 2026](https://api.gsa.gov/acquisition/calc/v3/api/ceilingrates/?page=1&page_size=100&keyword=Forward%20Deployed) — P. 18 hits. Ceilings, not wages.
+1194. [GSA OneGov xAI](https://itvmo.gsa.gov/onegov/) — P. Includes forward-deployed engineering team support. $0.42 per Organization.
+1195. [MoJ Justice AI Unit FDE announcement, 4 Nov 2025](https://ai.justice.gov.uk/blog/updates/announcing-the-first-uk-government-forward-deployed-engineers) — P. First UK government FDEs.
+1196. [Parliament HLWS1525, 15 Apr 2026](https://questions-statements.parliament.uk/written-statements/detail/2026-04-15/hlws1525) — P. MoJ tools built by forward-deployed engineers.
+1197. [NATO JWC Maven training, 25 Aug 2025](https://www.jwc.nato.int/article/jwc-integrate-maven/) — P. Palantir developers/engineers. No FDE title.
+1198. [Canada DND Palantir contract K000035030](https://search.open.canada.ca/contracts/record/dnd-mdn%2CC-2026-2027-Q1-04464) — P. Consultants; $3,700,750. No FDE title.
+1199. [Kimberlin Exhibit E](https://storage.courtlistener.com/recap/gov.uscourts.mdd.309799.1.7.pdf) — P. 2015 proposal uses Forward-Deployed Engineer.
+1200. [Tessema, Forward-Deployed AI, Zenodo](https://doi.org/10.5281/zenodo.22218658) — A. Conceptual operating-model theory. FDE is the occupational title. Date disagreement: landing 9 Jan 2026 vs LinkedIn Sep 2026.
+1201. [Cachat, Deloitte FDE process layer, Zenodo](https://doi.org/10.5281/zenodo.24327369) — A. 18 Nov 2026. Self-deposited process-layer critique.
+1202. [Gao Chengshi, Zhangjiang Science and Technology Review, 2026](https://zjpl.cbpt.cnki.net/portal/journal/portal/client/paper/78bc7a9be743de546f99362e5047c423) — A. Abstract only. 42× hiring claim is not a census.
+1203. [Shi Kai, Lean-FDE reprint, 7 Sep 2026](http://www.xingongye.cn/cms/Artificial_Intelligence/1900.html) — E. Practitioner methodology. Magazine TOC: 《信息化建设》 2026年第7期.
+1204. [Jiang, Kang, and Wang, CAICT FDE organization article](https://www.smartcity.team/professional/caict_fde/) — A. Secondary host, 26 Oct 2026. Institute article.
+1205. [Zheng Tingying interview, China Science and Technology Information, 2026](https://xxjk.cbpt.cnki.net/portal/journal/portal/client/paper/5999e8a77302051676df1d453825bca4) — J. Abstract uses “Forward Deployment Engineer.” Full text not opened.
+1206. [Orial and Florian, Krytheon KTR-2026-03-P](https://krytheon.com/white-papers/ktr-2026-03/) — P company report. Zenodo 25075584; company cite-as 25075585.
+1207. [Lux, Faulty Approval Rule assessment, Zenodo](https://doi.org/10.5281/zenodo.25550751) — A. Pen name. LokoSpace promotional report. No learner outcomes.
+1208. [Jawwadh, ChatGPT and IT careers, arXiv 2612.33093](https://arxiv.org/abs/2612.33093) — A. Career review. FDE is a closing section, not the research object.
+1209. [Khan, Remapping the AI Productivity Paradox, SSRN 7813158](https://doi.org/10.2139/ssrn.7813158) — A. Adjacent “cousin” role. 11 Dec 2026.
+1210. [Doshi, Ira draft v2.1](https://forkmybrain.org/manus-storage/IRA_PAPER_ARXIV_297e4ba3.pdf) — A. Uses FDE as a software analogy.
+1211. [Njenga Kariuki, Africa’s Hidden AI Bottleneck](https://njenga.ai/writing/africa-ai-bottleneck/) — A. $9 billion FDE-spend line is an announcement aggregate, not an audit.
+1212. [Siddiqui Zenodo concept DOI](https://doi.org/10.5281/zenodo.22798355) — A. Same paper as SSRN 7472198.
+1213. [Ding and Zhan ACL DOI](https://doi.org/10.18653/v1/2026.emnlp-industry.52) — A. EMNLP 2026 Industry Track, pp. 868–879.
+1214. [Zhou et al. ECNU 2026 issue 5 TOC](https://xblk.ecnu.edu.cn/CN/volumn/volumn_1291.shtml) — A. Chinese abstract recovered. Full PDF not retrieved.
+1215. [Camera and Campbell concept DOI re-opened](https://doi.org/10.5281/zenodo.22819220) — A. Position paper, not peer reviewed. v1.17, 17 Sep 2026.
+1216. [Liu et al. Oracle affiliation, arXiv 2611.03551](https://arxiv.org/abs/2611.03551) — A. Opened HTML lists Oracle AI affiliation for four authors.
+1217. [OpenAI FDE Dublin](https://openai.com/careers/forward-deployed-engineer-dublin-dublin-ireland/) — P. Hybrid; up to 50% travel; no pay.
+1218. [OpenAI FDE Paris](https://openai.com/careers/forward-deployed-engineer-paris-paris-france/) — P. Hybrid; up to 50% travel; no pay.
+1219. [OpenAI FDE Munich](https://openai.com/careers/forward-deployed-engineer-munich-munich-germany/) — P. Hybrid; up to 50% travel; no pay.
+1220. [OpenAI FDE Zurich](https://openai.com/careers/forward-deployed-engineer-zurich-zurich-switzerland/) — P. Hybrid; up to 50% travel; no pay.
+1221. [OpenAI FDE Madrid, Spanish-speaking](https://jobs.ashbyhq.com/openai/14c5d693-7e85-4c26-8ca7-0b6f68fe6ace) — P. 6+ years; Spanish and English; no pay.
+1222. [DeployCo Cyber FDE Paris](https://jobs.ashbyhq.com/openai-deployment-company/cf5e0da6-fdd1-456c-a37c-74957510c6b5) — P. €115,000–€200,000 + equity.
+1223. [Anthropic FDE Paris](https://job-boards.greenhouse.io/anthropic/jobs/5391021008) — P. French and English; 8+ years; no pay.
+1224. [Anthropic FDE Munich](https://job-boards.greenhouse.io/anthropic/jobs/5391016008) — P. German and English; 8+ years; no pay.
+1225. [Capgemini London Lead Forward Deployment Engineer](https://careers.capgemini.com/job/London-Forward-Deployed-Engineer/1462123533/) — P. Posted 30 Dec 2026. No pay.
+1226. [Accenture Dublin FDE Specialist](https://www.accenture.com/ie-en/careers/jobdetails?id=R00345688_en) — P. R00345688. Company “largest FDE capability” claim.
+1227. [Accenture Germany FDE Manager, Google](https://www.accenture.com/de-de/careers/jobdetails?id=R00381013_de) — P. “This is not a consulting role.”
+1228. [Sopra Steria Aix FDE IA](https://careers.soprasteria.com/job/forward-deployed-engineer-ia-aeroline-aix-en-provence-in-aix-en-provence-france-jid-10853) — P. Aerospace; Skywise/Foundry named.
+1229. [Sogeti Utrecht Outcome Deployed Engineer](https://careers.capgemini.com/job/Utrecht-Outcome-Deployed-Engineer/1458776833/) — P. Adjacent title. Up to €6,500/month.
+1230. [Cloudflare FDE Professional Services](https://job-boards.greenhouse.io/cloudflare/jobs/8472824) — P. NL €108,000–€149,000; PT €80,000–€110,000. Solutions-leaning.
+1231. [Google Cloud FDE III Warsaw](https://www.google.com/about/careers/applications/jobs/results/98662620025758406-forward-deployed-engineer-iii-google-cloud) — P. zł280,000–zł287,000 + 15% + equity.
+1232. [BCG X Forward Deployed AI Engineer Italy](https://careers.bcg.com/global/en/job/63384/Forward-Deployed-AI-Engineer-Italy-BCG-X) — P. Base at least €54,000.
+1233. [10x Partners Senior FDE Zurich](https://www.10x-partners.com/careers/senior-fde-foundry-zurich) — P. CHF 120,000–150,000 + bonus.
+1234. [fonio FDE DACH](https://jobs.ashbyhq.com/Fonio/a6c3a50c-ba3b-464e-9c2b-38d322b52864) — P. €65,000–€95,000 + equity. Header Remote; body on-site Vienna.
+1235. [Penbox Brussels FDE](https://penbox.io/careers/forward-deployed-engineer) — P. French and English. No pay.
+1236. [TechWolf Ghent FDE](https://www.collective.work/jobs/en/forward-deployed-engineer-cmy0ilzy019ej01gn8u611he2-3coe) — P. 23 Dec 2026. No pay.
+1237. [Sovos Lisbon FDE](https://careers.ta.com/companies/sovos/jobs/102432609-forward-deployed-engineer) — P. 9 Dec 2026. Sales-support duties mixed in.
+1238. [Capgemini Danmark Forward Deployed AI Engineer](https://www.it-jobbank.dk/jobannonce/h1717160/forward-deployed-ai-engineer) — P. 17 Dec 2026. No pay.
+1239. [Irish Times Friar FDE quote, 5 Jun 2025](https://www.irishtimes.com/technology/2025/06/05/keeping-openai-financially-grounded-opens-the-door-to-a-world-of-possibilities/) — J.
+1240. [Irish Times OpenAI Dublin jobs, 12 Oct 2026](https://www.irishtimes.com/business/2026/10/12/openai-to-create-200-jobs-in-dublin/) — J. FDE title absent.
+1241. [Devoteam / OSS Ventures FDE programme](https://www.oss.ventures/blog/devoteam-oss-ventures-forward-deployed-engineer-programme) — P. 17 certified; 300-FDE company goal.
+1242. [Shakers Portugal FDE index](https://blog.shakersworks.com/pt/o-que-e-um-forward-deployed-engineer) — D. 47 ads; 4 Nov 2026 cut; page updated 16 Dec 2026.
+1243. [Cinco Días BBVA / DeployCo, 11 May 2026](https://cincodias.elpais.com/companias/2026-05-11/el-bbva-amplia-su-alianza-con-open-ai-y-entra-como-accionista-en-una-sociedad-para-desplegar-el-modelo-en-las-empresas.html) — J.
+1244. [Cinco Días Microsoft Frontier, 4 Jul 2026](https://cincodias.elpais.com/companias/2026-07-04/microsoft-entra-en-la-ia-para-empresas-y-anuncia-una-nueva-division-con-2500-millones-de-dolares-en-inversiones.html) — J. Ingeniería de Despliegue Avanzado.
+1245. [Computerworld.es FDE gloss, 3 Jul 2026](https://www.computerworld.es/article/4192748/microsoft-y-amazon-destinan-miles-de-millones-de-dolares-a-miles-de-ingenieros-fde.html) — J.
+1246. [Computerworld.es Salesforce Madrid FDEs, 20 Oct 2026](https://www.computerworld.es/article/4237575/salesforce-inyecta-mil-millones-de-dolares-en-espana-para-acelerar-el-ecosistema-de-la-ia-en-su-centro-neuralgico-del-sur-de-europa.html) — J.
+1247. [Computerworld.es Iwantic FDE pay, 29 Dec 2026](https://www.computerworld.es/article/4265494/la-inteligencia-artificial-impulsa-siete-nuevos-perfiles-tecnologicos-en-espana-con-salarios-de-hasta-120-000-euros.html) — J/D. Recruiter guide.
+1248. [Expansión Palantir Madrid hinge roles, 29 Aug 2026](https://www.expansion.com/expansion-empleo/profesiones/2026/08/29/6a92b5fb468aeb0a0e8b457f.html) — J.
+1249. [Computerworld DK Microsoft Frontier vs FDE, 3 Jul 2026](https://www.computerworld.dk/art/296149/microsoft-i-kaempe-sats-aabner-helt-ny-milliardvirksomhed-med-tusindvis-af-it-specialister) — J.
+1250. [Handelsblatt SAP hiring FDEs, 27 Nov 2026](https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-sap-zeigt-wie-ki-den-arbeitsmarkt-wirklich-veraendert/100273130.html) — J. Morning briefing.
+1251. [Observador FDE radio transcript, 11 Dec 2026](https://observador.pt/programas/mundo-ia/ja-conhece-a-nova-profissao-forward-deployed-engineers/) — J. Auto-transcript.
+1252. [Il Sole 24 Ore Italian FDE explainer](https://www.ilsole24ore.com/art/forward-deployed-engineer-l-ingegnere-che-porta-l-ai-dentro-l-azienda-AJpvspoC) — J. 17 Dec 2026. Loose origin dating.
+1253. [Computer Weekly AWS FDE initiative, 15 Jul 2026](https://www.computerweekly.com/news/366645811/Inside-AWSs-1bn-forward-deployed-engineering-initiative) — J. CBA case.
+1254. [SI 213/2026 Critical Skills occupations](https://www.irishstatutebook.ie/eli/2026/si/213/made/en/html) — P. SOC 2136/2139. FDE not named.
+1255. [SI 643/2025 permit minima](https://www.irishstatutebook.ie/eli/2025/si/643/made/en/print) — P. €40,904 / €36,848 / €68,911 from 1 Mar 2026.
+1256. [UK Appendix Skilled Occupations](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations) — P. SOC 2134 going rate £54,700. FDE not named.
+1257. [ESCO API occupation search, v1.2.0](https://ec.europa.eu/esco/api/search?text=forward%20deployed%20engineer&type=occupation&language=en&selectedVersion=v1.2.0) — P. Live reopen 30 Dec 2026: 418 hits; first hit forwarding manager. Same-day confirmation reading: 383. FDE not named.
+1258. [POLIMI GSoM AI management master](https://www.gsom.polimi.it/en/course/international-master-management-ai-digital-business-transformation) — P. FDE in curriculum. Oct 2027. €24,500.
+1259. [Evolve Madrid FDE specialisation](https://evolve.es/en/masters/forward-deployed-engineer/) — P. 14 weeks; Apr 2027. Manfred salary is marketing.
+1260. [MSIT AI Forward Deployed Engineer](https://joinmsit.de/en/domains/ai-forward-deployed-engineer/) — P. 10 months; 18 Jan 2027. Two modules still being accredited.
+1261. [TavaLab AI FDE Weiterbildung](https://www.tavalab.de/weiterbildungen/future-skills-vibe-coding) — P. 8 weeks; €5,900; no programming at entry.
+1262. [WSJ $1.5 million FDE pay, live reopen](https://www.wsj.com/cio-journal/demand-for-forward-deployed-engineers-is-leading-to-1-5-million-paychecks-c1cd713a) — J. Full text opened in a browser on 30 Dec 2026.
+1263. [Reuters hottest AI job, live reopen](https://www.reuters.com/technology/artificial-intelligence/artificial-intelligencer-hottest-job-ai-right-now-2026-02-26/) — J. Full text opened in a browser on 30 Dec 2026.
+1264. [Reuters DeployCo FT recap, 22 Apr 2026](https://www.reuters.com/legal/transactional/openai-talks-commit-up-15-billion-private-equity-joint-venture-ft-reports-2026-04-22/) — J. Opened in a browser. Reuters could not immediately verify the FT report.
+1265. [FT Chinese hot-job lede, 2 Nov 2025](https://cn.ft.com/interactive/237498) — J. OpenAI FDE team about 50; Anthropic applied AI team fivefold. ft.com body unread.
+1266. [FT Big Read, 8 Jul 2026](https://www.ft.com/content/21038b20-646e-4773-a473-110c2d62ab15) — J. Live ft.com subscribe wall. Headline: The price of Palantir’s politics.
+1267. [InfoWorld Aidrus FDE automation opinion, 10 Dec 2026](https://www.infoworld.com/article/4258884/the-most-expensive-job-in-enterprise-ai-is-about-to-be-automated.html) — E. Contributor; ekai CEO. Restates Gartner 70% / <20%.
+1268. [LAPRAS 14-role posting study, 7 Dec 2026](https://corp.lapras.com/news/1437/) — D. Japan FDE postings about 44×; ¥8–12 million. Tiny Jan 2025 base.
+1269. [＠IT LAPRAS FDE posting report, 14 Dec 2026](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news021.html) — J/D. Same LAPRAS figures.
+1270. [＠IT ゴムマリ Japan FDE firm survey, 22 Dec 2026](https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news041.html) — J. 40 firms; 13 of 33 service pages do not say the provider develops.
+1271. [Nikkei FDEとは, 14 Dec 2026](https://www.nikkei.com/article/DGXZQOUB0171U0R01C26A2000000/) — J. 会員限定. Lede only.
+1272. [SCMP C-Suite Alibaba Cloud FDE, 2 Dec 2026](https://www.scmp.com/presented/business/topics/c-suite-content-hub/article/3376224/turning-capability-impact-beyond-ai) — P presented. Prudential HK case. Company claims.
+1273. [Chosun Ilbo Korea FDE hiring, 17 Dec 2026](https://www.chosun.com/economy/tech_it/2026/12/17/AUGMAXI24NG3VBYF7LB3H23B2I/) — J. Korean page opened in a browser. Wanted 12× / 15.1×. Enhans interview pay. Cohere Korea band.
+1274. [The Information: Why FDEs are the rage](https://www.theinformation.com/articles/forward-deployed-engineers-rage) — J. Live browser reopen: subscribe wall. No body.
+1275. [Christian & Timbers research page](https://www.jeff-christian.com/research) — A. Elite FDE Compensation Study card repeats $586,000–$1.45 million and 52–66%. Recruiter research.
+1276. [O*NET 31.1 database](https://www.onetcenter.org/database.html) — P. Current database. Title files: 0 FDE occupation titles.
+1277. [O*NET 31.1 job titles CSV](https://www.onetcenter.org/dl_files/database/db_31_1_csv/job_titles.csv) — P. Only FDE token: Forensic Document Examiner (FDE).
+1278. [2018 SOC Direct Match Title File](https://www.bls.gov/soc/2018/soc_2018_direct_match_title_file.xlsx) — P. 0 FDE titles.
+1279. [2028 SOC revision](https://www.bls.gov/soc/2028/2028_soc_revision.htm) — P. Second FR notice TBD. Last modified 30 Sep 2026.
+1280. [ISCO-08 Volume I](https://webapps.ilo.org/ilostat-files/ISCO/newdocs-08-2021/ISCO-08/ISCO-08%20EN%20Vol%201.pdf) — P. 0 FDE titles.
+1281. [NOC 2026 job-title search, FDE](https://noc.esdc.gc.ca/Home/SearchResult?searchText=forward%20deployed%20engineer&searchType=JobTitle&version=2026.0) — P. No results were found.
+1282. [SSOC 2024 structure PDF](https://www.singstat.gov.sg/files/619372aa-6216-4bb5-8ee9-27fcec2e05c7.pdf) — P. 0 FDE titles. Closest: 25121, 25111.
+1283. [PERM Tracker FDE SOC coding](https://permtracker.app/soc-codes/forward-deployed-engineer) — D. Updated 26 Nov 2026: 81% of 304 filings under 15-1252. Filing practice, not an official code.
+1284. [Engineers Canada title rules](https://engineerscanada.ca/become-an-engineer/use-of-professional-title-and-designations) — P. Engineer titles require a provincial licence. FDE not named.
+1285. [OED FDE search](https://www.oed.com/search/dictionary/?scope=Entries&q=forward-deployed+engineer) — P. 0 entries.
+1286. [Collins FDE search](https://www.collinsdictionary.com/dictionary/english/forward-deployed-engineer) — P. No results.
+1287. [Open Library FDE phrase search](https://openlibrary.org/search?q=%22forward+deployed+engineer%22) — P. 12 works; named-list trade books absent.
+1288. [Farooq ISBN 9781808820793](https://www.isbnsearch.org/isbn/9781808820793) — P. Packt print; 9 Dec 2026.
+1289. [WorldCat engineering-title search](https://search.worldcat.org/search?q=ti%3A%22forward+deployed+engineering%22) — P. 9 records, including Farooq, Bhatnagar, Satyanarayana, Sankaranarayanan.
+1290. [Salesforce Q3 FY2027 10-Q](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm) — P. Opened 30 Dec 2026. 0 FDE hits.
+1291. [MongoDB FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/mdb-20260131.htm) — P. Opened 30 Dec 2026. 0 FDE hits.
+1292. [C3.ai FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1577526/000157752626000078/ai-20260430.htm) — P. Opened 30 Dec 2026. 0 FDE hits.
+1293. [Infosys 6-K press conference, 28 Jul 2026](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000038/exv99w03.htm) — P. 6,000 Frontier Engineers. Analyst FDE question answered in Frontier Engineer language.
+1294. [Infosys 6-K press conference, 28 Oct 2026](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000044/exv99w03.htm) — P. Management answered an FDE-team / 6,000 question in FDE language. Multi-year plan.
+1295. [Infosys 6-K press conference, 29 Apr 2026](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w03.htm) — P. Building the forward deployed engineer team.
+1296. [Wipro 6-K exhibit, 20 Jul 2026](https://www.sec.gov/Archives/edgar/data/1123799/000119312526308467/d36563dex991.htm) — P. Exponential engineers, AI architects and FDEs.
+1297. [Wipro Q2 FY2027 media Q&A](https://stockanalysis.com/quote/bom/507685/transcripts/765496-q2-26-27-media/) — P. Two types of FDEs: AI-native unit and partner-side.
+1298. [TCS Q1 FY2027 transcript](https://stockanalysis.com/quote/nse/TCS/transcripts/647580-q1-26-27/) — P. FDE definition evolving; pods/squads.
+1299. [Accenture Q4 FY2026 Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/10/01/accenture-acn-q4-2026-earnings-call-transcript/) — P. Writes FTE for FDE in the Palantir exchange.
+1300. [Accenture Investor Day 2026 transcript](https://stockanalysis.com/stocks/acn/transcripts/698761-investor-day-2026/) — P. 1,000 Google-side FDEs; certification rule; 700 OpenAI-side experts.
+1301. [SoundHound FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1840856/0001840856-26-000006.txt) — P. Opened 30 Dec 2026. 0 FDE hits.
+1302. [ServiceNow Q2 2026 transcript](https://stockanalysis.com/stocks/now/transcripts/653176-q2-2026/) — P. AI native FDEs and Accenture FDEs.
+1303. [ServiceNow Investor Day 2026 transcript](https://stockanalysis.com/stocks/now/transcripts/655052-investor-day-2026/) — P. Elite FDEs; not a continuous FDE engagement.
+1304. [Cognizant AI Forum 2026 transcript](https://stockanalysis.com/stocks/ctsh/transcripts/683371-cognizant-ai-forum-2026/) — P. Market uses FDE as a proxy for Frontier Engineer.
+1305. [BigBear.ai Q4 2025 transcript](https://www.fool.com/earnings/call-transcripts/2026/03/03/bigbearai-bbai-q4-2025-earnings-call-transcript/) — P. Forward-deployed engineers.
+1306. [UiPath Q2 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/09/09/uipath-path-q2-2027-earnings-call-transcript/) — P. FDEs and coding agents; nearly 60% effort reduction claim.
+1307. [C3.ai Q2 FY2027 transcript](https://www.fool.com/earnings/call-transcripts/2026/12/02/c3ai-ai-q2-2027-earnings-call-transcript/) — P. Continued selective FDE-organization investment.
+1308. [Palantir FY2020 10-K](https://www.sec.gov/Archives/edgar/data/1321655/000119312521060650/d65934d10k.htm) — P. FDEs travelled to Afghanistan and the industrial Midwest.
+1309. [EDGAR FDSE quoted search, 2020–2026](https://efts.sec.gov/LATEST/search-index?q=%22FDSE%22&dateRange=custom&startdt=2020-01-01&enddt=2026-12-30) — P. 0 hits on 30 Dec 2026.
+1310. [Glassdoor C3 AI review, 10 Sep 2026](https://www.glassdoor.co.uk/Reviews/Employee-Review-C3-AI-E312703-RVW105531617.htm) — D. “Titanic's Last Moments”; 60-70 hour weeks. Still live 30 Dec 2026.
+1311. [Palantir 424B4](https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm) — P. Live prospectus URL. The S-1 accession path for this filename 404s.
+1312. [Snowflake Frontier FDE, REQ21507, Ashby](https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6) — P. Bengaluru and Mumbai.
+1313. [OpenReview FDE-Bench search API](https://api2.openreview.net/notes/search?term=FDE-Bench%20Underspecified%20Real-World%20Business%20Requests&limit=1) — P. ICLR 2027 Conference Submission; forum ve6kfpCq6U; number 39301; bibtex note under review; mdate 27 Dec 2026.
+1314. [Snowflake Senior FDE, Frontier Engineering – Applied AI, Ashby](https://jobs.ashbyhq.com/snowflake/12455179-f3ff-4739-b8c0-c21f3c116b87) — P. ASHREQ-6764. $200K–$270K on 30 Dec 2026.
+1315. [Palantir FDSE New Grad, Commercial, 2027 or before](https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d) — P. 25–50% travel.
+1316. [Palantir FDSE New Grad, Commercial, Seoul](https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253) — P. Graduating 2026 or 2027. Fluent Korean and English.
+1317. [Palantir FDSE New Grad, UK Government](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) — P. Graduating 2027 or before. Clearance.
+1318. [Arize Greenhouse board](https://boards.greenhouse.io/arizeai) — P. Only FDE title on 30 Dec 2026: Forward Deployed Engineer, APJ.
+1319. [Snowflake Frontier Engineering URL, 404](https://careers.snowflake.com/us/en/job/SNCOUSB010D8856B5B4174A433EF938083FD31EXTERNALENUSE054C37D89404CF6B166D5741991AD12/Forward-Deployed-Engineer-Frontier-Engineering) — P. Returned 404 on 30 Dec 2026.
+1320. [LangChain Deployed Engineer, Early Career SF](https://jobs.ashbyhq.com/LangChain/0f35c8e1-9318-411d-929b-04c60e6d8522) — P. 1–3 years; 40% travel; $160,000–$185,000.
+1321. [NAO digital patient records report PDF](https://www.nao.org.uk/wp-content/uploads/2026/12/digital-patient-records-and-nhs-productivity.pdf) — P. 11 Dec 2026. Attribution cap 50%; some products 10%. 49 trusts on inpatients by Oct 2026.
+1322. [Jennifer Dixon to OSR on OPTICA](https://osr.statisticsauthority.gov.uk/correspondence/jennifer-dixon-to-ed-humpherson-health-foundation-analysis-of-the-impact-of-the-optimised-patient-tracking-and-intelligent-choices-application/) — P. 10 Aug 2026. “No meaningful difference.”
+1323. [NHS England FDP case studies](https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/impact/case-studies/) — P. Live 30 Dec 2026. Not verified or quality assured by NHS England.
+1324. [NHS England South Tyneside OPTICA user story](https://www.england.nhs.uk/long-read/digital-technology-supporting-faster-discharge-in-the-north-east/) — P. Still prints 37%.
+1325. [Centrus Q1 2026 8-K exhibit](https://www.sec.gov/Archives/edgar/data/1065059/000162828026030674/ex991-10q2026_05x05.htm) — P. Bullet: potential savings. CEO quote: cost reductions.
+1326. [Centrus Investor Day transcript, 7 Dec 2026](https://stockanalysis.com/stocks/leu/transcripts/808772-investor-day-2026/) — P. Brown 90% quality-errors line is one lever among several.
+1327. [AWS Marsh FDE YouTube, 24 Nov 2026](https://www.youtube.com/watch?v=8B9cMyM3D-c) — P. About four weeks; 30 to 80 percent.
+1328. [Palantir Q2 2026 StockAnalysis transcript](https://stockanalysis.com/stocks/pltr/transcripts/660319-q2-2026/) — P. Karp NLP sentence uses “forward-deployed.”
+1329. [Dead Palantir 424B4 path on S-1 accession](https://www.sec.gov/Archives/edgar/data/1321655/000119312520230013/d904406d424b4.htm) — P. Returned 404 on 30 Dec 2026.
+1330. [Singapore MOM SOL HTML](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c5-skills-bonus-shortage-occupation-list-sol) — P. Still “Released in November 2025”; applies from 1 Jan 2026; FDE not named.
+1331. [Singapore MOM current SOL employer guide](https://www.mom.gov.sg/-/media/mom/documents/work-passes-and-permits/compass/sol-guidebook.pdf) — P. November 2025 / 1 Jan 2026 stamp. FDE not named.
+1332. [Bommena Amazon Kindle](https://www.amazon.com/FDE-Deployed-Engineer-Practitioner-Enterprise-ebook/dp/B0H2D6RV8L) — P. Fourth Edition, December 2026; edition 4th; publication date 20 May 2026; 779 pages.
+1333. [AppliedAI360 Bommena page](https://appliedai360.org/books/fde-forward-deployed-engineer/) — S. Still Third Edition, September 2026; also Published May 2026; 746 pages.
+1334. [Farooq Kobo ebook](https://www.kobo.com/ie/en/ebook/forward-deployed-engineering-playbook) — P. ISBN 9781808820786; release 24 Feb 2027.
+1335. [Korean Wikipedia FDE](https://ko.wikipedia.org/wiki/포워드_디플로이드_엔지니어) — S. MarketWatch citation prints 2025년 4월 4일.
+1336. [Ghanemzadeh author page](https://ghanemzadeh.com/books/forward-deployed-ai-engineering/) — P. Paperback 26 Nov 2026; Kindle out 9 Dec 2026.
+1337. [Masai / IIT Roorkee accelerate URL](https://www.masaischool.com/program/iit-roorkee/fde/growth/accelerate) — P. $1,505; UAE class time. Page prints both 3 Jan 2027 and 15 Jan 2027 start language.
+1338. [Huawei HCCSP-FDE campaign](https://edu.huaweicloud.com/activity/hccspfde.html) — P. 16 Dec 2026–31 Jan 2027. Free exam voucher after 6 chapters and 6 labs.
+1339. [Tencent Cloud training catalog](https://cloud.tencent.com/edu/training) — P. ADP FDE ¥1,200. Separate TCCP 腾讯云人工智能前沿部署工程师 (FDE) ¥1,440 / list ¥1,800.
+1340. [AIU CFDE Associate](https://aiu.ac/training/cfde-associate/) — P. Next cohort 1 Mar 2027; enrolment closes 14 Feb 2027.
+1341. [Claude Frontier Academy program page](https://claude.com/programs/frontier-academy) — P. 4-day intensive; Claude Resident Engineer; then Claude Frontier Deployed Engineer.
+1342. [Dead Google Credly org template](https://www.credly.com/org/google-cloud/badge/gemini-enterprise-forward-deployed-engineer-bootcamp) — P. Returned 404 on 30 Dec 2026. Issued-badge URL still opened.
+1343. [Tencent TCCP FDE detail](https://cloud.tencent.com/edu/training/cert/detail?type=CID) — P. 60 questions; 120 min; 70/100; valid 2 years. Detail page printed 询价中. Catalog fee ¥1,440.
+1344. [Tencent ADP FDE detail](https://cloud.tencent.com/edu/training/cert/detail?type=CFD) — P. 60 questions; 90 min; 70/100; one chance per purchase.
+1345. [Palantir Q1 2026 Fool transcript](https://www.fool.com/earnings/call-transcripts/2026/05/04/palantir-pltr-q1-2026-earnings-transcript/) — P. Body writes AIFD. Glossary defines FDE as Foundry Developer Environment.
+1346. [CoreWeave careers list](https://coreweave.com/careers) — P. 30 Dec 2026. Senior Forward Deployed Engineer, AI Agents, San Francisco / Sunnyvale. Two Inference Support / FDE seats, Bellevue / Sunnyvale.
+1347. [CoreWeave job URL gh_jid=4703200006](https://coreweave.com/careers/job?4703200006=&board=coreweave&gh_jid=4703200006) — P. Rendered as generic openings shell on 30 Dec 2026. Posting body not confirmed.
+1348. [amitshekhariitbhu/forward-deployed-engineer-roadmap](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) — S. 1,973 REST stars on 30 Dec 2026. Career roadmap.
+1349. [OpenReview FDE-Bench forum](https://openreview.net/forum?id=ve6kfpCq6U) — P. Browser check on 30 Dec 2026. HTML unread.
+1350. [openai/openai-cookbook](https://github.com/openai/openai-cookbook) — P. 78,852 REST stars on later 30 Dec 2026 recheck. MIT. Not an FDE manual.
 
-Compensation triangulation is in [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md). Procurement, patent, trademark, and library records are in [23-procurement-patents-and-reference-records.md](23-procurement-patents-and-reference-records.md). Additional 2026 deployment cases are in [24-additional-deployment-cases.md](24-additional-deployment-cases.md). Security, compliance, and embedding-constraint sources are listed in [20-security-compliance-legal-operational-constraints.md](20-security-compliance-legal-operational-constraints.md).
+Open-source benchmarks, cookbooks, eval tools, and GitHub playbooks are inventoried in [26-open-source-benchmarks-and-tooling.md](26-open-source-benchmarks-and-tooling.md). SEC filings and earnings transcripts are inventoried in [27-sec-filings-and-earnings-transcripts.md](27-sec-filings-and-earnings-transcripts.md). Compensation triangulation is in [22-compensation-source-triangulation.md](22-compensation-source-triangulation.md). Procurement, patent, trademark, and library records are in [23-procurement-patents-and-reference-records.md](23-procurement-patents-and-reference-records.md). Additional 2026 deployment cases are in [24-additional-deployment-cases.md](24-additional-deployment-cases.md). Fourth-pass official, court, SEC, China-standard, and classification records are in [25-fourth-pass-addenda.md](25-fourth-pass-addenda.md). Security, compliance, and embedding-constraint sources are listed in [20-security-compliance-legal-operational-constraints.md](20-security-compliance-legal-operational-constraints.md).
 
 This bibliography is intentionally mixed: primary sources for teaching, journalism for the 2026 boom, practitioner essays for the work itself, and secondary explainers so later curriculum design can see how the market is packaging the role.
 

@@ -1,0 +1,107 @@
+# Frontier labs and big tech
+
+Careers-page and reporting snapshot, 30 December 2026. This file extends [02-employer-landscape.md](02-employer-landscape.md) with role splits, travel, pay, and companies that do **not** currently hire FDEs.
+
+## Role split at the labs
+
+2026 job posts split the customer-facing stack into four seats.
+
+| Seat | Typical job | Specimen |
+| --- | --- | --- |
+| Solutions engineer / solutions architect | Pre-sale technical win, demos, PoCs | [OpenAI Solutions Engineer, Ads](https://openai.com/careers/solutions-engineer-ads-solutions-nyc-san-francisco/) |
+| Customer Engineer | Sales-adjacent technical win, then handoff to implementation | [Google Cloud Customer Engineer](https://www.google.com/about/careers/applications/jobs/results/117879643737858758-customer-engineer-platform-google-cloud) |
+| Applied AI Engineer | Trusted technical advisor across a portfolio; often Sales-aligned | [Anthropic Applied AI Engineer, Enterprise](https://job-boards.greenhouse.io/anthropic/jobs/5057647008) |
+| Forward Deployed Engineer | Embed, write production code in customer systems, own an outcome | [Anthropic FDE](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) |
+
+Anthropic’s FDE posting says the engineer “embeds directly with our most strategic customers,” works with Post-Sales, and travels about 25%. The Applied AI Enterprise posting says the engineer is “a trusted technical advisor” and travels “occasionally.” Pay can overlap: Anthropic Applied AI Commercial is posted at the same $280,000–$320,000 as the FDE seat. [Applied AI Commercial](https://job-boards.greenhouse.io/anthropic/jobs/5483945008).
+
+OpenAI’s FDE FAQ is unusually blunt: “Do FDEs provide professional services? No. FDEs are customer-facing engineers who work alongside professional service partners to solve problems at the frontier of AI.” And: “If it can already be done with existing AI capabilities, an FDE typically isn’t needed.” [OpenAI FDE business page](https://openai.com/business/forward-deployed-engineering/).
+
+Bloomberry’s analysis of 1,000 FDE postings warned that companies use “FDE” for three jobs: a builder FDE (about 60%), a rebranded sales engineer (about 30%), and an internal-tools builder (about 10%). [Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/).
+
+## OpenAI
+
+Live FDE posts in SF, NYC, Seattle, and London share the same ownership model: discovery through production rollout, 5+ years, travel up to 50%, $185,000–$300,000 plus equity. Sources: [SF](https://openai.com/careers/forward-deployed-engineer-%28%66%64%65%29-sf-san-francisco/), [NYC](https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d), [Seattle](https://jobs.ashbyhq.com/openai/7f4c5eef-37f9-4454-a1fb-ef1e66b075d9), [London](https://openai.com/careers/forward-deployed-engineer-london-london-uk/).
+
+Adjacent OpenAI titles:
+
+- Applied AI Engineer, Enterprise: $251,000–$278,000 plus equity; hands-on code and evals; no travel percentage stated. [Posting](https://openai.com/careers/applied-ai-engineer-enterprise-san-francisco/)
+- Applied AI Engineer, Startups: $211,000–$278,000; technical thought partner with Sales and Solutions Engineering. [Posting](https://openai.com/careers/applied-ai-engineer-startups-san-francisco/)
+- Deployment Lead, FDE: $230,000–$294,000; 25–50% travel. [Posting](https://openai.com/careers/deployment-lead-fde-sf-san-francisco/)
+
+In November 2025 Jarvis told Business Insider the team was 39 engineers with plans to reach 52 by year-end. An August 2026 interview said the internal FDE org had grown to about 140. Treat both as dated interview figures. Sources: [Business Insider, Nov 2025](https://www.businessinsider.com/openai-forward-deployed-engineer-ai-adoption-colin-jarvis-2025-11), [Eng Leadership](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer).
+
+Levels.fyi showed a U.S. OpenAI FDE median total compensation of $785,000 on 30 December 2026. The sample is tiny. FDE Council’s November 2026 report said OpenAI had only two Levels.fyi submissions at that time. Prefer posted base ranges. Sources: [Levels.fyi OpenAI FDE](https://www.levels.fyi/en-gb/companies/openai/salaries/software-engineer/title/forward-deployed-engineer), [FDE Council salary report](https://www.fdecouncil.com/downloads/salary/FDE-Salary-Report-2026-11.pdf).
+
+## Anthropic
+
+U.S. FDE: NYC, SF, Seattle; $280,000–$320,000; 4+ years; MCP servers, sub-agents, agent skills; about 25% travel. London FDE: £225,000–£255,000; 25–50% travel. Staff FDE sits under GTM and owns account-level architecture. Sources: [U.S. FDE](https://job-boards.greenhouse.io/anthropic/jobs/5302966008), [London FDE](https://job-boards.greenhouse.io/anthropic/jobs/5423029008), [Staff FDE](https://job-boards.greenhouse.io/anthropic/jobs/5449229008).
+
+Job posts still say Forward Deployed Engineer. Claude Frontier Academy uses “Frontier Deployed Engineer.” [Business Insider](https://www.businessinsider.com/anthropic-invests-100-m-train-deployed-ai-engineers-fde-2026-10).
+
+## Google Cloud and DeepMind
+
+Google Cloud GenAI FDE III: “Unlike traditional advisory roles, you will function as an innovator-builder… code, debug, and jointly ship bespoke agentic solutions directly within the customer’s environment.” U.S. pay $174,000–$252,000 + 15% bonus + equity. FDE IV: 8 years of Python; $207,000–$300,000 + 20% bonus + equity. Travel percentage was not stated on the Cloud FDE posts reviewed. Sources: [FDE III](https://www.google.com/about/careers/applications/jobs/results/127965694384841414-forward-deployed-engineer-iii-generative-ai-google-cloud), [FDE IV](https://www.google.com/about/careers/applications/jobs/results/129988979490464454-forward-deployed-engineer-iv-genai-google-cloud).
+
+DeepMind has posted FDE roles, including a 12-month Kaggle/DeepMind contract at $175,000–$252,000 + 15% bonus. [Kaggle DeepMind FDE](https://www.google.com/about/careers/applications/jobs/results/91337772345762502-forward-deployed-engineer).
+
+A Platform Customer Engineer posting listed $104,000–$150,000 + 42.86% bonus, which is a useful contrast with Cloud FDE pay. CNBC reported that Accenture and Google Cloud are building a 1,000-person FDE workforce; that figure is from October 2026 reporting, not a Google careers page. [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html).
+
+## Microsoft, GitHub, AWS, Meta
+
+Microsoft Industry Solutions Engineering described itself for years as working side-by-side with customers. Current Frontier Company Engineering postings say the team “has been working in a Forward Deployed Engineering (FDE) model for more than a decade.” A Principal Software Engineer – FDE posting listed travel “Less than 25%” and U.S. base $142,800–$274,800 (Bay Area/NYC $188,000–$304,200). Sources: [ISE playbook](https://microsoft.github.io/code-with-engineering-playbook/ISE/), [Principal SWE FDE](https://microsoft.eightfold.ai/careers/job/1970393556939571).
+
+In November 2026 Rodrigo Kede Lima said Frontier had engaged nearly 500 projects with over 200 customers in 28 countries. Customer quotes on the Frontier site name Microsoft FDE teams. Sources: [Microsoft blog, 12 Nov 2026](https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/), [Frontier Company](https://www.microsoft.com/en-us/frontier-company).
+
+Microsoft also uses FDE internally. A Principal Forward Deployed Engineer posting for Silicon, Cloud Hardware, and Infrastructure Engineering embeds with internal teams. That posting was no longer accepting applications when fetched. [Internal Microsoft FDE](https://microsoft.eightfold.ai/careers/job/1970393557131934).
+
+GitHub has Staff Forward Deployed Engineers presenting Copilot work. Priyanka Vergadia wrote that she built the outcomes-based FDE function for GitHub Copilot. A live GitHub careers posting titled exactly “Forward Deployed Engineer” was not confirmed in this pass. Sources: [fde-cookbook](https://github.com/priyankavergadia/fde-cookbook), [Ken Muse Universe 2026](https://www.kenmuse.com/speaking/2026-10-29-universe26-copilot-configuration-sandbox/).
+
+AWS FDE job posting: embed inside a strategic enterprise customer, write production software, 30–50% travel, 3+ years. U.S. base examples: $143,700–$194,400 in Seattle/Boston and $158,100–$213,800 in New York, plus sign-on and RSUs. A National Government variant requires U.S. citizenship and active TS/SCI. The service page describes 45-day sprints and availability in 15 countries as of November 2026. Sources: [AWS FDE job](https://www.amazon.jobs/en/jobs/10618370/forward-deployed-engineer-aws-forward-deployed-engineering), [AWS FDE National Government](https://www.amazon.jobs/en/jobs/10633948/forward-deployed-engineer-aws-forward-deployed-engineering-national-government), [AWS FDE page](https://aws.amazon.com/ai/forward-deployed-engineering/), [AWS ML blog](https://aws.amazon.com/blogs/machine-learning/getting-ai-out-of-the-demo-and-into-businesses-globally/).
+
+Meta Senior FDE, Enterprise AI: $157,997–$229,000 + bonus + equity; 6+ years. Staff FDE roles exist for EMEA and LATAM. Travel percentage was not stated. Sources: [Meta Senior FDE](https://www.metacareers.com/profile/job_details/1610270957450121/), [Meta EMEA Staff FDE](https://www.metacareers.com/profile/job_details/1954534635924920/).
+
+## xAI / SpaceX, Cohere, Mistral, NVIDIA, Apple
+
+xAI FDE postings now appear on SpaceX Greenhouse boards and describe SpaceXSI. SF FDE: onsite, $235,000–$320,000. Public Sector FDE in Washington, D.C. adds ATO, FedRAMP, and air-gapped deployment. Regional seats exist for Western Europe, Central Europe, and Australia. Travel percentage is not stated; onsite at the office is not the same as customer-site travel. Sources: [SpaceX FDE SF](https://job-boards.greenhouse.io/spacex/jobs/8946141002), [Public Sector FDE](https://job-boards.greenhouse.io/spacex/jobs/8957186002).
+
+Cohere Agentic Platform FDE: 20–40% travel. Inference FDE: Kubernetes, vLLM/TensorRT-LLM, private deployments; U.S./Canada posting lists $140,000–$415,000 across multiple ranges. Sources: [Agentic Platform](https://jobs.ashbyhq.com/Cohere/2d256112-b336-4539-8133-a0bf7f6698f0), [Inference](https://jobs.ashbyhq.com/Cohere/8df498e9-aba8-487f-80ba-362b492bad09).
+
+Mistral’s customer-facing technical org is Applied AI, inside Solutions. Titles mix Forward Deployed Engineer MLE, Applied AI / Forward Deployed ML Engineer, and Senior Applied AI Engineer. London FDE MLE work includes pre-sales through implementation. Pay was not listed on the Ashby pages fetched. Sources: [Mistral FDE MLE](https://jobs.ashbyhq.com/mistral.ai/1ac55397-7c38-4567-80dc-4b4bc31f4113), [Applied AI FDE ML](https://jobs.ashbyhq.com/Mistral.AI/2ec2dacd-1117-479b-a4c1-efa9df530798).
+
+NVIDIA uses FDE in two senses. External Senior FDE, Open Models helps partners post-train Nemotron and Cosmos; the posting says the work “runs primarily through NVIDIA's partner ecosystem.” Level 4 base $187,500–$364,000; Level 5 $232,500–$442,000. Separately, NVIDIA Operations hires internal FDEs to build supply-chain systems on Palantir Foundry and AIP. Sources: [Open Models FDE](https://jobs.nvidia.com/careers/job/893398225799), [internal NVIDIA FDE](https://jobs.nvidia.com/careers/job/893398512598).
+
+Apple posts FDE titles, mostly internal: Global Sourcing & Supply Management in Bengaluru, and Platforms Engineering / Enterprise Technology Services. Apple job pages returned almost no body text to the fetcher. Apple does not appear to run a customer-facing frontier-model FDE practice comparable to OpenAI or Anthropic. Sources: [Apple GSSM FDE](https://jobs.apple.com/en-us/details/200684566/forward-deployed-engineer-global-sourcing-supply-management-gssm-solutions), [Apple Platforms FDSE](https://jobs.apple.com/en-us/details/200693427/forward-deployed-software-engineer-platforms-engineering-enterprise-technology-services).
+
+## Labs with no current FDE hiring
+
+No current FDE postings were found for Inflection, Adept, or Character.AI after their 2024 talent deals. Sources: [Inflection Greenhouse](https://job-boards.greenhouse.io/inflectionai), [Adept update](https://adept.ai/blog/adept-update/), [Character.AI careers](https://character.ai/careers), [TechCrunch on Inflection](https://techcrunch.com/2024/03/19/microsoft-hires-inflection-founders-to-run-new-consumer-ai-division/), [CNBC on Adept](https://www.cnbc.com/2024/06/28/amazon-hires-execs-from-ai-startup-adept-and-licenses-its-technology.html), [CNBC on Character.AI](https://www.cnbc.com/2024/08/02/ex-google-engineers-from-characterai-re-join-company-with-ai-partnership-.html).
+
+## Travel and experience bars
+
+| Employer | Experience | Travel where stated |
+| --- | --- | --- |
+| OpenAI FDE | 5+ years | Up to 50% |
+| Anthropic FDE | 4+ years | ~25% U.S.; 25–50% London |
+| Google Cloud FDE III / IV | 5 / 8 years | Not stated on posts reviewed |
+| Meta Senior FDE | 6+ years | Not stated |
+| AWS FDE | 3+ years | 30–50% |
+| Microsoft Frontier FDE | IC5 | Often less than 25% |
+| Cohere Agentic FDE | Varies | 20–40% |
+| Palantir new-grad FDSE | New grad | 25–50% |
+
+## Additional demand figures
+
+- Bloomberry: postings titled “forward deployed engineer” grew 1,165% from January–October 2025 versus the same months of 2024; median disclosed base $173,816. [Bloomberry](https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/)
+- CNBC, citing Lightcast: U.S. FDE postings exceeded 7,300 in the first nine months of 2026, up from fewer than 200 in 2023; median advertised salary $195,456. [CNBC](https://www.cnbc.com/2026/10/15/aws-anthropic-racing-to-deploy-army-of-specialized-ai-engineers.html)
+
+These count advertised titles, not filled seats.
+
+## Flags
+
+- OpenAI FDE headcount figures come from interviews at different dates.
+- Levels.fyi OpenAI FDE medians rest on a very small sample.
+- CNBC’s claim that Anthropic and OpenAI “both established FDE groups in May” 2026 conflicts with OpenAI’s account that Jarvis founded the team in early 2025.
+- Apple job pages did not render full descriptions.
+- Whether Microsoft ISE was fully absorbed into Frontier Company is described inconsistently across job posts and LinkedIn.
+- Reuters pages were blocked in this pass; deal facts were taken from CNBC, TechCrunch, and company blogs.

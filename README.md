@@ -2,11 +2,11 @@
 
 Research snapshot: **30 December 2026**. Fourth pass. This folder is a sourced record of what forward deployed engineering (FDE) is, how it is practiced, who hires for it, and where the public evidence is thin or contradictory.
 
-Curriculum design lives in [`curriculum/README.md`](curriculum/README.md). The course is a self-paced product in three modes: book, video, and interactive AI, all on one finance problem. Healthcare comes next. These research files exist so that design can rest on evidence. The curriculum cites several independent sources wherever a topic needs a case for why that work belongs in the course.
+Curriculum design lives in [`curriculum/README.md`](curriculum/README.md). The course is a self-paced product in three modes: book, video, and interactive AI, all on one finance problem. Healthcare comes next. These research files exist so that design can rest on evidence. Each curriculum chapter cites research sources next to the topic they justify.
 
 ## How to read
 
-1. For the course, start with [`curriculum/README.md`](curriculum/README.md).
+1. For the course, start with [`curriculum/README.md`](curriculum/README.md), then the chapter files listed there.
 2. For the evidence base, start with [`research/00-executive-brief.md`](research/00-executive-brief.md).
 3. Read [`research/01-origins-and-definition.md`](research/01-origins-and-definition.md) for the definition test and the historical record. Use [`research/21-definition-source-atlas.md`](research/21-definition-source-atlas.md) when a claim needs many independent definitions.
 4. Use the topical files for depth. Each file owns one question. Cross-references replace repetition.

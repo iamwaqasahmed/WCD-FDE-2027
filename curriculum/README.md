@@ -1,51 +1,45 @@
 # Forward Deployed Engineering curriculum
 
-Curriculum design date: **31 December 2026**.
+Design date: **31 December 2026**.
 
-This folder is the first full curriculum for a flagship Forward Deployed Engineering (FDE) course. It is written to be the program a serious learner would choose if they wanted to do the job, not collect a badge.
+This is the teaching plan for a flagship Forward Deployed Engineering course. It is written for investors, curriculum judges, instructors, and assessors.
 
-The research corpus in [`../research/`](../research/) is the evidence base. This folder turns that evidence into a teachable program. It does not freeze 2026 product names, salary figures, or vendor slogans.
+The course is a **book**, a **video course**, and an **interactive simulation**. Learners read the curriculum, watch it being taught, and do it themselves. The whole course surrounds one finance company and one finance problem. Healthcare comes next. The finance problem will be written later. The FDE steps it must exercise are already specified.
+
+The plan is a design. It has not been taught. The book, the videos, the simulation, the finance problem, and the lab repositories are not yet built. The certificate is not a government licence.
 
 ## How to read
 
-Investors can start with [`19-investor-brief.md`](19-investor-brief.md). Instructors and learners should still read the files in this order.
+1. [`00-presentation.md`](00-presentation.md) — the document to present
+2. [`01-program.md`](01-program.md) — architecture, week map, content inventory, intensive, tangents
+3. [`02-delivery.md`](02-delivery.md) — book, video course, and simulation
+4. [`03-syllabus.md`](03-syllabus.md) — week-by-week teaching
+5. [`04-assessment.md`](04-assessment.md) — gates, labs, rubrics, graduation
+6. [`05-operations.md`](05-operations.md) — staffing, problem rules, assigned readings
+7. [`06-company-problem.md`](06-company-problem.md) — one finance engagement, later healthcare, required FDE steps
 
-1. Start with [`00-what-the-course-must-produce.md`](00-what-the-course-must-produce.md). That file states the graduate, the job test, and what “best in the market” has to mean.
-2. Read [`01-must-include-map.md`](01-must-include-map.md) for the start-to-end content the research says cannot be omitted.
-3. Read [`02-flagship-architecture.md`](02-flagship-architecture.md) for the three products, duration, learner paths, studio design, and how tangents attach.
-4. Use [`13-week-map.md`](13-week-map.md) for the 36-week spine.
-5. Use the phase files for the week-level syllabus:
-   - [`03-phase-0-orientation.md`](03-phase-0-orientation.md)
-   - [`04-phase-1-foundations.md`](04-phase-1-foundations.md)
-   - [`05-phase-2-field-craft.md`](05-phase-2-field-craft.md)
-   - [`06-phase-3-production-ai.md`](06-phase-3-production-ai.md)
-   - [`07-phase-4-enterprise-delivery.md`](07-phase-4-enterprise-delivery.md)
-   - [`08-phase-5-studio.md`](08-phase-5-studio.md)
-   - [`09-phase-6-capstone-and-defense.md`](09-phase-6-capstone-and-defense.md)
-6. Use [`10-assessment-and-artifacts.md`](10-assessment-and-artifacts.md) for the assessment battery and the artifact pack a graduate must be able to defend.
-7. Use [`11-tangents.md`](11-tangents.md) for later specialization courses.
-8. Use [`12-market-gap-and-sources.md`](12-market-gap-and-sources.md) for what existing 2026 programs cover, what they miss, and the sources behind this design.
-9. Use [`14-regional-competency-maps.md`](14-regional-competency-maps.md) for CSIA, Zhejiang, vendor credentials, and Japan, Korea, Singapore, Saudi, European, and Indian program maps. None of those certificates is a licence.
-10. Use [`15-university-and-institute-programs.md`](15-university-and-institute-programs.md) for published university and institute syllabi, marketing-only offerings, and pass-bar disagreements.
-11. Use [`16-bootcamps-certs-and-vendor-academies.md`](16-bootcamps-certs-and-vendor-academies.md) for commercial bootcamps, CFDE exams, vendor academies, and what those assessments can actually prove.
-12. Use [`17-primary-readings.md`](17-primary-readings.md) for the assigned practitioner and company texts, reading order, and access flags.
-13. Use [`18-references.md`](18-references.md) for the curriculum source list, with URLs, quality labels, and access notes.
-14. Use [`19-investor-brief.md`](19-investor-brief.md) for the decision memo: product, refusals, differentiation, remaining build work, and risks.
-15. Use [`20-studio-pack-specification.md`](20-studio-pack-specification.md) for the studio customer-pack spec.
-16. Use [`21-competency-and-gates.md`](21-competency-and-gates.md) for the competency map and the fail gates.
-17. Use [`22-diagnostic-stations.md`](22-diagnostic-stations.md) for the Week 1 work-sample stations.
-18. Use [`23-lab-and-minicapstone-specs.md`](23-lab-and-minicapstone-specs.md) for lab and mini-capstone pass rules.
-19. Use [`24-rubrics.md`](24-rubrics.md) for the 0–3 scoring language.
-20. Use [`25-instructor-operating-guide.md`](25-instructor-operating-guide.md) for cohort size, faculty roles, and studio operations.
-21. Use [`26-intensive-feeder.md`](26-intensive-feeder.md) for the six-week feeder. It is not the flagship.
-22. Use [`studio-packs/`](studio-packs/) for the three original fictional customer packs. Learners do not receive the instructor keys.
+Evidence for the field lives in [`../research/`](../research/).
 
-## Citation rule
+## The course in one page
 
-A named person, program, statistic, contract, or standard in this folder should resolve to [`18-references.md`](18-references.md) or to [`../research/08-bibliography.md`](../research/08-bibliography.md). If a page could not be opened, the curriculum says so. Forecasts, vendor claims, and journalism stay labeled.
+**Graduate.** Enter an unfamiliar organization, find the real workflow, ship a production system against the customer’s data and constraints, prove that it works, leave the customer able to run and change it, and write down the reusable lesson.
 
-## Design stance
+**Job test.** Own production code. Work against the customer’s real systems and data. Succeed on a customer outcome and adoption. Turn repeated field patterns into product, platform, or playbook. Sources: [Palantir](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87), [OpenAI](https://openai.com/index/forward-deployed-engineering-means/), [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering).
 
-Teach the function, then the title. Teach production ownership after go-live, data-access politics, evaluation, evidence grading, adoption, handover, occupational ethics, and the productization loop. Teach students to read a posting, grade a case study, and refuse FDE-washing. Do not teach Palantir as the only legitimate form. Do not treat 2026 SEO course sites as primary sources. Do not paste non-commercial handbooks into a paid product.
+**Products.**
 
-The scarce skill is entering an unfamiliar organization, finding the real workflow, shipping a system that holds up in production, leaving the customer able to run it, and sending the reusable lesson back to a product team.
+| Product | Length | Claim |
+| --- | --- | --- |
+| Intensive | 6 weeks | Book, video, and the finance problem through scoping and an eval plan. Not job-ready FDE. |
+| Flagship | 36 weeks part-time, or 24 weeks full-time | Full book, full video course, one finance engagement from beginning to end, external defense. |
+| Residency | 12 months after the flagship | Second live cycle, maintenance, handover, workplace assessment. |
+
+**Who it is for.** People who can already write and debug production software, or who can reach that bar in Phase 1. It is not a first programming course.
+
+**Engagement arc.** Qualify, discover, negotiate access, agree outcome and non-goals, choose the least-autonomous design, ship, evaluate and secure, drive adoption, hand over, distill.
+
+**Graduation.** Defended means gates, studio, capstone, cold handover, and live defense. Participated means attendance without that standard.
+
+**Refusals.** No job, salary, or placement promise. No claim that every FDE posting is the same job. No claim that a simulated company is a live customer. No claim that finishing the book or the videos is graduation. No claim that this curriculum has already been taught.
+
+A named person, program, statistic, contract, or standard carries a live URL at the point of use, or in [`05-operations.md`](05-operations.md). Forecasts, vendor claims, and journalism stay labeled.

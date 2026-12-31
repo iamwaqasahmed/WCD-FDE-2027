@@ -2,7 +2,7 @@
 
 Research snapshot: **30 December 2026**. Fourth pass. This folder is a sourced record of what forward deployed engineering (FDE) is, how it is practiced, who hires for it, and where the public evidence is thin or contradictory.
 
-Curriculum design lives in [`curriculum/README.md`](curriculum/README.md). The course is a self-paced product in three modes: book, video, and interactive AI, all on one finance problem. Healthcare comes next. These research files exist so that design can rest on evidence rather than on a single vendor story.
+Curriculum design lives in [`curriculum/README.md`](curriculum/README.md). The course is a self-paced product in three modes: book, video, and interactive AI, all on one finance problem. Healthcare comes next. These research files exist so that design can rest on evidence. The curriculum cites several independent sources wherever a topic needs a case for why that work belongs in the course.
 
 ## How to read
 

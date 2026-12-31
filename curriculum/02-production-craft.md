@@ -2,6 +2,8 @@
 
 The learner then enters systems they did not write. The scarce skill is debugging a foreign estate and shipping a production slice the customer can run.
 
+Skill clusters, live 2026 posts, and interview rules live in [research/03](../research/03-the-work.md).
+
 ## Why this is taught
 
 [Palantir’s existing-systems page](https://www.palantir.com/careers/getting-hired/working-inside-existing-systems/) is the official hiring specimen for inherited systems. [Getting hired](https://www.palantir.com/careers/getting-hired/) and [writing good code](https://www.palantir.com/careers/getting-hired/writing-good-code/) sit on the same hub. [Constantin](https://sarahconstantin.substack.com/p/the-great-data-integration-schlep) records that customer data is often paper, a scanned PDF, or trapped in a machine. [LeadDev](https://leaddev.com/career-development/the-reality-of-being-a-forward-deployed-engineer-fde) records a legacy system with no data dictionary. [C3 AI federal FDE](https://c3.ai/job-description?gh_jid=8886602002) names disconnected on-prem work, offline patches, and Secret clearance. [Navi](https://jobs.ashbyhq.com/navi/b5d57289-83fa-45fd-9301-3cb0873e385e) names government computers without admin rights. [Qureshi](https://nabeelqu.co/reflections-on-palantir) treats data integration as the core of the work. [Ganesh](https://latent.space/p/forward-deployed-engineer-best-practices/) records a store that behaved as specified until it ran against a bank’s production data. Stand inside the building.
@@ -16,7 +18,7 @@ The research files do not name SOAP, XML, OAuth, pagination, rate limits, retrie
 
 ## Shipping habits
 
-[Research/03](../research/03-skills-practice-and-interviews.md) names a production cluster: cloud, containers, CI/CD, secrets, audit logs, and on-call. [Palantir writing good code](https://www.palantir.com/careers/getting-hired/writing-good-code/) is the official hiring specimen for code quality. [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering) treats engineering fundamentals as the pass bar. Drive and communication sit on top of it. [Palantir FDSE day](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1) names pipelines, access controls, workflow design, and incident response.
+[Research/03](../research/03-the-work.md) names a production cluster: cloud, containers, CI/CD, secrets, audit logs, and on-call. [Palantir writing good code](https://www.palantir.com/careers/getting-hired/writing-good-code/) is the official hiring specimen for code quality. [Ramp](https://engineering.ramp.com/post/forward-deployed-engineering) treats engineering fundamentals as the pass bar. Drive and communication sit on top of it. [Palantir FDSE day](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1) names pipelines, access controls, workflow design, and incident response.
 
 The research files do not name structured logs or blast radius as FDE crafts. Teach review of generated code, secrets, and a production path the customer can reverse. Those duties follow from existing-systems hiring pages and from AWS’s requirement that the customer platform team run the system, cited in chapter 8.
 

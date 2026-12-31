@@ -2,7 +2,7 @@
 
 Completion is a defended body of work, done in the interactive company. The book and the videos carry the same chapters.
 
-These artifacts are course products. Several match artifacts named in [research/03](../research/03-skills-practice-and-interviews.md): workflow and stakeholder maps, one-page brief, decision record, eval set, architecture with identity and failure modes, runbook and handover pack, field note, executive readout. Qualification memo, evidence ledger, security note, Day-2 note, customer-selection memo, and postmortem are course design. Related field support: [AWS handover artifacts](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers), [Som Nath on eval cases](https://som.fyi/blog/forward-deployed), [Glean on SOW metrics](https://www.fdehub.org/p/define-the-problem-not-the-build).
+These artifacts are course products. Several match artifacts named in [research/03](../research/03-the-work.md): workflow and stakeholder maps, one-page brief, decision record, eval set, architecture with identity and failure modes, runbook and handover pack, field note, executive readout. Qualification memo, evidence ledger, security note, Day-2 note, customer-selection memo, and postmortem are course design. Related field support: [AWS handover artifacts](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers), [Som Nath on eval cases](https://som.fyi/blog/forward-deployed), [Glean on SOW metrics](https://www.fdehub.org/p/define-the-problem-not-the-build).
 
 | Product | What it must show | Chapter |
 | --- | --- | --- |

@@ -2,11 +2,13 @@
 
 If the brief needs a model, the build has to respect production properties the demo hides. Model skill is necessary. Access, entitlements, and adoption still decide whether the system holds.
 
+The applied-AI cluster, entitlements, and human playbooks versus cookbooks live in [research/03](../research/03-the-work.md).
+
 ## Why this is taught
 
 [CSIA’s draft](https://www.csia.org.cn/files/2026/12/571971c6f9ea40fba1aa278710b01ed3.pdf) lists six knowledge areas, including model limits, enterprise integration, data and knowledge governance, and compliance. That draft is a group-standard consultation text. The research files record those knowledge areas. They do not restate subsection labels such as D1.3. [Siegel](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/): model selection is one ingredient; most of the calories are elsewhere. A notebook demo hides the properties that break in production. [Anthropic’s infrastructure note](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build): of 15 FDEs asked about recent deployments, 14 said the needed infrastructure was not in place when work began. [Zhong](https://cresta.com/blog/building-a-world-class-fde-team): customers pay for the distance between the demo and production. [Ganesh](https://latent.space/p/forward-deployed-engineer-best-practices/) is the production-data specimen.
 
-[Research/03](../research/03-skills-practice-and-interviews.md) names the applied-AI cluster: LLM APIs, RAG, agents, tool calling, MCP, evals, tracing, guardrails, cost, and latency.
+[Research/03](../research/03-the-work.md) names the applied-AI cluster: LLM APIs, RAG, agents, tool calling, MCP, evals, tracing, guardrails, cost, and latency.
 
 ## Retrieval and entitlements
 
@@ -26,7 +28,7 @@ Unbounded loops and admin credentials are how customer systems get hurt. Least p
 
 ## Cost, latency, and traces
 
-Operate on cost and latency. [Research/03](../research/03-skills-practice-and-interviews.md) names both as applied-AI skills. [Baseten](https://www.baseten.co/blog/what-i-learned-as-a-forward-deployed-engineer-working-at-an-ai-startup/) describes cold-start caching and side-by-side benchmarking. That account is one startup’s split. The research files do not name “cost per completed task” or “cost per case” as the playbook metric. A stranger should be able to debug from the trace. Tracing is named in the applied-AI cluster. [Husain](https://hamel.dev/blog/posts/evals/index.html) is the practical source for error analysis on production traces.
+Operate on cost and latency. [Research/03](../research/03-the-work.md) names both as applied-AI skills. [Baseten](https://www.baseten.co/blog/what-i-learned-as-a-forward-deployed-engineer-working-at-an-ai-startup/) describes cold-start caching and side-by-side benchmarking. That account is one startup’s split. The research files do not name “cost per completed task” or “cost per case” as the playbook metric. A stranger should be able to debug from the trace. Tracing is named in the applied-AI cluster. [Husain](https://hamel.dev/blog/posts/evals/index.html) is the practical source for error analysis on production traces.
 
 The research files do not name structured outputs as an FDE duty. Model choice on evidence follows Siegel: selection is one ingredient.
 

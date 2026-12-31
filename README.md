@@ -2,14 +2,15 @@
 
 Research snapshot: **30 December 2026**. Fourth pass. This folder is a sourced record of what forward deployed engineering (FDE) is, how it is practiced, who hires for it, and where the public evidence is thin or contradictory.
 
-Curriculum design comes later. These files exist so that later design can rest on evidence rather than on a single vendor story.
+Curriculum design lives in [`curriculum/`](curriculum/). Investors can start with [`curriculum/19-investor-brief.md`](curriculum/19-investor-brief.md). Curriculum sources with URLs are in [`curriculum/18-references.md`](curriculum/18-references.md). Teaching operations, gates, rubrics, and studio packs are in the curriculum folder. These research files exist so that design can rest on evidence rather than on a single vendor story.
 
 ## How to read
 
-1. Start with [`research/00-executive-brief.md`](research/00-executive-brief.md).
-2. Read [`research/01-origins-and-definition.md`](research/01-origins-and-definition.md) for the definition test and the historical record. Use [`research/21-definition-source-atlas.md`](research/21-definition-source-atlas.md) when a claim needs many independent definitions.
-3. Use the topical files for depth. Each file owns one question. Cross-references replace repetition.
-4. Treat [`research/08-bibliography.md`](research/08-bibliography.md) as the source of record and [`research/09-source-notes-and-caveats.md`](research/09-source-notes-and-caveats.md) as the verification log.
+1. For the course design, start with [`curriculum/README.md`](curriculum/README.md).
+2. For the evidence base, start with [`research/00-executive-brief.md`](research/00-executive-brief.md).
+3. Read [`research/01-origins-and-definition.md`](research/01-origins-and-definition.md) for the definition test and the historical record. Use [`research/21-definition-source-atlas.md`](research/21-definition-source-atlas.md) when a claim needs many independent definitions.
+4. Use the topical files for depth. Each file owns one question. Cross-references replace repetition.
+5. Treat [`research/08-bibliography.md`](research/08-bibliography.md) as the source of record and [`research/09-source-notes-and-caveats.md`](research/09-source-notes-and-caveats.md) as the verification log.
 
 Job posts, salary pages, and hiring counts are dated snapshots. Re-open the live page before teaching a number.
 
